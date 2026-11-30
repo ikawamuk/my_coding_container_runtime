@@ -1,0 +1,7 @@
+architecture: amd64
+base: bare
+created: '2026-11-06T10:28:50.132595+00:00'
+name: ubuntu
+summary: The Ubuntu container image maintained by Canonical
+title: ubuntu
+version: '26.04'

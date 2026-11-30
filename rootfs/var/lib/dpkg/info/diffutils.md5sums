@@ -1,0 +1,12 @@
+723ff595dca9387015dd7432895f5f2d  usr/bin/cmp
+94c0b5e870e2207a9211e066a95f9c3a  usr/bin/diff
+7f86d272ed7a78a374904bd562b175d6  usr/bin/diff3
+70bd934aa0384ca5ce62456311760ace  usr/bin/sdiff
+eb2d0620353d9f2f19cbe26a09fc9a0e  usr/share/doc/diffutils/NEWS.gz
+67eef946307a2c21130cd890362a03c9  usr/share/doc/diffutils/changelog.Debian.gz
+e2a0ea49fd9c8ea5d129927d67d53736  usr/share/doc/diffutils/copyright
+7dae205bb1e9640c8d06cf14ba425c4c  usr/share/info/diffutils.info.gz
+03450a850889cc86181d1aef0f5bf0c5  usr/share/man/man1/cmp.1.gz
+a6e5e0cbb7476aaec0e8c2a91e6a34fb  usr/share/man/man1/diff.1.gz
+a57b42ef0538ab304f024aa040011e26  usr/share/man/man1/diff3.1.gz
+868ef07a964e51092e2b925873dbf5f2  usr/share/man/man1/sdiff.1.gz

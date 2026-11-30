@@ -1,0 +1,2309 @@
+2026-11-06 10:27:31 startup archives install
+2026-11-06 10:27:31 install base-passwd:amd64 <none> 3.6.8
+2026-11-06 10:27:31 status half-installed base-passwd:amd64 3.6.8
+2026-11-06 10:27:31 status unpacked base-passwd:amd64 3.6.8
+2026-11-06 10:27:31 configure base-passwd:amd64 3.6.8 3.6.8
+2026-11-06 10:27:31 status half-configured base-passwd:amd64 3.6.8
+2026-11-06 10:27:31 status installed base-passwd:amd64 3.6.8
+2026-11-06 10:27:31 startup archives install
+2026-11-06 10:27:31 install base-files:amd64 <none> 14ubuntu6
+2026-11-06 10:27:31 status half-installed base-files:amd64 14ubuntu6
+2026-11-06 10:27:31 status unpacked base-files:amd64 14ubuntu6
+2026-11-06 10:27:31 configure base-files:amd64 14ubuntu6 14ubuntu6
+2026-11-06 10:27:31 status half-configured base-files:amd64 14ubuntu6
+2026-11-06 10:27:32 status installed base-files:amd64 14ubuntu6
+2026-11-06 10:27:32 startup archives install
+2026-11-06 10:27:32 upgrade dpkg 1.23.7ubuntu1 1.23.7ubuntu1
+2026-11-06 10:27:32 status half-configured dpkg 1.23.7ubuntu1
+2026-11-06 10:27:32 status unpacked dpkg 1.23.7ubuntu1
+2026-11-06 10:27:32 status half-installed dpkg 1.23.7ubuntu1
+2026-11-06 10:27:32 status unpacked dpkg:amd64 1.23.7ubuntu1
+2026-11-06 10:27:32 configure dpkg:amd64 1.23.7ubuntu1 1.23.7ubuntu1
+2026-11-06 10:27:32 status half-configured dpkg:amd64 1.23.7ubuntu1
+2026-11-06 10:27:32 status installed dpkg:amd64 1.23.7ubuntu1
+2026-11-06 10:27:32 startup archives install
+2026-11-06 10:27:32 install libc6:amd64 <none> 2.43-2ubuntu2
+2026-11-06 10:27:32 status half-installed libc6:amd64 2.43-2ubuntu2
+2026-11-06 10:27:32 status unpacked libc6:amd64 2.43-2ubuntu2
+2026-11-06 10:27:32 configure libc6:amd64 2.43-2ubuntu2 2.43-2ubuntu2
+2026-11-06 10:27:32 status half-configured libc6:amd64 2.43-2ubuntu2
+2026-11-06 10:27:32 status installed libc6:amd64 2.43-2ubuntu2
+2026-11-06 10:27:32 startup archives install
+2026-11-06 10:27:32 install perl-base:amd64 <none> 5.40.1-7build1
+2026-11-06 10:27:32 status half-installed perl-base:amd64 5.40.1-7build1
+2026-11-06 10:27:33 status unpacked perl-base:amd64 5.40.1-7build1
+2026-11-06 10:27:33 configure perl-base:amd64 5.40.1-7build1 5.40.1-7build1
+2026-11-06 10:27:33 status half-configured perl-base:amd64 5.40.1-7build1
+2026-11-06 10:27:33 status installed perl-base:amd64 5.40.1-7build1
+2026-11-06 10:27:33 startup archives install
+2026-11-06 10:27:33 install mawk:amd64 <none> 1.3.4.20260129-1
+2026-11-06 10:27:33 status half-installed mawk:amd64 1.3.4.20260129-1
+2026-11-06 10:27:33 status unpacked mawk:amd64 1.3.4.20260129-1
+2026-11-06 10:27:33 configure mawk:amd64 1.3.4.20260129-1 1.3.4.20260129-1
+2026-11-06 10:27:33 status half-configured mawk:amd64 1.3.4.20260129-1
+2026-11-06 10:27:33 status installed mawk:amd64 1.3.4.20260129-1
+2026-11-06 10:27:33 startup archives unpack
+2026-11-06 10:27:33 upgrade base-files:amd64 14ubuntu6 14ubuntu6
+2026-11-06 10:27:33 status half-configured base-files:amd64 14ubuntu6
+2026-11-06 10:27:33 status unpacked base-files:amd64 14ubuntu6
+2026-11-06 10:27:33 status half-installed base-files:amd64 14ubuntu6
+2026-11-06 10:27:33 status unpacked base-files:amd64 14ubuntu6
+2026-11-06 10:27:33 upgrade base-passwd:amd64 3.6.8 3.6.8
+2026-11-06 10:27:33 status half-configured base-passwd:amd64 3.6.8
+2026-11-06 10:27:33 status unpacked base-passwd:amd64 3.6.8
+2026-11-06 10:27:33 status half-installed base-passwd:amd64 3.6.8
+2026-11-06 10:27:33 status unpacked base-passwd:amd64 3.6.8
+2026-11-06 10:27:33 install bash:amd64 <none> 5.3-2ubuntu1
+2026-11-06 10:27:33 status half-installed bash:amd64 5.3-2ubuntu1
+2026-11-06 10:27:33 status unpacked bash:amd64 5.3-2ubuntu1
+2026-11-06 10:27:33 install bsdutils:amd64 <none> 1:2.41.3-3ubuntu2
+2026-11-06 10:27:33 status half-installed bsdutils:amd64 1:2.41.3-3ubuntu2
+2026-11-06 10:27:33 status unpacked bsdutils:amd64 1:2.41.3-3ubuntu2
+2026-11-06 10:27:33 install coreutils:all <none> 9.5-1ubuntu2+0.0.0~ubuntu25
+2026-11-06 10:27:33 status half-installed coreutils:all 9.5-1ubuntu2+0.0.0~ubuntu25
+2026-11-06 10:27:33 status unpacked coreutils:all 9.5-1ubuntu2+0.0.0~ubuntu25
+2026-11-06 10:27:33 install coreutils-from-uutils:all <none> 0.0.0~ubuntu25
+2026-11-06 10:27:33 status half-installed coreutils-from-uutils:all 0.0.0~ubuntu25
+2026-11-06 10:27:34 status unpacked coreutils-from-uutils:all 0.0.0~ubuntu25
+2026-11-06 10:27:34 install dash:amd64 <none> 0.5.12-12ubuntu3
+2026-11-06 10:27:34 status half-installed dash:amd64 0.5.12-12ubuntu3
+2026-11-06 10:27:34 status unpacked dash:amd64 0.5.12-12ubuntu3
+2026-11-06 10:27:34 install debconf:all <none> 1.5.92
+2026-11-06 10:27:34 status half-installed debconf:all 1.5.92
+2026-11-06 10:27:34 status unpacked debconf:all 1.5.92
+2026-11-06 10:27:34 install debianutils:amd64 <none> 5.23.2build1
+2026-11-06 10:27:34 status half-installed debianutils:amd64 5.23.2build1
+2026-11-06 10:27:34 status unpacked debianutils:amd64 5.23.2build1
+2026-11-06 10:27:34 install diffutils:amd64 <none> 1:3.12-1
+2026-11-06 10:27:34 status half-installed diffutils:amd64 1:3.12-1
+2026-11-06 10:27:34 status unpacked diffutils:amd64 1:3.12-1
+2026-11-06 10:27:34 upgrade dpkg:amd64 1.23.7ubuntu1 1.23.7ubuntu1
+2026-11-06 10:27:34 status half-configured dpkg:amd64 1.23.7ubuntu1
+2026-11-06 10:27:34 status unpacked dpkg:amd64 1.23.7ubuntu1
+2026-11-06 10:27:34 status half-installed dpkg:amd64 1.23.7ubuntu1
+2026-11-06 10:27:34 status unpacked dpkg:amd64 1.23.7ubuntu1
+2026-11-06 10:27:34 install e2fsprogs:amd64 <none> 1.47.2-3ubuntu4
+2026-11-06 10:27:34 status half-installed e2fsprogs:amd64 1.47.2-3ubuntu4
+2026-11-06 10:27:34 status unpacked e2fsprogs:amd64 1.47.2-3ubuntu4
+2026-11-06 10:27:34 install findutils:amd64 <none> 4.10.0-3build2
+2026-11-06 10:27:34 status half-installed findutils:amd64 4.10.0-3build2
+2026-11-06 10:27:34 status unpacked findutils:amd64 4.10.0-3build2
+2026-11-06 10:27:34 install gcc-16-base:amd64 <none> 16-20260322-1ubuntu1
+2026-11-06 10:27:34 status half-installed gcc-16-base:amd64 16-20260322-1ubuntu1
+2026-11-06 10:27:34 status unpacked gcc-16-base:amd64 16-20260322-1ubuntu1
+2026-11-06 10:27:34 install gnu-coreutils:amd64 <none> 9.7-3ubuntu2
+2026-11-06 10:27:34 status half-installed gnu-coreutils:amd64 9.7-3ubuntu2
+2026-11-06 10:27:34 status unpacked gnu-coreutils:amd64 9.7-3ubuntu2
+2026-11-06 10:27:34 install grep:amd64 <none> 3.12-1
+2026-11-06 10:27:34 status half-installed grep:amd64 3.12-1
+2026-11-06 10:27:34 status unpacked grep:amd64 3.12-1
+2026-11-06 10:27:34 install gzip:amd64 <none> 1.14-1~exp2ubuntu1
+2026-11-06 10:27:34 status half-installed gzip:amd64 1.14-1~exp2ubuntu1
+2026-11-06 10:27:34 status unpacked gzip:amd64 1.14-1~exp2ubuntu1
+2026-11-06 10:27:34 install hostname:amd64 <none> 3.25build1
+2026-11-06 10:27:34 status half-installed hostname:amd64 3.25build1
+2026-11-06 10:27:34 status unpacked hostname:amd64 3.25build1
+2026-11-06 10:27:34 install init-system-helpers:all <none> 1.69
+2026-11-06 10:27:34 status half-installed init-system-helpers:all 1.69
+2026-11-06 10:27:35 status unpacked init-system-helpers:all 1.69
+2026-11-06 10:27:35 install libacl1:amd64 <none> 2.3.2-2
+2026-11-06 10:27:35 status half-installed libacl1:amd64 2.3.2-2
+2026-11-06 10:27:35 status unpacked libacl1:amd64 2.3.2-2
+2026-11-06 10:27:35 install libattr1:amd64 <none> 1:2.5.2-4
+2026-11-06 10:27:35 status half-installed libattr1:amd64 1:2.5.2-4
+2026-11-06 10:27:35 status unpacked libattr1:amd64 1:2.5.2-4
+2026-11-06 10:27:35 install libaudit-common:all <none> 1:4.1.2-1build1
+2026-11-06 10:27:35 status half-installed libaudit-common:all 1:4.1.2-1build1
+2026-11-06 10:27:35 status unpacked libaudit-common:all 1:4.1.2-1build1
+2026-11-06 10:27:35 install libaudit1:amd64 <none> 1:4.1.2-1build1
+2026-11-06 10:27:35 status half-installed libaudit1:amd64 1:4.1.2-1build1
+2026-11-06 10:27:35 status unpacked libaudit1:amd64 1:4.1.2-1build1
+2026-11-06 10:27:35 install libblkid1:amd64 <none> 2.41.3-3ubuntu2
+2026-11-06 10:27:35 status half-installed libblkid1:amd64 2.41.3-3ubuntu2
+2026-11-06 10:27:35 status unpacked libblkid1:amd64 2.41.3-3ubuntu2
+2026-11-06 10:27:35 install libbsd0:amd64 <none> 0.12.2-2build2
+2026-11-06 10:27:35 status half-installed libbsd0:amd64 0.12.2-2build2
+2026-11-06 10:27:35 status unpacked libbsd0:amd64 0.12.2-2build2
+2026-11-06 10:27:35 install libbz2-1.0:amd64 <none> 1.0.8-6build2
+2026-11-06 10:27:35 status half-installed libbz2-1.0:amd64 1.0.8-6build2
+2026-11-06 10:27:35 status unpacked libbz2-1.0:amd64 1.0.8-6build2
+2026-11-06 10:27:35 install libc-bin:amd64 <none> 2.43-2ubuntu2
+2026-11-06 10:27:35 status half-installed libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:27:35 status unpacked libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:27:35 install libc-gconv-modules-extra:amd64 <none> 2.43-2ubuntu2
+2026-11-06 10:27:35 status half-installed libc-gconv-modules-extra:amd64 2.43-2ubuntu2
+2026-11-06 10:27:35 status unpacked libc-gconv-modules-extra:amd64 2.43-2ubuntu2
+2026-11-06 10:27:35 upgrade libc6:amd64 2.43-2ubuntu2 2.43-2ubuntu2
+2026-11-06 10:27:35 status half-configured libc6:amd64 2.43-2ubuntu2
+2026-11-06 10:27:35 status unpacked libc6:amd64 2.43-2ubuntu2
+2026-11-06 10:27:35 status half-installed libc6:amd64 2.43-2ubuntu2
+2026-11-06 10:27:35 status unpacked libc6:amd64 2.43-2ubuntu2
+2026-11-06 10:27:35 install libcap-ng0:amd64 <none> 0.8.5-4build5
+2026-11-06 10:27:35 status half-installed libcap-ng0:amd64 0.8.5-4build5
+2026-11-06 10:27:35 status unpacked libcap-ng0:amd64 0.8.5-4build5
+2026-11-06 10:27:35 install libcom-err2:amd64 <none> 1.47.2-3ubuntu4
+2026-11-06 10:27:35 status half-installed libcom-err2:amd64 1.47.2-3ubuntu4
+2026-11-06 10:27:35 status unpacked libcom-err2:amd64 1.47.2-3ubuntu4
+2026-11-06 10:27:35 install libcrypt1:amd64 <none> 1:4.5.1-1
+2026-11-06 10:27:35 status half-installed libcrypt1:amd64 1:4.5.1-1
+2026-11-06 10:27:35 status unpacked libcrypt1:amd64 1:4.5.1-1
+2026-11-06 10:27:35 install libdb5.3t64:amd64 <none> 5.3.28+dfsg2-10ubuntu1
+2026-11-06 10:27:35 status half-installed libdb5.3t64:amd64 5.3.28+dfsg2-10ubuntu1
+2026-11-06 10:27:35 status unpacked libdb5.3t64:amd64 5.3.28+dfsg2-10ubuntu1
+2026-11-06 10:27:35 install libdebconfclient0:amd64 <none> 0.280ubuntu1
+2026-11-06 10:27:35 status half-installed libdebconfclient0:amd64 0.280ubuntu1
+2026-11-06 10:27:35 status unpacked libdebconfclient0:amd64 0.280ubuntu1
+2026-11-06 10:27:35 install libext2fs2t64:amd64 <none> 1.47.2-3ubuntu4
+2026-11-06 10:27:35 status half-installed libext2fs2t64:amd64 1.47.2-3ubuntu4
+2026-11-06 10:27:35 status unpacked libext2fs2t64:amd64 1.47.2-3ubuntu4
+2026-11-06 10:27:36 install libgcc-s1:amd64 <none> 16-20260322-1ubuntu1
+2026-11-06 10:27:36 status half-installed libgcc-s1:amd64 16-20260322-1ubuntu1
+2026-11-06 10:27:36 status unpacked libgcc-s1:amd64 16-20260322-1ubuntu1
+2026-11-06 10:27:36 install libgmp10:amd64 <none> 2:6.3.0+dfsg-5ubuntu2
+2026-11-06 10:27:36 status half-installed libgmp10:amd64 2:6.3.0+dfsg-5ubuntu2
+2026-11-06 10:27:36 status unpacked libgmp10:amd64 2:6.3.0+dfsg-5ubuntu2
+2026-11-06 10:27:36 install liblzma5:amd64 <none> 5.8.3-1
+2026-11-06 10:27:36 status half-installed liblzma5:amd64 5.8.3-1
+2026-11-06 10:27:36 status unpacked liblzma5:amd64 5.8.3-1
+2026-11-06 10:27:36 install libmd0:amd64 <none> 1.1.0-2build4
+2026-11-06 10:27:36 status half-installed libmd0:amd64 1.1.0-2build4
+2026-11-06 10:27:36 status unpacked libmd0:amd64 1.1.0-2build4
+2026-11-06 10:27:36 install libmount1:amd64 <none> 2.41.3-3ubuntu2
+2026-11-06 10:27:36 status half-installed libmount1:amd64 2.41.3-3ubuntu2
+2026-11-06 10:27:36 status unpacked libmount1:amd64 2.41.3-3ubuntu2
+2026-11-06 10:27:36 install libncursesw6:amd64 <none> 6.6+20251231-1
+2026-11-06 10:27:36 status half-installed libncursesw6:amd64 6.6+20251231-1
+2026-11-06 10:27:36 status unpacked libncursesw6:amd64 6.6+20251231-1
+2026-11-06 10:27:36 install libpam-modules:amd64 <none> 1.7.0-5ubuntu3
+2026-11-06 10:27:36 status half-installed libpam-modules:amd64 1.7.0-5ubuntu3
+2026-11-06 10:27:36 status unpacked libpam-modules:amd64 1.7.0-5ubuntu3
+2026-11-06 10:27:36 install libpam-modules-bin:amd64 <none> 1.7.0-5ubuntu3
+2026-11-06 10:27:36 status half-installed libpam-modules-bin:amd64 1.7.0-5ubuntu3
+2026-11-06 10:27:36 status unpacked libpam-modules-bin:amd64 1.7.0-5ubuntu3
+2026-11-06 10:27:36 install libpam-runtime:all <none> 1.7.0-5ubuntu3
+2026-11-06 10:27:36 status half-installed libpam-runtime:all 1.7.0-5ubuntu3
+2026-11-06 10:27:36 status unpacked libpam-runtime:all 1.7.0-5ubuntu3
+2026-11-06 10:27:36 install libpam0g:amd64 <none> 1.7.0-5ubuntu3
+2026-11-06 10:27:36 status half-installed libpam0g:amd64 1.7.0-5ubuntu3
+2026-11-06 10:27:36 status unpacked libpam0g:amd64 1.7.0-5ubuntu3
+2026-11-06 10:27:36 install libpcre2-8-0:amd64 <none> 10.46-1build1
+2026-11-06 10:27:36 status half-installed libpcre2-8-0:amd64 10.46-1build1
+2026-11-06 10:27:36 status unpacked libpcre2-8-0:amd64 10.46-1build1
+2026-11-06 10:27:36 install libproc2-0:amd64 <none> 2:4.0.4-9ubuntu1
+2026-11-06 10:27:36 status half-installed libproc2-0:amd64 2:4.0.4-9ubuntu1
+2026-11-06 10:27:36 status unpacked libproc2-0:amd64 2:4.0.4-9ubuntu1
+2026-11-06 10:27:36 install libselinux1:amd64 <none> 3.9-4build1
+2026-11-06 10:27:36 status half-installed libselinux1:amd64 3.9-4build1
+2026-11-06 10:27:36 status unpacked libselinux1:amd64 3.9-4build1
+2026-11-06 10:27:36 install libsemanage-common:all <none> 3.9-1build1
+2026-11-06 10:27:36 status half-installed libsemanage-common:all 3.9-1build1
+2026-11-06 10:27:36 status unpacked libsemanage-common:all 3.9-1build1
+2026-11-06 10:27:37 install libsemanage2:amd64 <none> 3.9-1build1
+2026-11-06 10:27:37 status half-installed libsemanage2:amd64 3.9-1build1
+2026-11-06 10:27:37 status unpacked libsemanage2:amd64 3.9-1build1
+2026-11-06 10:27:37 install libsepol2:amd64 <none> 3.9-2
+2026-11-06 10:27:37 status half-installed libsepol2:amd64 3.9-2
+2026-11-06 10:27:37 status unpacked libsepol2:amd64 3.9-2
+2026-11-06 10:27:37 install libsmartcols1:amd64 <none> 2.41.3-3ubuntu2
+2026-11-06 10:27:37 status half-installed libsmartcols1:amd64 2.41.3-3ubuntu2
+2026-11-06 10:27:37 status unpacked libsmartcols1:amd64 2.41.3-3ubuntu2
+2026-11-06 10:27:37 install libss2:amd64 <none> 1.47.2-3ubuntu4
+2026-11-06 10:27:37 status half-installed libss2:amd64 1.47.2-3ubuntu4
+2026-11-06 10:27:37 status unpacked libss2:amd64 1.47.2-3ubuntu4
+2026-11-06 10:27:37 install libssl3t64:amd64 <none> 3.5.5-1ubuntu3
+2026-11-06 10:27:37 status half-installed libssl3t64:amd64 3.5.5-1ubuntu3
+2026-11-06 10:27:37 status unpacked libssl3t64:amd64 3.5.5-1ubuntu3
+2026-11-06 10:27:37 install libsystemd0:amd64 <none> 259.5-0ubuntu3
+2026-11-06 10:27:37 status half-installed libsystemd0:amd64 259.5-0ubuntu3
+2026-11-06 10:27:37 status unpacked libsystemd0:amd64 259.5-0ubuntu3
+2026-11-06 10:27:37 install libtinfo6:amd64 <none> 6.6+20251231-1
+2026-11-06 10:27:37 status half-installed libtinfo6:amd64 6.6+20251231-1
+2026-11-06 10:27:37 status unpacked libtinfo6:amd64 6.6+20251231-1
+2026-11-06 10:27:37 install libudev1:amd64 <none> 259.5-0ubuntu3
+2026-11-06 10:27:37 status half-installed libudev1:amd64 259.5-0ubuntu3
+2026-11-06 10:27:37 status unpacked libudev1:amd64 259.5-0ubuntu3
+2026-11-06 10:27:37 install libuuid1:amd64 <none> 2.41.3-3ubuntu2
+2026-11-06 10:27:37 status half-installed libuuid1:amd64 2.41.3-3ubuntu2
+2026-11-06 10:27:37 status unpacked libuuid1:amd64 2.41.3-3ubuntu2
+2026-11-06 10:27:37 install libzstd1:amd64 <none> 1.5.7+dfsg-3
+2026-11-06 10:27:37 status half-installed libzstd1:amd64 1.5.7+dfsg-3
+2026-11-06 10:27:37 status unpacked libzstd1:amd64 1.5.7+dfsg-3
+2026-11-06 10:27:37 install login:amd64 <none> 1:4.16.0-2+really2.41.3-3ubuntu2
+2026-11-06 10:27:37 status half-installed login:amd64 1:4.16.0-2+really2.41.3-3ubuntu2
+2026-11-06 10:27:37 status unpacked login:amd64 1:4.16.0-2+really2.41.3-3ubuntu2
+2026-11-06 10:27:37 install login.defs:all <none> 1:4.17.4-2ubuntu3
+2026-11-06 10:27:37 status half-installed login.defs:all 1:4.17.4-2ubuntu3
+2026-11-06 10:27:37 status unpacked login.defs:all 1:4.17.4-2ubuntu3
+2026-11-06 10:27:37 install logsave:amd64 <none> 1.47.2-3ubuntu4
+2026-11-06 10:27:37 status half-installed logsave:amd64 1.47.2-3ubuntu4
+2026-11-06 10:27:37 status unpacked logsave:amd64 1.47.2-3ubuntu4
+2026-11-06 10:27:37 upgrade mawk:amd64 1.3.4.20260129-1 1.3.4.20260129-1
+2026-11-06 10:27:37 status half-configured mawk:amd64 1.3.4.20260129-1
+2026-11-06 10:27:37 status unpacked mawk:amd64 1.3.4.20260129-1
+2026-11-06 10:27:37 status half-installed mawk:amd64 1.3.4.20260129-1
+2026-11-06 10:27:37 status unpacked mawk:amd64 1.3.4.20260129-1
+2026-11-06 10:27:37 install mount:amd64 <none> 2.41.3-3ubuntu2
+2026-11-06 10:27:37 status half-installed mount:amd64 2.41.3-3ubuntu2
+2026-11-06 10:27:37 status unpacked mount:amd64 2.41.3-3ubuntu2
+2026-11-06 10:27:37 install ncurses-base:all <none> 6.6+20251231-1
+2026-11-06 10:27:37 status half-installed ncurses-base:all 6.6+20251231-1
+2026-11-06 10:27:37 status unpacked ncurses-base:all 6.6+20251231-1
+2026-11-06 10:27:37 install ncurses-bin:amd64 <none> 6.6+20251231-1
+2026-11-06 10:27:37 status half-installed ncurses-bin:amd64 6.6+20251231-1
+2026-11-06 10:27:37 status unpacked ncurses-bin:amd64 6.6+20251231-1
+2026-11-06 10:27:37 install openssl-provider-legacy:amd64 <none> 3.5.5-1ubuntu3
+2026-11-06 10:27:37 status half-installed openssl-provider-legacy:amd64 3.5.5-1ubuntu3
+2026-11-06 10:27:37 status unpacked openssl-provider-legacy:amd64 3.5.5-1ubuntu3
+2026-11-06 10:27:37 install passwd:amd64 <none> 1:4.17.4-2ubuntu3
+2026-11-06 10:27:37 status half-installed passwd:amd64 1:4.17.4-2ubuntu3
+2026-11-06 10:27:37 status unpacked passwd:amd64 1:4.17.4-2ubuntu3
+2026-11-06 10:27:38 upgrade perl-base:amd64 5.40.1-7build1 5.40.1-7build1
+2026-11-06 10:27:38 status half-configured perl-base:amd64 5.40.1-7build1
+2026-11-06 10:27:38 status unpacked perl-base:amd64 5.40.1-7build1
+2026-11-06 10:27:38 status half-installed perl-base:amd64 5.40.1-7build1
+2026-11-06 10:27:38 status unpacked perl-base:amd64 5.40.1-7build1
+2026-11-06 10:27:38 install procps:amd64 <none> 2:4.0.4-9ubuntu1
+2026-11-06 10:27:38 status half-installed procps:amd64 2:4.0.4-9ubuntu1
+2026-11-06 10:27:38 status unpacked procps:amd64 2:4.0.4-9ubuntu1
+2026-11-06 10:27:38 install rust-coreutils:amd64 <none> 0.8.0-0ubuntu3
+2026-11-06 10:27:38 status half-installed rust-coreutils:amd64 0.8.0-0ubuntu3
+2026-11-06 10:27:39 status unpacked rust-coreutils:amd64 0.8.0-0ubuntu3
+2026-11-06 10:27:39 install sed:amd64 <none> 4.9-2build3
+2026-11-06 10:27:39 status half-installed sed:amd64 4.9-2build3
+2026-11-06 10:27:39 status unpacked sed:amd64 4.9-2build3
+2026-11-06 10:27:39 install sensible-utils:all <none> 0.0.26build1
+2026-11-06 10:27:39 status half-installed sensible-utils:all 0.0.26build1
+2026-11-06 10:27:39 status unpacked sensible-utils:all 0.0.26build1
+2026-11-06 10:27:39 install sysvinit-utils:amd64 <none> 3.15-5ubuntu1
+2026-11-06 10:27:39 status half-installed sysvinit-utils:amd64 3.15-5ubuntu1
+2026-11-06 10:27:39 status unpacked sysvinit-utils:amd64 3.15-5ubuntu1
+2026-11-06 10:27:39 install tar:amd64 <none> 1.35+dfsg-4
+2026-11-06 10:27:39 status half-installed tar:amd64 1.35+dfsg-4
+2026-11-06 10:27:39 status unpacked tar:amd64 1.35+dfsg-4
+2026-11-06 10:27:39 install util-linux:amd64 <none> 2.41.3-3ubuntu2
+2026-11-06 10:27:39 status half-installed util-linux:amd64 2.41.3-3ubuntu2
+2026-11-06 10:27:39 status unpacked util-linux:amd64 2.41.3-3ubuntu2
+2026-11-06 10:27:39 install zlib1g:amd64 <none> 1:1.3.dfsg+really1.3.1-1ubuntu3
+2026-11-06 10:27:39 status half-installed zlib1g:amd64 1:1.3.dfsg+really1.3.1-1ubuntu3
+2026-11-06 10:27:39 status unpacked zlib1g:amd64 1:1.3.dfsg+really1.3.1-1ubuntu3
+2026-11-06 10:27:39 startup packages configure
+2026-11-06 10:27:39 configure libc-gconv-modules-extra:amd64 2.43-2ubuntu2 <none>
+2026-11-06 10:27:39 status unpacked libc-gconv-modules-extra:amd64 2.43-2ubuntu2
+2026-11-06 10:27:39 status half-configured libc-gconv-modules-extra:amd64 2.43-2ubuntu2
+2026-11-06 10:27:39 status installed libc-gconv-modules-extra:amd64 2.43-2ubuntu2
+2026-11-06 10:27:39 configure login.defs:all 1:4.17.4-2ubuntu3 <none>
+2026-11-06 10:27:39 status unpacked login.defs:all 1:4.17.4-2ubuntu3
+2026-11-06 10:27:39 status half-configured login.defs:all 1:4.17.4-2ubuntu3
+2026-11-06 10:27:39 status installed login.defs:all 1:4.17.4-2ubuntu3
+2026-11-06 10:27:39 configure gcc-16-base:amd64 16-20260322-1ubuntu1 <none>
+2026-11-06 10:27:39 status unpacked gcc-16-base:amd64 16-20260322-1ubuntu1
+2026-11-06 10:27:39 status half-configured gcc-16-base:amd64 16-20260322-1ubuntu1
+2026-11-06 10:27:39 status installed gcc-16-base:amd64 16-20260322-1ubuntu1
+2026-11-06 10:27:39 configure libaudit-common:all 1:4.1.2-1build1 <none>
+2026-11-06 10:27:39 status unpacked libaudit-common:all 1:4.1.2-1build1
+2026-11-06 10:27:39 status half-configured libaudit-common:all 1:4.1.2-1build1
+2026-11-06 10:27:39 status installed libaudit-common:all 1:4.1.2-1build1
+2026-11-06 10:27:39 configure libsemanage-common:all 3.9-1build1 <none>
+2026-11-06 10:27:39 status unpacked libsemanage-common:all 3.9-1build1
+2026-11-06 10:27:39 status half-configured libsemanage-common:all 3.9-1build1
+2026-11-06 10:27:39 status installed libsemanage-common:all 3.9-1build1
+2026-11-06 10:27:39 configure debconf:all 1.5.92 <none>
+2026-11-06 10:27:39 status unpacked debconf:all 1.5.92
+2026-11-06 10:27:39 status half-configured debconf:all 1.5.92
+2026-11-06 10:27:40 status installed debconf:all 1.5.92
+2026-11-06 10:27:40 configure ncurses-base:all 6.6+20251231-1 <none>
+2026-11-06 10:27:40 status unpacked ncurses-base:all 6.6+20251231-1
+2026-11-06 10:27:40 status half-configured ncurses-base:all 6.6+20251231-1
+2026-11-06 10:27:40 status installed ncurses-base:all 6.6+20251231-1
+2026-11-06 10:27:40 configure init-system-helpers:all 1.69 <none>
+2026-11-06 10:27:40 status unpacked init-system-helpers:all 1.69
+2026-11-06 10:27:40 status half-configured init-system-helpers:all 1.69
+2026-11-06 10:27:40 status installed init-system-helpers:all 1.69
+2026-11-06 10:27:40 configure sensible-utils:all 0.0.26build1 <none>
+2026-11-06 10:27:40 status unpacked sensible-utils:all 0.0.26build1
+2026-11-06 10:27:40 status half-configured sensible-utils:all 0.0.26build1
+2026-11-06 10:27:40 status installed sensible-utils:all 0.0.26build1
+2026-11-06 10:27:40 configure libgcc-s1:amd64 16-20260322-1ubuntu1 <none>
+2026-11-06 10:27:40 status unpacked libgcc-s1:amd64 16-20260322-1ubuntu1
+2026-11-06 10:27:40 status half-configured libgcc-s1:amd64 16-20260322-1ubuntu1
+2026-11-06 10:27:40 status installed libgcc-s1:amd64 16-20260322-1ubuntu1
+2026-11-06 10:27:40 configure libc6:amd64 2.43-2ubuntu2 <none>
+2026-11-06 10:27:40 status unpacked libc6:amd64 2.43-2ubuntu2
+2026-11-06 10:27:40 status half-configured libc6:amd64 2.43-2ubuntu2
+2026-11-06 10:27:40 status installed libc6:amd64 2.43-2ubuntu2
+2026-11-06 10:27:40 configure libdb5.3t64:amd64 5.3.28+dfsg2-10ubuntu1 <none>
+2026-11-06 10:27:40 status unpacked libdb5.3t64:amd64 5.3.28+dfsg2-10ubuntu1
+2026-11-06 10:27:40 status half-configured libdb5.3t64:amd64 5.3.28+dfsg2-10ubuntu1
+2026-11-06 10:27:40 status installed libdb5.3t64:amd64 5.3.28+dfsg2-10ubuntu1
+2026-11-06 10:27:40 configure libudev1:amd64 259.5-0ubuntu3 <none>
+2026-11-06 10:27:40 status unpacked libudev1:amd64 259.5-0ubuntu3
+2026-11-06 10:27:40 status half-configured libudev1:amd64 259.5-0ubuntu3
+2026-11-06 10:27:40 status installed libudev1:amd64 259.5-0ubuntu3
+2026-11-06 10:27:40 configure libmd0:amd64 1.1.0-2build4 <none>
+2026-11-06 10:27:40 status unpacked libmd0:amd64 1.1.0-2build4
+2026-11-06 10:27:40 status half-configured libmd0:amd64 1.1.0-2build4
+2026-11-06 10:27:40 status installed libmd0:amd64 1.1.0-2build4
+2026-11-06 10:27:40 configure libattr1:amd64 1:2.5.2-4 <none>
+2026-11-06 10:27:40 status unpacked libattr1:amd64 1:2.5.2-4
+2026-11-06 10:27:40 status half-configured libattr1:amd64 1:2.5.2-4
+2026-11-06 10:27:40 status installed libattr1:amd64 1:2.5.2-4
+2026-11-06 10:27:40 configure sysvinit-utils:amd64 3.15-5ubuntu1 <none>
+2026-11-06 10:27:40 status unpacked sysvinit-utils:amd64 3.15-5ubuntu1
+2026-11-06 10:27:40 status half-configured sysvinit-utils:amd64 3.15-5ubuntu1
+2026-11-06 10:27:40 status installed sysvinit-utils:amd64 3.15-5ubuntu1
+2026-11-06 10:27:40 configure libext2fs2t64:amd64 1.47.2-3ubuntu4 <none>
+2026-11-06 10:27:40 status unpacked libext2fs2t64:amd64 1.47.2-3ubuntu4
+2026-11-06 10:27:40 status half-configured libext2fs2t64:amd64 1.47.2-3ubuntu4
+2026-11-06 10:27:40 status installed libext2fs2t64:amd64 1.47.2-3ubuntu4
+2026-11-06 10:27:40 configure debianutils:amd64 5.23.2build1 <none>
+2026-11-06 10:27:40 status unpacked debianutils:amd64 5.23.2build1
+2026-11-06 10:27:40 status half-configured debianutils:amd64 5.23.2build1
+2026-11-06 10:27:40 status installed debianutils:amd64 5.23.2build1
+2026-11-06 10:27:40 configure mawk:amd64 1.3.4.20260129-1 <none>
+2026-11-06 10:27:40 status unpacked mawk:amd64 1.3.4.20260129-1
+2026-11-06 10:27:40 status half-configured mawk:amd64 1.3.4.20260129-1
+2026-11-06 10:27:40 status installed mawk:amd64 1.3.4.20260129-1
+2026-11-06 10:27:40 configure libdebconfclient0:amd64 0.280ubuntu1 <none>
+2026-11-06 10:27:40 status unpacked libdebconfclient0:amd64 0.280ubuntu1
+2026-11-06 10:27:40 status half-configured libdebconfclient0:amd64 0.280ubuntu1
+2026-11-06 10:27:40 status installed libdebconfclient0:amd64 0.280ubuntu1
+2026-11-06 10:27:40 configure libbz2-1.0:amd64 1.0.8-6build2 <none>
+2026-11-06 10:27:40 status unpacked libbz2-1.0:amd64 1.0.8-6build2
+2026-11-06 10:27:40 status half-configured libbz2-1.0:amd64 1.0.8-6build2
+2026-11-06 10:27:40 status installed libbz2-1.0:amd64 1.0.8-6build2
+2026-11-06 10:27:40 configure libbsd0:amd64 0.12.2-2build2 <none>
+2026-11-06 10:27:40 status unpacked libbsd0:amd64 0.12.2-2build2
+2026-11-06 10:27:40 status half-configured libbsd0:amd64 0.12.2-2build2
+2026-11-06 10:27:40 status installed libbsd0:amd64 0.12.2-2build2
+2026-11-06 10:27:40 configure libblkid1:amd64 2.41.3-3ubuntu2 <none>
+2026-11-06 10:27:40 status unpacked libblkid1:amd64 2.41.3-3ubuntu2
+2026-11-06 10:27:40 status half-configured libblkid1:amd64 2.41.3-3ubuntu2
+2026-11-06 10:27:40 status installed libblkid1:amd64 2.41.3-3ubuntu2
+2026-11-06 10:27:40 configure dash:amd64 0.5.12-12ubuntu3 <none>
+2026-11-06 10:27:40 status unpacked dash:amd64 0.5.12-12ubuntu3
+2026-11-06 10:27:40 status half-configured dash:amd64 0.5.12-12ubuntu3
+2026-11-06 10:27:40 status installed dash:amd64 0.5.12-12ubuntu3
+2026-11-06 10:27:40 configure libtinfo6:amd64 6.6+20251231-1 <none>
+2026-11-06 10:27:40 status unpacked libtinfo6:amd64 6.6+20251231-1
+2026-11-06 10:27:40 status half-configured libtinfo6:amd64 6.6+20251231-1
+2026-11-06 10:27:40 status installed libtinfo6:amd64 6.6+20251231-1
+2026-11-06 10:27:40 configure libzstd1:amd64 1.5.7+dfsg-3 <none>
+2026-11-06 10:27:40 status unpacked libzstd1:amd64 1.5.7+dfsg-3
+2026-11-06 10:27:40 status half-configured libzstd1:amd64 1.5.7+dfsg-3
+2026-11-06 10:27:40 status installed libzstd1:amd64 1.5.7+dfsg-3
+2026-11-06 10:27:40 configure liblzma5:amd64 5.8.3-1 <none>
+2026-11-06 10:27:40 status unpacked liblzma5:amd64 5.8.3-1
+2026-11-06 10:27:40 status half-configured liblzma5:amd64 5.8.3-1
+2026-11-06 10:27:40 status installed liblzma5:amd64 5.8.3-1
+2026-11-06 10:27:40 configure libc-bin:amd64 2.43-2ubuntu2 <none>
+2026-11-06 10:27:40 status unpacked libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:27:40 status half-configured libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:27:40 status installed libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:27:40 configure ncurses-bin:amd64 6.6+20251231-1 <none>
+2026-11-06 10:27:40 status unpacked ncurses-bin:amd64 6.6+20251231-1
+2026-11-06 10:27:40 status half-configured ncurses-bin:amd64 6.6+20251231-1
+2026-11-06 10:27:40 status installed ncurses-bin:amd64 6.6+20251231-1
+2026-11-06 10:27:40 configure libacl1:amd64 2.3.2-2 <none>
+2026-11-06 10:27:40 status triggers-pending libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:27:40 status unpacked libacl1:amd64 2.3.2-2
+2026-11-06 10:27:40 status half-configured libacl1:amd64 2.3.2-2
+2026-11-06 10:27:40 status installed libacl1:amd64 2.3.2-2
+2026-11-06 10:27:40 configure libsmartcols1:amd64 2.41.3-3ubuntu2 <none>
+2026-11-06 10:27:40 status unpacked libsmartcols1:amd64 2.41.3-3ubuntu2
+2026-11-06 10:27:40 status half-configured libsmartcols1:amd64 2.41.3-3ubuntu2
+2026-11-06 10:27:40 status installed libsmartcols1:amd64 2.41.3-3ubuntu2
+2026-11-06 10:27:40 configure zlib1g:amd64 1:1.3.dfsg+really1.3.1-1ubuntu3 <none>
+2026-11-06 10:27:40 status unpacked zlib1g:amd64 1:1.3.dfsg+really1.3.1-1ubuntu3
+2026-11-06 10:27:40 status half-configured zlib1g:amd64 1:1.3.dfsg+really1.3.1-1ubuntu3
+2026-11-06 10:27:40 status installed zlib1g:amd64 1:1.3.dfsg+really1.3.1-1ubuntu3
+2026-11-06 10:27:40 configure libcrypt1:amd64 1:4.5.1-1 <none>
+2026-11-06 10:27:40 status unpacked libcrypt1:amd64 1:4.5.1-1
+2026-11-06 10:27:40 status half-configured libcrypt1:amd64 1:4.5.1-1
+2026-11-06 10:27:40 status installed libcrypt1:amd64 1:4.5.1-1
+2026-11-06 10:27:40 configure libcom-err2:amd64 1.47.2-3ubuntu4 <none>
+2026-11-06 10:27:40 status unpacked libcom-err2:amd64 1.47.2-3ubuntu4
+2026-11-06 10:27:40 status half-configured libcom-err2:amd64 1.47.2-3ubuntu4
+2026-11-06 10:27:40 status installed libcom-err2:amd64 1.47.2-3ubuntu4
+2026-11-06 10:27:40 configure diffutils:amd64 1:3.12-1 <none>
+2026-11-06 10:27:40 status unpacked diffutils:amd64 1:3.12-1
+2026-11-06 10:27:40 status half-configured diffutils:amd64 1:3.12-1
+2026-11-06 10:27:40 status installed diffutils:amd64 1:3.12-1
+2026-11-06 10:27:40 configure libsystemd0:amd64 259.5-0ubuntu3 <none>
+2026-11-06 10:27:40 status unpacked libsystemd0:amd64 259.5-0ubuntu3
+2026-11-06 10:27:40 status half-configured libsystemd0:amd64 259.5-0ubuntu3
+2026-11-06 10:27:40 status installed libsystemd0:amd64 259.5-0ubuntu3
+2026-11-06 10:27:40 configure perl-base:amd64 5.40.1-7build1 <none>
+2026-11-06 10:27:40 status unpacked perl-base:amd64 5.40.1-7build1
+2026-11-06 10:27:40 status half-configured perl-base:amd64 5.40.1-7build1
+2026-11-06 10:27:40 status installed perl-base:amd64 5.40.1-7build1
+2026-11-06 10:27:40 configure openssl-provider-legacy:amd64 3.5.5-1ubuntu3 <none>
+2026-11-06 10:27:40 status unpacked openssl-provider-legacy:amd64 3.5.5-1ubuntu3
+2026-11-06 10:27:40 status half-configured openssl-provider-legacy:amd64 3.5.5-1ubuntu3
+2026-11-06 10:27:40 status installed openssl-provider-legacy:amd64 3.5.5-1ubuntu3
+2026-11-06 10:27:40 configure hostname:amd64 3.25build1 <none>
+2026-11-06 10:27:40 status unpacked hostname:amd64 3.25build1
+2026-11-06 10:27:40 status half-configured hostname:amd64 3.25build1
+2026-11-06 10:27:40 status installed hostname:amd64 3.25build1
+2026-11-06 10:27:40 configure libcap-ng0:amd64 0.8.5-4build5 <none>
+2026-11-06 10:27:40 status unpacked libcap-ng0:amd64 0.8.5-4build5
+2026-11-06 10:27:40 status half-configured libcap-ng0:amd64 0.8.5-4build5
+2026-11-06 10:27:40 status installed libcap-ng0:amd64 0.8.5-4build5
+2026-11-06 10:27:40 configure libgmp10:amd64 2:6.3.0+dfsg-5ubuntu2 <none>
+2026-11-06 10:27:40 status unpacked libgmp10:amd64 2:6.3.0+dfsg-5ubuntu2
+2026-11-06 10:27:40 status half-configured libgmp10:amd64 2:6.3.0+dfsg-5ubuntu2
+2026-11-06 10:27:40 status installed libgmp10:amd64 2:6.3.0+dfsg-5ubuntu2
+2026-11-06 10:27:40 configure libaudit1:amd64 1:4.1.2-1build1 <none>
+2026-11-06 10:27:40 status unpacked libaudit1:amd64 1:4.1.2-1build1
+2026-11-06 10:27:40 status half-configured libaudit1:amd64 1:4.1.2-1build1
+2026-11-06 10:27:40 status installed libaudit1:amd64 1:4.1.2-1build1
+2026-11-06 10:27:40 configure libproc2-0:amd64 2:4.0.4-9ubuntu1 <none>
+2026-11-06 10:27:40 status unpacked libproc2-0:amd64 2:4.0.4-9ubuntu1
+2026-11-06 10:27:40 status half-configured libproc2-0:amd64 2:4.0.4-9ubuntu1
+2026-11-06 10:27:41 status installed libproc2-0:amd64 2:4.0.4-9ubuntu1
+2026-11-06 10:27:41 configure gzip:amd64 1.14-1~exp2ubuntu1 <none>
+2026-11-06 10:27:41 status unpacked gzip:amd64 1.14-1~exp2ubuntu1
+2026-11-06 10:27:41 status half-configured gzip:amd64 1.14-1~exp2ubuntu1
+2026-11-06 10:27:41 status installed gzip:amd64 1.14-1~exp2ubuntu1
+2026-11-06 10:27:41 configure libuuid1:amd64 2.41.3-3ubuntu2 <none>
+2026-11-06 10:27:41 status unpacked libuuid1:amd64 2.41.3-3ubuntu2
+2026-11-06 10:27:41 status half-configured libuuid1:amd64 2.41.3-3ubuntu2
+2026-11-06 10:27:41 status installed libuuid1:amd64 2.41.3-3ubuntu2
+2026-11-06 10:27:41 configure libss2:amd64 1.47.2-3ubuntu4 <none>
+2026-11-06 10:27:41 status unpacked libss2:amd64 1.47.2-3ubuntu4
+2026-11-06 10:27:41 status half-configured libss2:amd64 1.47.2-3ubuntu4
+2026-11-06 10:27:41 status installed libss2:amd64 1.47.2-3ubuntu4
+2026-11-06 10:27:41 configure libsepol2:amd64 3.9-2 <none>
+2026-11-06 10:27:41 status unpacked libsepol2:amd64 3.9-2
+2026-11-06 10:27:41 status half-configured libsepol2:amd64 3.9-2
+2026-11-06 10:27:41 status installed libsepol2:amd64 3.9-2
+2026-11-06 10:27:41 configure libpcre2-8-0:amd64 10.46-1build1 <none>
+2026-11-06 10:27:41 status unpacked libpcre2-8-0:amd64 10.46-1build1
+2026-11-06 10:27:41 status half-configured libpcre2-8-0:amd64 10.46-1build1
+2026-11-06 10:27:41 status installed libpcre2-8-0:amd64 10.46-1build1
+2026-11-06 10:27:41 configure libncursesw6:amd64 6.6+20251231-1 <none>
+2026-11-06 10:27:41 status unpacked libncursesw6:amd64 6.6+20251231-1
+2026-11-06 10:27:41 status half-configured libncursesw6:amd64 6.6+20251231-1
+2026-11-06 10:27:41 status installed libncursesw6:amd64 6.6+20251231-1
+2026-11-06 10:27:41 configure logsave:amd64 1.47.2-3ubuntu4 <none>
+2026-11-06 10:27:41 status unpacked logsave:amd64 1.47.2-3ubuntu4
+2026-11-06 10:27:41 status half-configured logsave:amd64 1.47.2-3ubuntu4
+2026-11-06 10:27:41 status installed logsave:amd64 1.47.2-3ubuntu4
+2026-11-06 10:27:41 configure procps:amd64 2:4.0.4-9ubuntu1 <none>
+2026-11-06 10:27:41 status unpacked procps:amd64 2:4.0.4-9ubuntu1
+2026-11-06 10:27:41 status half-configured procps:amd64 2:4.0.4-9ubuntu1
+2026-11-06 10:27:41 status installed procps:amd64 2:4.0.4-9ubuntu1
+2026-11-06 10:27:41 configure base-files:amd64 14ubuntu6 <none>
+2026-11-06 10:27:41 status unpacked base-files:amd64 14ubuntu6
+2026-11-06 10:27:41 status half-configured base-files:amd64 14ubuntu6
+2026-11-06 10:27:41 status installed base-files:amd64 14ubuntu6
+2026-11-06 10:27:41 configure bash:amd64 5.3-2ubuntu1 <none>
+2026-11-06 10:27:41 status unpacked bash:amd64 5.3-2ubuntu1
+2026-11-06 10:27:41 status half-configured bash:amd64 5.3-2ubuntu1
+2026-11-06 10:27:41 status installed bash:amd64 5.3-2ubuntu1
+2026-11-06 10:27:41 configure bsdutils:amd64 1:2.41.3-3ubuntu2 <none>
+2026-11-06 10:27:41 status unpacked bsdutils:amd64 1:2.41.3-3ubuntu2
+2026-11-06 10:27:41 status half-configured bsdutils:amd64 1:2.41.3-3ubuntu2
+2026-11-06 10:27:41 status installed bsdutils:amd64 1:2.41.3-3ubuntu2
+2026-11-06 10:27:41 configure grep:amd64 3.12-1 <none>
+2026-11-06 10:27:41 status unpacked grep:amd64 3.12-1
+2026-11-06 10:27:41 status half-configured grep:amd64 3.12-1
+2026-11-06 10:27:41 status installed grep:amd64 3.12-1
+2026-11-06 10:27:41 configure libssl3t64:amd64 3.5.5-1ubuntu3 <none>
+2026-11-06 10:27:41 status unpacked libssl3t64:amd64 3.5.5-1ubuntu3
+2026-11-06 10:27:41 status half-configured libssl3t64:amd64 3.5.5-1ubuntu3
+2026-11-06 10:27:41 status installed libssl3t64:amd64 3.5.5-1ubuntu3
+2026-11-06 10:27:41 configure e2fsprogs:amd64 1.47.2-3ubuntu4 <none>
+2026-11-06 10:27:41 status unpacked e2fsprogs:amd64 1.47.2-3ubuntu4
+2026-11-06 10:27:41 status half-configured e2fsprogs:amd64 1.47.2-3ubuntu4
+2026-11-06 10:27:41 status installed e2fsprogs:amd64 1.47.2-3ubuntu4
+2026-11-06 10:27:41 configure libselinux1:amd64 3.9-4build1 <none>
+2026-11-06 10:27:41 status unpacked libselinux1:amd64 3.9-4build1
+2026-11-06 10:27:41 status half-configured libselinux1:amd64 3.9-4build1
+2026-11-06 10:27:41 status installed libselinux1:amd64 3.9-4build1
+2026-11-06 10:27:41 configure libpam0g:amd64 1.7.0-5ubuntu3 <none>
+2026-11-06 10:27:41 status unpacked libpam0g:amd64 1.7.0-5ubuntu3
+2026-11-06 10:27:41 status half-configured libpam0g:amd64 1.7.0-5ubuntu3
+2026-11-06 10:27:42 status installed libpam0g:amd64 1.7.0-5ubuntu3
+2026-11-06 10:27:42 configure gnu-coreutils:amd64 9.7-3ubuntu2 <none>
+2026-11-06 10:27:42 status unpacked gnu-coreutils:amd64 9.7-3ubuntu2
+2026-11-06 10:27:42 status half-configured gnu-coreutils:amd64 9.7-3ubuntu2
+2026-11-06 10:27:42 status installed gnu-coreutils:amd64 9.7-3ubuntu2
+2026-11-06 10:27:42 configure sed:amd64 4.9-2build3 <none>
+2026-11-06 10:27:42 status unpacked sed:amd64 4.9-2build3
+2026-11-06 10:27:42 status half-configured sed:amd64 4.9-2build3
+2026-11-06 10:27:42 status installed sed:amd64 4.9-2build3
+2026-11-06 10:27:42 configure findutils:amd64 4.10.0-3build2 <none>
+2026-11-06 10:27:42 status unpacked findutils:amd64 4.10.0-3build2
+2026-11-06 10:27:42 status half-configured findutils:amd64 4.10.0-3build2
+2026-11-06 10:27:42 status installed findutils:amd64 4.10.0-3build2
+2026-11-06 10:27:42 configure libmount1:amd64 2.41.3-3ubuntu2 <none>
+2026-11-06 10:27:42 status unpacked libmount1:amd64 2.41.3-3ubuntu2
+2026-11-06 10:27:42 status half-configured libmount1:amd64 2.41.3-3ubuntu2
+2026-11-06 10:27:42 status installed libmount1:amd64 2.41.3-3ubuntu2
+2026-11-06 10:27:42 configure libsemanage2:amd64 3.9-1build1 <none>
+2026-11-06 10:27:42 status unpacked libsemanage2:amd64 3.9-1build1
+2026-11-06 10:27:42 status half-configured libsemanage2:amd64 3.9-1build1
+2026-11-06 10:27:42 status installed libsemanage2:amd64 3.9-1build1
+2026-11-06 10:27:42 configure base-passwd:amd64 3.6.8 <none>
+2026-11-06 10:27:42 status unpacked base-passwd:amd64 3.6.8
+2026-11-06 10:27:42 status half-configured base-passwd:amd64 3.6.8
+2026-11-06 10:27:42 status installed base-passwd:amd64 3.6.8
+2026-11-06 10:27:42 configure tar:amd64 1.35+dfsg-4 <none>
+2026-11-06 10:27:42 status unpacked tar:amd64 1.35+dfsg-4
+2026-11-06 10:27:42 status half-configured tar:amd64 1.35+dfsg-4
+2026-11-06 10:27:42 status installed tar:amd64 1.35+dfsg-4
+2026-11-06 10:27:42 configure libpam-modules-bin:amd64 1.7.0-5ubuntu3 <none>
+2026-11-06 10:27:42 status unpacked libpam-modules-bin:amd64 1.7.0-5ubuntu3
+2026-11-06 10:27:42 status half-configured libpam-modules-bin:amd64 1.7.0-5ubuntu3
+2026-11-06 10:27:42 status installed libpam-modules-bin:amd64 1.7.0-5ubuntu3
+2026-11-06 10:27:42 configure rust-coreutils:amd64 0.8.0-0ubuntu3 <none>
+2026-11-06 10:27:42 status unpacked rust-coreutils:amd64 0.8.0-0ubuntu3
+2026-11-06 10:27:42 status half-configured rust-coreutils:amd64 0.8.0-0ubuntu3
+2026-11-06 10:27:42 status installed rust-coreutils:amd64 0.8.0-0ubuntu3
+2026-11-06 10:27:42 configure dpkg:amd64 1.23.7ubuntu1 <none>
+2026-11-06 10:27:42 status unpacked dpkg:amd64 1.23.7ubuntu1
+2026-11-06 10:27:42 status half-configured dpkg:amd64 1.23.7ubuntu1
+2026-11-06 10:27:42 status installed dpkg:amd64 1.23.7ubuntu1
+2026-11-06 10:27:42 configure mount:amd64 2.41.3-3ubuntu2 <none>
+2026-11-06 10:27:42 status unpacked mount:amd64 2.41.3-3ubuntu2
+2026-11-06 10:27:42 status half-configured mount:amd64 2.41.3-3ubuntu2
+2026-11-06 10:27:42 status installed mount:amd64 2.41.3-3ubuntu2
+2026-11-06 10:27:42 configure coreutils-from-uutils:all 0.0.0~ubuntu25 <none>
+2026-11-06 10:27:42 status unpacked coreutils-from-uutils:all 0.0.0~ubuntu25
+2026-11-06 10:27:42 status half-configured coreutils-from-uutils:all 0.0.0~ubuntu25
+2026-11-06 10:27:42 status installed coreutils-from-uutils:all 0.0.0~ubuntu25
+2026-11-06 10:27:42 configure libpam-modules:amd64 1.7.0-5ubuntu3 <none>
+2026-11-06 10:27:42 status unpacked libpam-modules:amd64 1.7.0-5ubuntu3
+2026-11-06 10:27:42 status half-configured libpam-modules:amd64 1.7.0-5ubuntu3
+2026-11-06 10:27:42 status installed libpam-modules:amd64 1.7.0-5ubuntu3
+2026-11-06 10:27:42 configure coreutils:all 9.5-1ubuntu2+0.0.0~ubuntu25 <none>
+2026-11-06 10:27:42 status unpacked coreutils:all 9.5-1ubuntu2+0.0.0~ubuntu25
+2026-11-06 10:27:42 status half-configured coreutils:all 9.5-1ubuntu2+0.0.0~ubuntu25
+2026-11-06 10:27:42 status installed coreutils:all 9.5-1ubuntu2+0.0.0~ubuntu25
+2026-11-06 10:27:42 configure passwd:amd64 1:4.17.4-2ubuntu3 <none>
+2026-11-06 10:27:42 status unpacked passwd:amd64 1:4.17.4-2ubuntu3
+2026-11-06 10:27:42 status half-configured passwd:amd64 1:4.17.4-2ubuntu3
+2026-11-06 10:27:42 status installed passwd:amd64 1:4.17.4-2ubuntu3
+2026-11-06 10:27:42 configure libpam-runtime:all 1.7.0-5ubuntu3 <none>
+2026-11-06 10:27:42 status unpacked libpam-runtime:all 1.7.0-5ubuntu3
+2026-11-06 10:27:42 status half-configured libpam-runtime:all 1.7.0-5ubuntu3
+2026-11-06 10:27:42 status installed libpam-runtime:all 1.7.0-5ubuntu3
+2026-11-06 10:27:42 configure login:amd64 1:4.16.0-2+really2.41.3-3ubuntu2 <none>
+2026-11-06 10:27:42 status unpacked login:amd64 1:4.16.0-2+really2.41.3-3ubuntu2
+2026-11-06 10:27:42 status half-configured login:amd64 1:4.16.0-2+really2.41.3-3ubuntu2
+2026-11-06 10:27:42 status installed login:amd64 1:4.16.0-2+really2.41.3-3ubuntu2
+2026-11-06 10:27:42 configure util-linux:amd64 2.41.3-3ubuntu2 <none>
+2026-11-06 10:27:42 status unpacked util-linux:amd64 2.41.3-3ubuntu2
+2026-11-06 10:27:42 status half-configured util-linux:amd64 2.41.3-3ubuntu2
+2026-11-06 10:27:42 status installed util-linux:amd64 2.41.3-3ubuntu2
+2026-11-06 10:27:42 trigproc libc-bin:amd64 2.43-2ubuntu2 <none>
+2026-11-06 10:27:42 status half-configured libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:27:42 status installed libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:27:43 startup archives unpack
+2026-11-06 10:27:43 install apt:amd64 <none> 3.2.0
+2026-11-06 10:27:43 status triggers-pending libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:27:43 status half-installed apt:amd64 3.2.0
+2026-11-06 10:27:43 status unpacked apt:amd64 3.2.0
+2026-11-06 10:27:43 install gpgv:amd64 <none> 2.4.8-4ubuntu3
+2026-11-06 10:27:43 status half-installed gpgv:amd64 2.4.8-4ubuntu3
+2026-11-06 10:27:43 status unpacked gpgv:amd64 2.4.8-4ubuntu3
+2026-11-06 10:27:43 install libapt-pkg7.0:amd64 <none> 3.2.0
+2026-11-06 10:27:43 status half-installed libapt-pkg7.0:amd64 3.2.0
+2026-11-06 10:27:43 status unpacked libapt-pkg7.0:amd64 3.2.0
+2026-11-06 10:27:43 install libgcrypt20:amd64 <none> 1.12.0-2
+2026-11-06 10:27:43 status half-installed libgcrypt20:amd64 1.12.0-2
+2026-11-06 10:27:43 status unpacked libgcrypt20:amd64 1.12.0-2
+2026-11-06 10:27:43 install libgpg-error0:amd64 <none> 1.58-2
+2026-11-06 10:27:43 status half-installed libgpg-error0:amd64 1.58-2
+2026-11-06 10:27:43 status unpacked libgpg-error0:amd64 1.58-2
+2026-11-06 10:27:43 install liblz4-1:amd64 <none> 1.10.0-8
+2026-11-06 10:27:43 status half-installed liblz4-1:amd64 1.10.0-8
+2026-11-06 10:27:43 status unpacked liblz4-1:amd64 1.10.0-8
+2026-11-06 10:27:43 install libseccomp2:amd64 <none> 2.6.0-2ubuntu5
+2026-11-06 10:27:43 status half-installed libseccomp2:amd64 2.6.0-2ubuntu5
+2026-11-06 10:27:43 status unpacked libseccomp2:amd64 2.6.0-2ubuntu5
+2026-11-06 10:27:43 install libstdc++6:amd64 <none> 16-20260322-1ubuntu1
+2026-11-06 10:27:43 status half-installed libstdc++6:amd64 16-20260322-1ubuntu1
+2026-11-06 10:27:43 status unpacked libstdc++6:amd64 16-20260322-1ubuntu1
+2026-11-06 10:27:43 install libxxhash0:amd64 <none> 0.8.3-2build1
+2026-11-06 10:27:43 status half-installed libxxhash0:amd64 0.8.3-2build1
+2026-11-06 10:27:43 status unpacked libxxhash0:amd64 0.8.3-2build1
+2026-11-06 10:27:43 install ubuntu-keyring:all <none> 2023.11.28.1build1
+2026-11-06 10:27:43 status half-installed ubuntu-keyring:all 2023.11.28.1build1
+2026-11-06 10:27:43 status unpacked ubuntu-keyring:all 2023.11.28.1build1
+2026-11-06 10:27:43 trigproc libc-bin:amd64 2.43-2ubuntu2 <none>
+2026-11-06 10:27:43 status half-configured libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:27:43 status installed libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:27:43 startup packages configure
+2026-11-06 10:27:43 configure libgpg-error0:amd64 1.58-2 <none>
+2026-11-06 10:27:43 status triggers-pending libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:27:43 status unpacked libgpg-error0:amd64 1.58-2
+2026-11-06 10:27:43 status half-configured libgpg-error0:amd64 1.58-2
+2026-11-06 10:27:43 status installed libgpg-error0:amd64 1.58-2
+2026-11-06 10:27:43 configure libgcrypt20:amd64 1.12.0-2 <none>
+2026-11-06 10:27:43 status unpacked libgcrypt20:amd64 1.12.0-2
+2026-11-06 10:27:43 status half-configured libgcrypt20:amd64 1.12.0-2
+2026-11-06 10:27:43 status installed libgcrypt20:amd64 1.12.0-2
+2026-11-06 10:27:43 configure ubuntu-keyring:all 2023.11.28.1build1 <none>
+2026-11-06 10:27:43 status unpacked ubuntu-keyring:all 2023.11.28.1build1
+2026-11-06 10:27:43 status half-configured ubuntu-keyring:all 2023.11.28.1build1
+2026-11-06 10:27:43 status installed ubuntu-keyring:all 2023.11.28.1build1
+2026-11-06 10:27:43 configure libseccomp2:amd64 2.6.0-2ubuntu5 <none>
+2026-11-06 10:27:43 status unpacked libseccomp2:amd64 2.6.0-2ubuntu5
+2026-11-06 10:27:43 status half-configured libseccomp2:amd64 2.6.0-2ubuntu5
+2026-11-06 10:27:43 status installed libseccomp2:amd64 2.6.0-2ubuntu5
+2026-11-06 10:27:43 configure gpgv:amd64 2.4.8-4ubuntu3 <none>
+2026-11-06 10:27:43 status unpacked gpgv:amd64 2.4.8-4ubuntu3
+2026-11-06 10:27:43 status half-configured gpgv:amd64 2.4.8-4ubuntu3
+2026-11-06 10:27:43 status installed gpgv:amd64 2.4.8-4ubuntu3
+2026-11-06 10:27:43 configure libxxhash0:amd64 0.8.3-2build1 <none>
+2026-11-06 10:27:43 status unpacked libxxhash0:amd64 0.8.3-2build1
+2026-11-06 10:27:43 status half-configured libxxhash0:amd64 0.8.3-2build1
+2026-11-06 10:27:43 status installed libxxhash0:amd64 0.8.3-2build1
+2026-11-06 10:27:43 configure libstdc++6:amd64 16-20260322-1ubuntu1 <none>
+2026-11-06 10:27:43 status unpacked libstdc++6:amd64 16-20260322-1ubuntu1
+2026-11-06 10:27:43 status half-configured libstdc++6:amd64 16-20260322-1ubuntu1
+2026-11-06 10:27:43 status installed libstdc++6:amd64 16-20260322-1ubuntu1
+2026-11-06 10:27:43 configure liblz4-1:amd64 1.10.0-8 <none>
+2026-11-06 10:27:43 status unpacked liblz4-1:amd64 1.10.0-8
+2026-11-06 10:27:43 status half-configured liblz4-1:amd64 1.10.0-8
+2026-11-06 10:27:43 status installed liblz4-1:amd64 1.10.0-8
+2026-11-06 10:27:43 configure libapt-pkg7.0:amd64 3.2.0 <none>
+2026-11-06 10:27:43 status unpacked libapt-pkg7.0:amd64 3.2.0
+2026-11-06 10:27:43 status half-configured libapt-pkg7.0:amd64 3.2.0
+2026-11-06 10:27:43 status installed libapt-pkg7.0:amd64 3.2.0
+2026-11-06 10:27:43 configure apt:amd64 3.2.0 <none>
+2026-11-06 10:27:43 status unpacked apt:amd64 3.2.0
+2026-11-06 10:27:43 status half-configured apt:amd64 3.2.0
+2026-11-06 10:27:44 status installed apt:amd64 3.2.0
+2026-11-06 10:27:44 trigproc libc-bin:amd64 2.43-2ubuntu2 <none>
+2026-11-06 10:27:44 status half-configured libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:27:44 status installed libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:27:44 startup archives unpack
+2026-11-06 10:27:44 upgrade apt:amd64 3.2.0 3.2.0
+2026-11-06 10:27:44 status triggers-pending libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:27:44 status half-configured apt:amd64 3.2.0
+2026-11-06 10:27:44 status unpacked apt:amd64 3.2.0
+2026-11-06 10:27:44 status half-installed apt:amd64 3.2.0
+2026-11-06 10:27:44 status unpacked apt:amd64 3.2.0
+2026-11-06 10:27:44 startup packages configure
+2026-11-06 10:27:44 configure apt:amd64 3.2.0 <none>
+2026-11-06 10:27:44 status unpacked apt:amd64 3.2.0
+2026-11-06 10:27:44 status half-configured apt:amd64 3.2.0
+2026-11-06 10:27:45 status installed apt:amd64 3.2.0
+2026-11-06 10:27:45 startup packages configure
+2026-11-06 10:27:45 trigproc libc-bin:amd64 2.43-2ubuntu2 <none>
+2026-11-06 10:27:45 status half-configured libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:27:45 status installed libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:27:45 startup archives unpack
+2026-11-06 10:27:45 upgrade base-files:amd64 14ubuntu6 14ubuntu6
+2026-11-06 10:27:45 status half-configured base-files:amd64 14ubuntu6
+2026-11-06 10:27:45 status unpacked base-files:amd64 14ubuntu6
+2026-11-06 10:27:45 status half-installed base-files:amd64 14ubuntu6
+2026-11-06 10:27:45 status unpacked base-files:amd64 14ubuntu6
+2026-11-06 10:27:45 startup packages configure
+2026-11-06 10:27:45 configure base-files:amd64 14ubuntu6 <none>
+2026-11-06 10:27:45 status unpacked base-files:amd64 14ubuntu6
+2026-11-06 10:27:45 status half-configured base-files:amd64 14ubuntu6
+2026-11-06 10:27:45 status installed base-files:amd64 14ubuntu6
+2026-11-06 10:27:45 startup packages configure
+2026-11-06 10:27:46 startup archives unpack
+2026-11-06 10:27:46 upgrade base-passwd:amd64 3.6.8 3.6.8
+2026-11-06 10:27:46 status half-configured base-passwd:amd64 3.6.8
+2026-11-06 10:27:46 status unpacked base-passwd:amd64 3.6.8
+2026-11-06 10:27:46 status half-installed base-passwd:amd64 3.6.8
+2026-11-06 10:27:46 status unpacked base-passwd:amd64 3.6.8
+2026-11-06 10:27:46 startup packages configure
+2026-11-06 10:27:46 configure base-passwd:amd64 3.6.8 <none>
+2026-11-06 10:27:46 status unpacked base-passwd:amd64 3.6.8
+2026-11-06 10:27:46 status half-configured base-passwd:amd64 3.6.8
+2026-11-06 10:27:46 status installed base-passwd:amd64 3.6.8
+2026-11-06 10:27:46 startup packages configure
+2026-11-06 10:27:46 startup archives unpack
+2026-11-06 10:27:46 upgrade bash:amd64 5.3-2ubuntu1 5.3-2ubuntu1
+2026-11-06 10:27:46 status half-configured bash:amd64 5.3-2ubuntu1
+2026-11-06 10:27:46 status unpacked bash:amd64 5.3-2ubuntu1
+2026-11-06 10:27:46 status half-installed bash:amd64 5.3-2ubuntu1
+2026-11-06 10:27:46 status triggers-pending debianutils:amd64 5.23.2build1
+2026-11-06 10:27:46 status unpacked bash:amd64 5.3-2ubuntu1
+2026-11-06 10:27:46 startup packages configure
+2026-11-06 10:27:46 configure bash:amd64 5.3-2ubuntu1 <none>
+2026-11-06 10:27:46 status unpacked bash:amd64 5.3-2ubuntu1
+2026-11-06 10:27:46 status half-configured bash:amd64 5.3-2ubuntu1
+2026-11-06 10:27:46 status installed bash:amd64 5.3-2ubuntu1
+2026-11-06 10:27:46 startup packages configure
+2026-11-06 10:27:46 trigproc debianutils:amd64 5.23.2build1 <none>
+2026-11-06 10:27:46 status half-configured debianutils:amd64 5.23.2build1
+2026-11-06 10:27:46 status installed debianutils:amd64 5.23.2build1
+2026-11-06 10:27:47 startup archives unpack
+2026-11-06 10:27:47 upgrade bsdutils:amd64 1:2.41.3-3ubuntu2 1:2.41.3-3ubuntu2
+2026-11-06 10:27:47 status half-configured bsdutils:amd64 1:2.41.3-3ubuntu2
+2026-11-06 10:27:47 status unpacked bsdutils:amd64 1:2.41.3-3ubuntu2
+2026-11-06 10:27:47 status half-installed bsdutils:amd64 1:2.41.3-3ubuntu2
+2026-11-06 10:27:47 status unpacked bsdutils:amd64 1:2.41.3-3ubuntu2
+2026-11-06 10:27:47 startup packages configure
+2026-11-06 10:27:47 configure bsdutils:amd64 1:2.41.3-3ubuntu2 <none>
+2026-11-06 10:27:47 status unpacked bsdutils:amd64 1:2.41.3-3ubuntu2
+2026-11-06 10:27:47 status half-configured bsdutils:amd64 1:2.41.3-3ubuntu2
+2026-11-06 10:27:47 status installed bsdutils:amd64 1:2.41.3-3ubuntu2
+2026-11-06 10:27:47 startup archives unpack
+2026-11-06 10:27:47 upgrade coreutils:all 9.5-1ubuntu2+0.0.0~ubuntu25 9.5-1ubuntu2+0.0.0~ubuntu25
+2026-11-06 10:27:47 status half-configured coreutils:all 9.5-1ubuntu2+0.0.0~ubuntu25
+2026-11-06 10:27:47 status unpacked coreutils:all 9.5-1ubuntu2+0.0.0~ubuntu25
+2026-11-06 10:27:47 status half-installed coreutils:all 9.5-1ubuntu2+0.0.0~ubuntu25
+2026-11-06 10:27:47 status unpacked coreutils:all 9.5-1ubuntu2+0.0.0~ubuntu25
+2026-11-06 10:27:47 startup packages configure
+2026-11-06 10:27:47 configure coreutils:all 9.5-1ubuntu2+0.0.0~ubuntu25 <none>
+2026-11-06 10:27:47 status unpacked coreutils:all 9.5-1ubuntu2+0.0.0~ubuntu25
+2026-11-06 10:27:47 status half-configured coreutils:all 9.5-1ubuntu2+0.0.0~ubuntu25
+2026-11-06 10:27:47 status installed coreutils:all 9.5-1ubuntu2+0.0.0~ubuntu25
+2026-11-06 10:27:47 startup packages configure
+2026-11-06 10:27:47 startup archives unpack
+2026-11-06 10:27:47 upgrade coreutils-from-uutils:all 0.0.0~ubuntu25 0.0.0~ubuntu25
+2026-11-06 10:27:47 status half-configured coreutils-from-uutils:all 0.0.0~ubuntu25
+2026-11-06 10:27:47 status unpacked coreutils-from-uutils:all 0.0.0~ubuntu25
+2026-11-06 10:27:47 status half-installed coreutils-from-uutils:all 0.0.0~ubuntu25
+2026-11-06 10:27:47 status unpacked coreutils-from-uutils:all 0.0.0~ubuntu25
+2026-11-06 10:27:47 startup packages configure
+2026-11-06 10:27:47 configure coreutils-from-uutils:all 0.0.0~ubuntu25 <none>
+2026-11-06 10:27:47 status unpacked coreutils-from-uutils:all 0.0.0~ubuntu25
+2026-11-06 10:27:47 status half-configured coreutils-from-uutils:all 0.0.0~ubuntu25
+2026-11-06 10:27:47 status installed coreutils-from-uutils:all 0.0.0~ubuntu25
+2026-11-06 10:27:47 startup packages configure
+2026-11-06 10:27:48 startup archives unpack
+2026-11-06 10:27:48 upgrade dash:amd64 0.5.12-12ubuntu3 0.5.12-12ubuntu3
+2026-11-06 10:27:48 status half-configured dash:amd64 0.5.12-12ubuntu3
+2026-11-06 10:27:48 status unpacked dash:amd64 0.5.12-12ubuntu3
+2026-11-06 10:27:48 status half-installed dash:amd64 0.5.12-12ubuntu3
+2026-11-06 10:27:48 status triggers-pending debianutils:amd64 5.23.2build1
+2026-11-06 10:27:48 status unpacked dash:amd64 0.5.12-12ubuntu3
+2026-11-06 10:27:48 startup packages configure
+2026-11-06 10:27:48 configure dash:amd64 0.5.12-12ubuntu3 <none>
+2026-11-06 10:27:48 status unpacked dash:amd64 0.5.12-12ubuntu3
+2026-11-06 10:27:48 status half-configured dash:amd64 0.5.12-12ubuntu3
+2026-11-06 10:27:48 status installed dash:amd64 0.5.12-12ubuntu3
+2026-11-06 10:27:48 startup packages configure
+2026-11-06 10:27:48 trigproc debianutils:amd64 5.23.2build1 <none>
+2026-11-06 10:27:48 status half-configured debianutils:amd64 5.23.2build1
+2026-11-06 10:27:48 status installed debianutils:amd64 5.23.2build1
+2026-11-06 10:27:48 startup archives unpack
+2026-11-06 10:27:48 upgrade debconf:all 1.5.92 1.5.92
+2026-11-06 10:27:48 status half-configured debconf:all 1.5.92
+2026-11-06 10:27:48 status unpacked debconf:all 1.5.92
+2026-11-06 10:27:48 status half-installed debconf:all 1.5.92
+2026-11-06 10:27:48 status unpacked debconf:all 1.5.92
+2026-11-06 10:27:48 startup packages configure
+2026-11-06 10:27:48 configure debconf:all 1.5.92 <none>
+2026-11-06 10:27:48 status unpacked debconf:all 1.5.92
+2026-11-06 10:27:48 status half-configured debconf:all 1.5.92
+2026-11-06 10:27:49 status installed debconf:all 1.5.92
+2026-11-06 10:27:49 startup packages configure
+2026-11-06 10:27:49 startup archives unpack
+2026-11-06 10:27:49 upgrade debianutils:amd64 5.23.2build1 5.23.2build1
+2026-11-06 10:27:49 status half-configured debianutils:amd64 5.23.2build1
+2026-11-06 10:27:49 status unpacked debianutils:amd64 5.23.2build1
+2026-11-06 10:27:49 status half-installed debianutils:amd64 5.23.2build1
+2026-11-06 10:27:49 status unpacked debianutils:amd64 5.23.2build1
+2026-11-06 10:27:49 startup packages configure
+2026-11-06 10:27:49 configure debianutils:amd64 5.23.2build1 <none>
+2026-11-06 10:27:49 status unpacked debianutils:amd64 5.23.2build1
+2026-11-06 10:27:49 status half-configured debianutils:amd64 5.23.2build1
+2026-11-06 10:27:49 status installed debianutils:amd64 5.23.2build1
+2026-11-06 10:27:49 startup packages configure
+2026-11-06 10:27:49 startup archives unpack
+2026-11-06 10:27:49 upgrade diffutils:amd64 1:3.12-1 1:3.12-1
+2026-11-06 10:27:49 status half-configured diffutils:amd64 1:3.12-1
+2026-11-06 10:27:49 status unpacked diffutils:amd64 1:3.12-1
+2026-11-06 10:27:49 status half-installed diffutils:amd64 1:3.12-1
+2026-11-06 10:27:49 status unpacked diffutils:amd64 1:3.12-1
+2026-11-06 10:27:49 startup packages configure
+2026-11-06 10:27:49 configure diffutils:amd64 1:3.12-1 <none>
+2026-11-06 10:27:49 status unpacked diffutils:amd64 1:3.12-1
+2026-11-06 10:27:49 status half-configured diffutils:amd64 1:3.12-1
+2026-11-06 10:27:49 status installed diffutils:amd64 1:3.12-1
+2026-11-06 10:27:49 startup packages configure
+2026-11-06 10:27:50 startup archives unpack
+2026-11-06 10:27:50 upgrade dpkg:amd64 1.23.7ubuntu1 1.23.7ubuntu1
+2026-11-06 10:27:50 status half-configured dpkg:amd64 1.23.7ubuntu1
+2026-11-06 10:27:50 status unpacked dpkg:amd64 1.23.7ubuntu1
+2026-11-06 10:27:50 status half-installed dpkg:amd64 1.23.7ubuntu1
+2026-11-06 10:27:50 status unpacked dpkg:amd64 1.23.7ubuntu1
+2026-11-06 10:27:50 startup packages configure
+2026-11-06 10:27:50 configure dpkg:amd64 1.23.7ubuntu1 <none>
+2026-11-06 10:27:50 status unpacked dpkg:amd64 1.23.7ubuntu1
+2026-11-06 10:27:50 status half-configured dpkg:amd64 1.23.7ubuntu1
+2026-11-06 10:27:50 status installed dpkg:amd64 1.23.7ubuntu1
+2026-11-06 10:27:50 startup packages configure
+2026-11-06 10:27:50 startup archives unpack
+2026-11-06 10:27:50 upgrade e2fsprogs:amd64 1.47.2-3ubuntu4 1.47.2-3ubuntu4
+2026-11-06 10:27:50 status half-configured e2fsprogs:amd64 1.47.2-3ubuntu4
+2026-11-06 10:27:50 status unpacked e2fsprogs:amd64 1.47.2-3ubuntu4
+2026-11-06 10:27:50 status half-installed e2fsprogs:amd64 1.47.2-3ubuntu4
+2026-11-06 10:27:50 status unpacked e2fsprogs:amd64 1.47.2-3ubuntu4
+2026-11-06 10:27:50 startup packages configure
+2026-11-06 10:27:50 configure e2fsprogs:amd64 1.47.2-3ubuntu4 <none>
+2026-11-06 10:27:50 status unpacked e2fsprogs:amd64 1.47.2-3ubuntu4
+2026-11-06 10:27:50 status half-configured e2fsprogs:amd64 1.47.2-3ubuntu4
+2026-11-06 10:27:51 status installed e2fsprogs:amd64 1.47.2-3ubuntu4
+2026-11-06 10:27:51 startup archives unpack
+2026-11-06 10:27:51 upgrade findutils:amd64 4.10.0-3build2 4.10.0-3build2
+2026-11-06 10:27:51 status half-configured findutils:amd64 4.10.0-3build2
+2026-11-06 10:27:51 status unpacked findutils:amd64 4.10.0-3build2
+2026-11-06 10:27:51 status half-installed findutils:amd64 4.10.0-3build2
+2026-11-06 10:27:51 status unpacked findutils:amd64 4.10.0-3build2
+2026-11-06 10:27:51 startup packages configure
+2026-11-06 10:27:51 configure findutils:amd64 4.10.0-3build2 <none>
+2026-11-06 10:27:51 status unpacked findutils:amd64 4.10.0-3build2
+2026-11-06 10:27:51 status half-configured findutils:amd64 4.10.0-3build2
+2026-11-06 10:27:51 status installed findutils:amd64 4.10.0-3build2
+2026-11-06 10:27:51 startup packages configure
+2026-11-06 10:27:51 startup archives unpack
+2026-11-06 10:27:51 upgrade gcc-16-base:amd64 16-20260322-1ubuntu1 16-20260322-1ubuntu1
+2026-11-06 10:27:51 status half-configured gcc-16-base:amd64 16-20260322-1ubuntu1
+2026-11-06 10:27:51 status unpacked gcc-16-base:amd64 16-20260322-1ubuntu1
+2026-11-06 10:27:51 status half-installed gcc-16-base:amd64 16-20260322-1ubuntu1
+2026-11-06 10:27:51 status unpacked gcc-16-base:amd64 16-20260322-1ubuntu1
+2026-11-06 10:27:51 startup packages configure
+2026-11-06 10:27:51 configure gcc-16-base:amd64 16-20260322-1ubuntu1 <none>
+2026-11-06 10:27:51 status unpacked gcc-16-base:amd64 16-20260322-1ubuntu1
+2026-11-06 10:27:51 status half-configured gcc-16-base:amd64 16-20260322-1ubuntu1
+2026-11-06 10:27:51 status installed gcc-16-base:amd64 16-20260322-1ubuntu1
+2026-11-06 10:27:51 startup packages configure
+2026-11-06 10:27:52 startup archives unpack
+2026-11-06 10:27:52 upgrade gnu-coreutils:amd64 9.7-3ubuntu2 9.7-3ubuntu2
+2026-11-06 10:27:52 status half-configured gnu-coreutils:amd64 9.7-3ubuntu2
+2026-11-06 10:27:52 status unpacked gnu-coreutils:amd64 9.7-3ubuntu2
+2026-11-06 10:27:52 status half-installed gnu-coreutils:amd64 9.7-3ubuntu2
+2026-11-06 10:27:52 status unpacked gnu-coreutils:amd64 9.7-3ubuntu2
+2026-11-06 10:27:52 startup packages configure
+2026-11-06 10:27:52 configure gnu-coreutils:amd64 9.7-3ubuntu2 <none>
+2026-11-06 10:27:52 status unpacked gnu-coreutils:amd64 9.7-3ubuntu2
+2026-11-06 10:27:52 status half-configured gnu-coreutils:amd64 9.7-3ubuntu2
+2026-11-06 10:27:52 status installed gnu-coreutils:amd64 9.7-3ubuntu2
+2026-11-06 10:27:52 startup packages configure
+2026-11-06 10:27:52 startup archives unpack
+2026-11-06 10:27:52 upgrade gpgv:amd64 2.4.8-4ubuntu3 2.4.8-4ubuntu3
+2026-11-06 10:27:52 status half-configured gpgv:amd64 2.4.8-4ubuntu3
+2026-11-06 10:27:52 status unpacked gpgv:amd64 2.4.8-4ubuntu3
+2026-11-06 10:27:52 status half-installed gpgv:amd64 2.4.8-4ubuntu3
+2026-11-06 10:27:52 status unpacked gpgv:amd64 2.4.8-4ubuntu3
+2026-11-06 10:27:52 startup packages configure
+2026-11-06 10:27:52 configure gpgv:amd64 2.4.8-4ubuntu3 <none>
+2026-11-06 10:27:52 status unpacked gpgv:amd64 2.4.8-4ubuntu3
+2026-11-06 10:27:52 status half-configured gpgv:amd64 2.4.8-4ubuntu3
+2026-11-06 10:27:52 status installed gpgv:amd64 2.4.8-4ubuntu3
+2026-11-06 10:27:52 startup packages configure
+2026-11-06 10:27:52 startup archives unpack
+2026-11-06 10:27:52 upgrade grep:amd64 3.12-1 3.12-1
+2026-11-06 10:27:52 status half-configured grep:amd64 3.12-1
+2026-11-06 10:27:52 status unpacked grep:amd64 3.12-1
+2026-11-06 10:27:52 status half-installed grep:amd64 3.12-1
+2026-11-06 10:27:52 status unpacked grep:amd64 3.12-1
+2026-11-06 10:27:52 startup packages configure
+2026-11-06 10:27:52 configure grep:amd64 3.12-1 <none>
+2026-11-06 10:27:52 status unpacked grep:amd64 3.12-1
+2026-11-06 10:27:52 status half-configured grep:amd64 3.12-1
+2026-11-06 10:27:52 status installed grep:amd64 3.12-1
+2026-11-06 10:27:52 startup packages configure
+2026-11-06 10:27:53 startup archives unpack
+2026-11-06 10:27:53 upgrade gzip:amd64 1.14-1~exp2ubuntu1 1.14-1~exp2ubuntu1
+2026-11-06 10:27:53 status half-configured gzip:amd64 1.14-1~exp2ubuntu1
+2026-11-06 10:27:53 status unpacked gzip:amd64 1.14-1~exp2ubuntu1
+2026-11-06 10:27:53 status half-installed gzip:amd64 1.14-1~exp2ubuntu1
+2026-11-06 10:27:53 status unpacked gzip:amd64 1.14-1~exp2ubuntu1
+2026-11-06 10:27:53 startup packages configure
+2026-11-06 10:27:53 configure gzip:amd64 1.14-1~exp2ubuntu1 <none>
+2026-11-06 10:27:53 status unpacked gzip:amd64 1.14-1~exp2ubuntu1
+2026-11-06 10:27:53 status half-configured gzip:amd64 1.14-1~exp2ubuntu1
+2026-11-06 10:27:53 status installed gzip:amd64 1.14-1~exp2ubuntu1
+2026-11-06 10:27:53 startup packages configure
+2026-11-06 10:27:53 startup archives unpack
+2026-11-06 10:27:53 upgrade hostname:amd64 3.25build1 3.25build1
+2026-11-06 10:27:53 status half-configured hostname:amd64 3.25build1
+2026-11-06 10:27:53 status unpacked hostname:amd64 3.25build1
+2026-11-06 10:27:53 status half-installed hostname:amd64 3.25build1
+2026-11-06 10:27:53 status unpacked hostname:amd64 3.25build1
+2026-11-06 10:27:53 startup packages configure
+2026-11-06 10:27:53 configure hostname:amd64 3.25build1 <none>
+2026-11-06 10:27:53 status unpacked hostname:amd64 3.25build1
+2026-11-06 10:27:53 status half-configured hostname:amd64 3.25build1
+2026-11-06 10:27:53 status installed hostname:amd64 3.25build1
+2026-11-06 10:27:53 startup packages configure
+2026-11-06 10:27:53 startup archives unpack
+2026-11-06 10:27:53 upgrade init-system-helpers:all 1.69 1.69
+2026-11-06 10:27:53 status half-configured init-system-helpers:all 1.69
+2026-11-06 10:27:53 status unpacked init-system-helpers:all 1.69
+2026-11-06 10:27:53 status half-installed init-system-helpers:all 1.69
+2026-11-06 10:27:53 status unpacked init-system-helpers:all 1.69
+2026-11-06 10:27:53 startup packages configure
+2026-11-06 10:27:53 configure init-system-helpers:all 1.69 <none>
+2026-11-06 10:27:53 status unpacked init-system-helpers:all 1.69
+2026-11-06 10:27:53 status half-configured init-system-helpers:all 1.69
+2026-11-06 10:27:53 status installed init-system-helpers:all 1.69
+2026-11-06 10:27:53 startup packages configure
+2026-11-06 10:27:54 startup archives unpack
+2026-11-06 10:27:54 upgrade libacl1:amd64 2.3.2-2 2.3.2-2
+2026-11-06 10:27:54 status triggers-pending libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:27:54 status half-configured libacl1:amd64 2.3.2-2
+2026-11-06 10:27:54 status unpacked libacl1:amd64 2.3.2-2
+2026-11-06 10:27:54 status half-installed libacl1:amd64 2.3.2-2
+2026-11-06 10:27:54 status unpacked libacl1:amd64 2.3.2-2
+2026-11-06 10:27:54 startup packages configure
+2026-11-06 10:27:54 configure libacl1:amd64 2.3.2-2 <none>
+2026-11-06 10:27:54 status unpacked libacl1:amd64 2.3.2-2
+2026-11-06 10:27:54 status half-configured libacl1:amd64 2.3.2-2
+2026-11-06 10:27:54 status installed libacl1:amd64 2.3.2-2
+2026-11-06 10:27:54 startup packages configure
+2026-11-06 10:27:54 trigproc libc-bin:amd64 2.43-2ubuntu2 <none>
+2026-11-06 10:27:54 status half-configured libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:27:54 status installed libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:27:54 startup archives unpack
+2026-11-06 10:27:54 upgrade libapt-pkg7.0:amd64 3.2.0 3.2.0
+2026-11-06 10:27:54 status triggers-pending libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:27:54 status half-configured libapt-pkg7.0:amd64 3.2.0
+2026-11-06 10:27:54 status unpacked libapt-pkg7.0:amd64 3.2.0
+2026-11-06 10:27:54 status half-installed libapt-pkg7.0:amd64 3.2.0
+2026-11-06 10:27:54 status unpacked libapt-pkg7.0:amd64 3.2.0
+2026-11-06 10:27:54 startup packages configure
+2026-11-06 10:27:54 configure libapt-pkg7.0:amd64 3.2.0 <none>
+2026-11-06 10:27:54 status unpacked libapt-pkg7.0:amd64 3.2.0
+2026-11-06 10:27:54 status half-configured libapt-pkg7.0:amd64 3.2.0
+2026-11-06 10:27:54 status installed libapt-pkg7.0:amd64 3.2.0
+2026-11-06 10:27:54 startup packages configure
+2026-11-06 10:27:54 trigproc libc-bin:amd64 2.43-2ubuntu2 <none>
+2026-11-06 10:27:54 status half-configured libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:27:54 status installed libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:27:55 startup archives unpack
+2026-11-06 10:27:55 upgrade libattr1:amd64 1:2.5.2-4 1:2.5.2-4
+2026-11-06 10:27:55 status triggers-pending libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:27:55 status half-configured libattr1:amd64 1:2.5.2-4
+2026-11-06 10:27:55 status unpacked libattr1:amd64 1:2.5.2-4
+2026-11-06 10:27:55 status half-installed libattr1:amd64 1:2.5.2-4
+2026-11-06 10:27:55 status unpacked libattr1:amd64 1:2.5.2-4
+2026-11-06 10:27:55 startup packages configure
+2026-11-06 10:27:55 configure libattr1:amd64 1:2.5.2-4 <none>
+2026-11-06 10:27:55 status unpacked libattr1:amd64 1:2.5.2-4
+2026-11-06 10:27:55 status half-configured libattr1:amd64 1:2.5.2-4
+2026-11-06 10:27:55 status installed libattr1:amd64 1:2.5.2-4
+2026-11-06 10:27:55 startup packages configure
+2026-11-06 10:27:55 trigproc libc-bin:amd64 2.43-2ubuntu2 <none>
+2026-11-06 10:27:55 status half-configured libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:27:55 status installed libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:27:55 startup archives unpack
+2026-11-06 10:27:55 upgrade libaudit-common:all 1:4.1.2-1build1 1:4.1.2-1build1
+2026-11-06 10:27:55 status half-configured libaudit-common:all 1:4.1.2-1build1
+2026-11-06 10:27:55 status unpacked libaudit-common:all 1:4.1.2-1build1
+2026-11-06 10:27:55 status half-installed libaudit-common:all 1:4.1.2-1build1
+2026-11-06 10:27:55 status unpacked libaudit-common:all 1:4.1.2-1build1
+2026-11-06 10:27:55 startup packages configure
+2026-11-06 10:27:55 configure libaudit-common:all 1:4.1.2-1build1 <none>
+2026-11-06 10:27:55 status unpacked libaudit-common:all 1:4.1.2-1build1
+2026-11-06 10:27:55 status half-configured libaudit-common:all 1:4.1.2-1build1
+2026-11-06 10:27:55 status installed libaudit-common:all 1:4.1.2-1build1
+2026-11-06 10:27:55 startup packages configure
+2026-11-06 10:27:55 startup archives unpack
+2026-11-06 10:27:55 upgrade libaudit1:amd64 1:4.1.2-1build1 1:4.1.2-1build1
+2026-11-06 10:27:55 status triggers-pending libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:27:55 status half-configured libaudit1:amd64 1:4.1.2-1build1
+2026-11-06 10:27:55 status unpacked libaudit1:amd64 1:4.1.2-1build1
+2026-11-06 10:27:55 status half-installed libaudit1:amd64 1:4.1.2-1build1
+2026-11-06 10:27:55 status unpacked libaudit1:amd64 1:4.1.2-1build1
+2026-11-06 10:27:55 startup packages configure
+2026-11-06 10:27:55 configure libaudit1:amd64 1:4.1.2-1build1 <none>
+2026-11-06 10:27:55 status unpacked libaudit1:amd64 1:4.1.2-1build1
+2026-11-06 10:27:55 status half-configured libaudit1:amd64 1:4.1.2-1build1
+2026-11-06 10:27:55 status installed libaudit1:amd64 1:4.1.2-1build1
+2026-11-06 10:27:55 startup packages configure
+2026-11-06 10:27:55 trigproc libc-bin:amd64 2.43-2ubuntu2 <none>
+2026-11-06 10:27:55 status half-configured libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:27:55 status installed libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:27:56 startup archives unpack
+2026-11-06 10:27:56 upgrade libblkid1:amd64 2.41.3-3ubuntu2 2.41.3-3ubuntu2
+2026-11-06 10:27:56 status triggers-pending libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:27:56 status half-configured libblkid1:amd64 2.41.3-3ubuntu2
+2026-11-06 10:27:56 status unpacked libblkid1:amd64 2.41.3-3ubuntu2
+2026-11-06 10:27:56 status half-installed libblkid1:amd64 2.41.3-3ubuntu2
+2026-11-06 10:27:56 status unpacked libblkid1:amd64 2.41.3-3ubuntu2
+2026-11-06 10:27:56 startup packages configure
+2026-11-06 10:27:56 configure libblkid1:amd64 2.41.3-3ubuntu2 <none>
+2026-11-06 10:27:56 status unpacked libblkid1:amd64 2.41.3-3ubuntu2
+2026-11-06 10:27:56 status half-configured libblkid1:amd64 2.41.3-3ubuntu2
+2026-11-06 10:27:56 status installed libblkid1:amd64 2.41.3-3ubuntu2
+2026-11-06 10:27:56 startup packages configure
+2026-11-06 10:27:56 trigproc libc-bin:amd64 2.43-2ubuntu2 <none>
+2026-11-06 10:27:56 status half-configured libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:27:56 status installed libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:27:56 startup archives unpack
+2026-11-06 10:27:56 upgrade libbsd0:amd64 0.12.2-2build2 0.12.2-2build2
+2026-11-06 10:27:56 status triggers-pending libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:27:56 status half-configured libbsd0:amd64 0.12.2-2build2
+2026-11-06 10:27:56 status unpacked libbsd0:amd64 0.12.2-2build2
+2026-11-06 10:27:56 status half-installed libbsd0:amd64 0.12.2-2build2
+2026-11-06 10:27:56 status unpacked libbsd0:amd64 0.12.2-2build2
+2026-11-06 10:27:56 startup packages configure
+2026-11-06 10:27:56 configure libbsd0:amd64 0.12.2-2build2 <none>
+2026-11-06 10:27:56 status unpacked libbsd0:amd64 0.12.2-2build2
+2026-11-06 10:27:56 status half-configured libbsd0:amd64 0.12.2-2build2
+2026-11-06 10:27:56 status installed libbsd0:amd64 0.12.2-2build2
+2026-11-06 10:27:56 trigproc libc-bin:amd64 2.43-2ubuntu2 <none>
+2026-11-06 10:27:56 status half-configured libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:27:56 status installed libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:27:56 startup archives unpack
+2026-11-06 10:27:56 upgrade libbz2-1.0:amd64 1.0.8-6build2 1.0.8-6build2
+2026-11-06 10:27:56 status triggers-pending libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:27:56 status half-configured libbz2-1.0:amd64 1.0.8-6build2
+2026-11-06 10:27:56 status unpacked libbz2-1.0:amd64 1.0.8-6build2
+2026-11-06 10:27:56 status half-installed libbz2-1.0:amd64 1.0.8-6build2
+2026-11-06 10:27:56 status unpacked libbz2-1.0:amd64 1.0.8-6build2
+2026-11-06 10:27:56 startup packages configure
+2026-11-06 10:27:56 configure libbz2-1.0:amd64 1.0.8-6build2 <none>
+2026-11-06 10:27:56 status unpacked libbz2-1.0:amd64 1.0.8-6build2
+2026-11-06 10:27:56 status half-configured libbz2-1.0:amd64 1.0.8-6build2
+2026-11-06 10:27:56 status installed libbz2-1.0:amd64 1.0.8-6build2
+2026-11-06 10:27:56 startup packages configure
+2026-11-06 10:27:56 trigproc libc-bin:amd64 2.43-2ubuntu2 <none>
+2026-11-06 10:27:56 status half-configured libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:27:56 status installed libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:27:57 startup archives unpack
+2026-11-06 10:27:57 upgrade libc-bin:amd64 2.43-2ubuntu2 2.43-2ubuntu2
+2026-11-06 10:27:57 status half-configured libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:27:57 status unpacked libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:27:57 status half-installed libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:27:57 status unpacked libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:27:57 startup packages configure
+2026-11-06 10:27:57 configure libc-bin:amd64 2.43-2ubuntu2 <none>
+2026-11-06 10:27:57 status unpacked libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:27:57 status half-configured libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:27:57 status installed libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:27:57 startup packages configure
+2026-11-06 10:27:57 startup archives unpack
+2026-11-06 10:27:57 upgrade libc-gconv-modules-extra:amd64 2.43-2ubuntu2 2.43-2ubuntu2
+2026-11-06 10:27:57 status half-configured libc-gconv-modules-extra:amd64 2.43-2ubuntu2
+2026-11-06 10:27:57 status unpacked libc-gconv-modules-extra:amd64 2.43-2ubuntu2
+2026-11-06 10:27:57 status half-installed libc-gconv-modules-extra:amd64 2.43-2ubuntu2
+2026-11-06 10:27:57 status unpacked libc-gconv-modules-extra:amd64 2.43-2ubuntu2
+2026-11-06 10:27:57 startup packages configure
+2026-11-06 10:27:57 configure libc-gconv-modules-extra:amd64 2.43-2ubuntu2 <none>
+2026-11-06 10:27:57 status unpacked libc-gconv-modules-extra:amd64 2.43-2ubuntu2
+2026-11-06 10:27:57 status half-configured libc-gconv-modules-extra:amd64 2.43-2ubuntu2
+2026-11-06 10:27:57 status installed libc-gconv-modules-extra:amd64 2.43-2ubuntu2
+2026-11-06 10:27:57 startup packages configure
+2026-11-06 10:27:57 startup archives unpack
+2026-11-06 10:27:58 upgrade libc6:amd64 2.43-2ubuntu2 2.43-2ubuntu2
+2026-11-06 10:27:58 status triggers-pending libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:27:58 status half-configured libc6:amd64 2.43-2ubuntu2
+2026-11-06 10:27:58 status unpacked libc6:amd64 2.43-2ubuntu2
+2026-11-06 10:27:58 status half-installed libc6:amd64 2.43-2ubuntu2
+2026-11-06 10:27:58 status unpacked libc6:amd64 2.43-2ubuntu2
+2026-11-06 10:27:58 startup packages configure
+2026-11-06 10:27:58 configure libc6:amd64 2.43-2ubuntu2 <none>
+2026-11-06 10:27:58 status unpacked libc6:amd64 2.43-2ubuntu2
+2026-11-06 10:27:58 status half-configured libc6:amd64 2.43-2ubuntu2
+2026-11-06 10:27:58 status installed libc6:amd64 2.43-2ubuntu2
+2026-11-06 10:27:58 startup packages configure
+2026-11-06 10:27:58 trigproc libc-bin:amd64 2.43-2ubuntu2 <none>
+2026-11-06 10:27:58 status half-configured libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:27:58 status installed libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:27:58 startup archives unpack
+2026-11-06 10:27:58 upgrade libcap-ng0:amd64 0.8.5-4build5 0.8.5-4build5
+2026-11-06 10:27:58 status triggers-pending libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:27:58 status half-configured libcap-ng0:amd64 0.8.5-4build5
+2026-11-06 10:27:58 status unpacked libcap-ng0:amd64 0.8.5-4build5
+2026-11-06 10:27:58 status half-installed libcap-ng0:amd64 0.8.5-4build5
+2026-11-06 10:27:58 status unpacked libcap-ng0:amd64 0.8.5-4build5
+2026-11-06 10:27:58 startup packages configure
+2026-11-06 10:27:58 configure libcap-ng0:amd64 0.8.5-4build5 <none>
+2026-11-06 10:27:58 status unpacked libcap-ng0:amd64 0.8.5-4build5
+2026-11-06 10:27:58 status half-configured libcap-ng0:amd64 0.8.5-4build5
+2026-11-06 10:27:58 status installed libcap-ng0:amd64 0.8.5-4build5
+2026-11-06 10:27:58 startup packages configure
+2026-11-06 10:27:58 trigproc libc-bin:amd64 2.43-2ubuntu2 <none>
+2026-11-06 10:27:58 status half-configured libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:27:58 status installed libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:27:58 startup archives unpack
+2026-11-06 10:27:58 upgrade libcom-err2:amd64 1.47.2-3ubuntu4 1.47.2-3ubuntu4
+2026-11-06 10:27:58 status triggers-pending libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:27:58 status half-configured libcom-err2:amd64 1.47.2-3ubuntu4
+2026-11-06 10:27:58 status unpacked libcom-err2:amd64 1.47.2-3ubuntu4
+2026-11-06 10:27:58 status half-installed libcom-err2:amd64 1.47.2-3ubuntu4
+2026-11-06 10:27:59 status unpacked libcom-err2:amd64 1.47.2-3ubuntu4
+2026-11-06 10:27:59 startup packages configure
+2026-11-06 10:27:59 configure libcom-err2:amd64 1.47.2-3ubuntu4 <none>
+2026-11-06 10:27:59 status unpacked libcom-err2:amd64 1.47.2-3ubuntu4
+2026-11-06 10:27:59 status half-configured libcom-err2:amd64 1.47.2-3ubuntu4
+2026-11-06 10:27:59 status installed libcom-err2:amd64 1.47.2-3ubuntu4
+2026-11-06 10:27:59 trigproc libc-bin:amd64 2.43-2ubuntu2 <none>
+2026-11-06 10:27:59 status half-configured libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:27:59 status installed libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:27:59 startup archives unpack
+2026-11-06 10:27:59 upgrade libcrypt1:amd64 1:4.5.1-1 1:4.5.1-1
+2026-11-06 10:27:59 status triggers-pending libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:27:59 status half-configured libcrypt1:amd64 1:4.5.1-1
+2026-11-06 10:27:59 status unpacked libcrypt1:amd64 1:4.5.1-1
+2026-11-06 10:27:59 status half-installed libcrypt1:amd64 1:4.5.1-1
+2026-11-06 10:27:59 status unpacked libcrypt1:amd64 1:4.5.1-1
+2026-11-06 10:27:59 startup packages configure
+2026-11-06 10:27:59 configure libcrypt1:amd64 1:4.5.1-1 <none>
+2026-11-06 10:27:59 status unpacked libcrypt1:amd64 1:4.5.1-1
+2026-11-06 10:27:59 status half-configured libcrypt1:amd64 1:4.5.1-1
+2026-11-06 10:27:59 status installed libcrypt1:amd64 1:4.5.1-1
+2026-11-06 10:27:59 startup packages configure
+2026-11-06 10:27:59 trigproc libc-bin:amd64 2.43-2ubuntu2 <none>
+2026-11-06 10:27:59 status half-configured libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:27:59 status installed libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:27:59 startup archives unpack
+2026-11-06 10:27:59 upgrade libdb5.3t64:amd64 5.3.28+dfsg2-10ubuntu1 5.3.28+dfsg2-10ubuntu1
+2026-11-06 10:27:59 status triggers-pending libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:27:59 status half-configured libdb5.3t64:amd64 5.3.28+dfsg2-10ubuntu1
+2026-11-06 10:27:59 status unpacked libdb5.3t64:amd64 5.3.28+dfsg2-10ubuntu1
+2026-11-06 10:27:59 status half-installed libdb5.3t64:amd64 5.3.28+dfsg2-10ubuntu1
+2026-11-06 10:27:59 status unpacked libdb5.3t64:amd64 5.3.28+dfsg2-10ubuntu1
+2026-11-06 10:27:59 startup packages configure
+2026-11-06 10:27:59 configure libdb5.3t64:amd64 5.3.28+dfsg2-10ubuntu1 <none>
+2026-11-06 10:27:59 status unpacked libdb5.3t64:amd64 5.3.28+dfsg2-10ubuntu1
+2026-11-06 10:27:59 status half-configured libdb5.3t64:amd64 5.3.28+dfsg2-10ubuntu1
+2026-11-06 10:27:59 status installed libdb5.3t64:amd64 5.3.28+dfsg2-10ubuntu1
+2026-11-06 10:27:59 startup packages configure
+2026-11-06 10:27:59 trigproc libc-bin:amd64 2.43-2ubuntu2 <none>
+2026-11-06 10:27:59 status half-configured libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:27:59 status installed libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:28:00 startup archives unpack
+2026-11-06 10:28:00 upgrade libdebconfclient0:amd64 0.280ubuntu1 0.280ubuntu1
+2026-11-06 10:28:00 status triggers-pending libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:28:00 status half-configured libdebconfclient0:amd64 0.280ubuntu1
+2026-11-06 10:28:00 status unpacked libdebconfclient0:amd64 0.280ubuntu1
+2026-11-06 10:28:00 status half-installed libdebconfclient0:amd64 0.280ubuntu1
+2026-11-06 10:28:00 status unpacked libdebconfclient0:amd64 0.280ubuntu1
+2026-11-06 10:28:00 startup packages configure
+2026-11-06 10:28:00 configure libdebconfclient0:amd64 0.280ubuntu1 <none>
+2026-11-06 10:28:00 status unpacked libdebconfclient0:amd64 0.280ubuntu1
+2026-11-06 10:28:00 status half-configured libdebconfclient0:amd64 0.280ubuntu1
+2026-11-06 10:28:00 status installed libdebconfclient0:amd64 0.280ubuntu1
+2026-11-06 10:28:00 startup packages configure
+2026-11-06 10:28:00 trigproc libc-bin:amd64 2.43-2ubuntu2 <none>
+2026-11-06 10:28:00 status half-configured libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:28:00 status installed libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:28:00 startup archives unpack
+2026-11-06 10:28:00 upgrade libext2fs2t64:amd64 1.47.2-3ubuntu4 1.47.2-3ubuntu4
+2026-11-06 10:28:00 status triggers-pending libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:28:00 status half-configured libext2fs2t64:amd64 1.47.2-3ubuntu4
+2026-11-06 10:28:00 status unpacked libext2fs2t64:amd64 1.47.2-3ubuntu4
+2026-11-06 10:28:00 status half-installed libext2fs2t64:amd64 1.47.2-3ubuntu4
+2026-11-06 10:28:00 status unpacked libext2fs2t64:amd64 1.47.2-3ubuntu4
+2026-11-06 10:28:00 startup packages configure
+2026-11-06 10:28:00 configure libext2fs2t64:amd64 1.47.2-3ubuntu4 <none>
+2026-11-06 10:28:00 status unpacked libext2fs2t64:amd64 1.47.2-3ubuntu4
+2026-11-06 10:28:00 status half-configured libext2fs2t64:amd64 1.47.2-3ubuntu4
+2026-11-06 10:28:00 status installed libext2fs2t64:amd64 1.47.2-3ubuntu4
+2026-11-06 10:28:00 trigproc libc-bin:amd64 2.43-2ubuntu2 <none>
+2026-11-06 10:28:00 status half-configured libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:28:00 status installed libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:28:00 startup archives unpack
+2026-11-06 10:28:00 upgrade libgcc-s1:amd64 16-20260322-1ubuntu1 16-20260322-1ubuntu1
+2026-11-06 10:28:00 status triggers-pending libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:28:00 status half-configured libgcc-s1:amd64 16-20260322-1ubuntu1
+2026-11-06 10:28:00 status unpacked libgcc-s1:amd64 16-20260322-1ubuntu1
+2026-11-06 10:28:00 status half-installed libgcc-s1:amd64 16-20260322-1ubuntu1
+2026-11-06 10:28:00 status unpacked libgcc-s1:amd64 16-20260322-1ubuntu1
+2026-11-06 10:28:00 startup packages configure
+2026-11-06 10:28:00 configure libgcc-s1:amd64 16-20260322-1ubuntu1 <none>
+2026-11-06 10:28:00 status unpacked libgcc-s1:amd64 16-20260322-1ubuntu1
+2026-11-06 10:28:00 status half-configured libgcc-s1:amd64 16-20260322-1ubuntu1
+2026-11-06 10:28:00 status installed libgcc-s1:amd64 16-20260322-1ubuntu1
+2026-11-06 10:28:00 startup packages configure
+2026-11-06 10:28:00 trigproc libc-bin:amd64 2.43-2ubuntu2 <none>
+2026-11-06 10:28:00 status half-configured libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:28:00 status installed libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:28:01 startup archives unpack
+2026-11-06 10:28:01 upgrade libgcrypt20:amd64 1.12.0-2 1.12.0-2
+2026-11-06 10:28:01 status triggers-pending libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:28:01 status half-configured libgcrypt20:amd64 1.12.0-2
+2026-11-06 10:28:01 status unpacked libgcrypt20:amd64 1.12.0-2
+2026-11-06 10:28:01 status half-installed libgcrypt20:amd64 1.12.0-2
+2026-11-06 10:28:01 status unpacked libgcrypt20:amd64 1.12.0-2
+2026-11-06 10:28:01 startup packages configure
+2026-11-06 10:28:01 configure libgcrypt20:amd64 1.12.0-2 <none>
+2026-11-06 10:28:01 status unpacked libgcrypt20:amd64 1.12.0-2
+2026-11-06 10:28:01 status half-configured libgcrypt20:amd64 1.12.0-2
+2026-11-06 10:28:01 status installed libgcrypt20:amd64 1.12.0-2
+2026-11-06 10:28:01 startup packages configure
+2026-11-06 10:28:01 trigproc libc-bin:amd64 2.43-2ubuntu2 <none>
+2026-11-06 10:28:01 status half-configured libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:28:01 status installed libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:28:01 startup archives unpack
+2026-11-06 10:28:01 upgrade libgmp10:amd64 2:6.3.0+dfsg-5ubuntu2 2:6.3.0+dfsg-5ubuntu2
+2026-11-06 10:28:01 status triggers-pending libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:28:01 status half-configured libgmp10:amd64 2:6.3.0+dfsg-5ubuntu2
+2026-11-06 10:28:01 status unpacked libgmp10:amd64 2:6.3.0+dfsg-5ubuntu2
+2026-11-06 10:28:01 status half-installed libgmp10:amd64 2:6.3.0+dfsg-5ubuntu2
+2026-11-06 10:28:01 status unpacked libgmp10:amd64 2:6.3.0+dfsg-5ubuntu2
+2026-11-06 10:28:01 startup packages configure
+2026-11-06 10:28:01 configure libgmp10:amd64 2:6.3.0+dfsg-5ubuntu2 <none>
+2026-11-06 10:28:01 status unpacked libgmp10:amd64 2:6.3.0+dfsg-5ubuntu2
+2026-11-06 10:28:01 status half-configured libgmp10:amd64 2:6.3.0+dfsg-5ubuntu2
+2026-11-06 10:28:01 status installed libgmp10:amd64 2:6.3.0+dfsg-5ubuntu2
+2026-11-06 10:28:01 startup packages configure
+2026-11-06 10:28:01 trigproc libc-bin:amd64 2.43-2ubuntu2 <none>
+2026-11-06 10:28:01 status half-configured libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:28:01 status installed libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:28:01 startup archives unpack
+2026-11-06 10:28:01 upgrade libgpg-error0:amd64 1.58-2 1.58-2
+2026-11-06 10:28:01 status triggers-pending libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:28:01 status half-configured libgpg-error0:amd64 1.58-2
+2026-11-06 10:28:01 status unpacked libgpg-error0:amd64 1.58-2
+2026-11-06 10:28:01 status half-installed libgpg-error0:amd64 1.58-2
+2026-11-06 10:28:01 status unpacked libgpg-error0:amd64 1.58-2
+2026-11-06 10:28:01 startup packages configure
+2026-11-06 10:28:01 configure libgpg-error0:amd64 1.58-2 <none>
+2026-11-06 10:28:01 status unpacked libgpg-error0:amd64 1.58-2
+2026-11-06 10:28:02 status half-configured libgpg-error0:amd64 1.58-2
+2026-11-06 10:28:02 status installed libgpg-error0:amd64 1.58-2
+2026-11-06 10:28:02 startup packages configure
+2026-11-06 10:28:02 trigproc libc-bin:amd64 2.43-2ubuntu2 <none>
+2026-11-06 10:28:02 status half-configured libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:28:02 status installed libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:28:02 startup archives unpack
+2026-11-06 10:28:02 upgrade liblz4-1:amd64 1.10.0-8 1.10.0-8
+2026-11-06 10:28:02 status triggers-pending libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:28:02 status half-configured liblz4-1:amd64 1.10.0-8
+2026-11-06 10:28:02 status unpacked liblz4-1:amd64 1.10.0-8
+2026-11-06 10:28:02 status half-installed liblz4-1:amd64 1.10.0-8
+2026-11-06 10:28:02 status unpacked liblz4-1:amd64 1.10.0-8
+2026-11-06 10:28:02 startup packages configure
+2026-11-06 10:28:02 configure liblz4-1:amd64 1.10.0-8 <none>
+2026-11-06 10:28:02 status unpacked liblz4-1:amd64 1.10.0-8
+2026-11-06 10:28:02 status half-configured liblz4-1:amd64 1.10.0-8
+2026-11-06 10:28:02 status installed liblz4-1:amd64 1.10.0-8
+2026-11-06 10:28:02 startup packages configure
+2026-11-06 10:28:02 trigproc libc-bin:amd64 2.43-2ubuntu2 <none>
+2026-11-06 10:28:02 status half-configured libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:28:02 status installed libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:28:02 startup archives unpack
+2026-11-06 10:28:02 upgrade liblzma5:amd64 5.8.3-1 5.8.3-1
+2026-11-06 10:28:02 status triggers-pending libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:28:02 status half-configured liblzma5:amd64 5.8.3-1
+2026-11-06 10:28:02 status unpacked liblzma5:amd64 5.8.3-1
+2026-11-06 10:28:02 status half-installed liblzma5:amd64 5.8.3-1
+2026-11-06 10:28:02 status unpacked liblzma5:amd64 5.8.3-1
+2026-11-06 10:28:02 startup packages configure
+2026-11-06 10:28:02 configure liblzma5:amd64 5.8.3-1 <none>
+2026-11-06 10:28:02 status unpacked liblzma5:amd64 5.8.3-1
+2026-11-06 10:28:02 status half-configured liblzma5:amd64 5.8.3-1
+2026-11-06 10:28:02 status installed liblzma5:amd64 5.8.3-1
+2026-11-06 10:28:02 startup packages configure
+2026-11-06 10:28:02 trigproc libc-bin:amd64 2.43-2ubuntu2 <none>
+2026-11-06 10:28:02 status half-configured libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:28:02 status installed libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:28:02 startup archives unpack
+2026-11-06 10:28:02 upgrade libmd0:amd64 1.1.0-2build4 1.1.0-2build4
+2026-11-06 10:28:02 status triggers-pending libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:28:02 status half-configured libmd0:amd64 1.1.0-2build4
+2026-11-06 10:28:02 status unpacked libmd0:amd64 1.1.0-2build4
+2026-11-06 10:28:02 status half-installed libmd0:amd64 1.1.0-2build4
+2026-11-06 10:28:02 status unpacked libmd0:amd64 1.1.0-2build4
+2026-11-06 10:28:02 startup packages configure
+2026-11-06 10:28:02 configure libmd0:amd64 1.1.0-2build4 <none>
+2026-11-06 10:28:02 status unpacked libmd0:amd64 1.1.0-2build4
+2026-11-06 10:28:02 status half-configured libmd0:amd64 1.1.0-2build4
+2026-11-06 10:28:02 status installed libmd0:amd64 1.1.0-2build4
+2026-11-06 10:28:02 startup packages configure
+2026-11-06 10:28:02 trigproc libc-bin:amd64 2.43-2ubuntu2 <none>
+2026-11-06 10:28:02 status half-configured libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:28:03 status installed libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:28:03 startup archives unpack
+2026-11-06 10:28:03 upgrade libmount1:amd64 2.41.3-3ubuntu2 2.41.3-3ubuntu2
+2026-11-06 10:28:03 status triggers-pending libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:28:03 status half-configured libmount1:amd64 2.41.3-3ubuntu2
+2026-11-06 10:28:03 status unpacked libmount1:amd64 2.41.3-3ubuntu2
+2026-11-06 10:28:03 status half-installed libmount1:amd64 2.41.3-3ubuntu2
+2026-11-06 10:28:03 status unpacked libmount1:amd64 2.41.3-3ubuntu2
+2026-11-06 10:28:03 startup packages configure
+2026-11-06 10:28:03 configure libmount1:amd64 2.41.3-3ubuntu2 <none>
+2026-11-06 10:28:03 status unpacked libmount1:amd64 2.41.3-3ubuntu2
+2026-11-06 10:28:03 status half-configured libmount1:amd64 2.41.3-3ubuntu2
+2026-11-06 10:28:03 status installed libmount1:amd64 2.41.3-3ubuntu2
+2026-11-06 10:28:03 startup packages configure
+2026-11-06 10:28:03 trigproc libc-bin:amd64 2.43-2ubuntu2 <none>
+2026-11-06 10:28:03 status half-configured libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:28:03 status installed libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:28:03 startup archives unpack
+2026-11-06 10:28:03 upgrade libncursesw6:amd64 6.6+20251231-1 6.6+20251231-1
+2026-11-06 10:28:03 status triggers-pending libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:28:03 status half-configured libncursesw6:amd64 6.6+20251231-1
+2026-11-06 10:28:03 status unpacked libncursesw6:amd64 6.6+20251231-1
+2026-11-06 10:28:03 status half-installed libncursesw6:amd64 6.6+20251231-1
+2026-11-06 10:28:03 status unpacked libncursesw6:amd64 6.6+20251231-1
+2026-11-06 10:28:03 startup packages configure
+2026-11-06 10:28:03 configure libncursesw6:amd64 6.6+20251231-1 <none>
+2026-11-06 10:28:03 status unpacked libncursesw6:amd64 6.6+20251231-1
+2026-11-06 10:28:03 status half-configured libncursesw6:amd64 6.6+20251231-1
+2026-11-06 10:28:03 status installed libncursesw6:amd64 6.6+20251231-1
+2026-11-06 10:28:03 trigproc libc-bin:amd64 2.43-2ubuntu2 <none>
+2026-11-06 10:28:03 status half-configured libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:28:03 status installed libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:28:03 startup archives unpack
+2026-11-06 10:28:03 upgrade libpam-modules:amd64 1.7.0-5ubuntu3 1.7.0-5ubuntu3
+2026-11-06 10:28:03 status half-configured libpam-modules:amd64 1.7.0-5ubuntu3
+2026-11-06 10:28:03 status unpacked libpam-modules:amd64 1.7.0-5ubuntu3
+2026-11-06 10:28:03 status half-installed libpam-modules:amd64 1.7.0-5ubuntu3
+2026-11-06 10:28:04 status unpacked libpam-modules:amd64 1.7.0-5ubuntu3
+2026-11-06 10:28:04 startup packages configure
+2026-11-06 10:28:04 configure libpam-modules:amd64 1.7.0-5ubuntu3 <none>
+2026-11-06 10:28:04 status unpacked libpam-modules:amd64 1.7.0-5ubuntu3
+2026-11-06 10:28:04 status half-configured libpam-modules:amd64 1.7.0-5ubuntu3
+2026-11-06 10:28:04 status installed libpam-modules:amd64 1.7.0-5ubuntu3
+2026-11-06 10:28:04 startup packages configure
+2026-11-06 10:28:04 startup archives unpack
+2026-11-06 10:28:04 upgrade libpam-modules-bin:amd64 1.7.0-5ubuntu3 1.7.0-5ubuntu3
+2026-11-06 10:28:04 status half-configured libpam-modules-bin:amd64 1.7.0-5ubuntu3
+2026-11-06 10:28:04 status unpacked libpam-modules-bin:amd64 1.7.0-5ubuntu3
+2026-11-06 10:28:04 status half-installed libpam-modules-bin:amd64 1.7.0-5ubuntu3
+2026-11-06 10:28:04 status unpacked libpam-modules-bin:amd64 1.7.0-5ubuntu3
+2026-11-06 10:28:04 startup packages configure
+2026-11-06 10:28:04 configure libpam-modules-bin:amd64 1.7.0-5ubuntu3 <none>
+2026-11-06 10:28:04 status unpacked libpam-modules-bin:amd64 1.7.0-5ubuntu3
+2026-11-06 10:28:04 status half-configured libpam-modules-bin:amd64 1.7.0-5ubuntu3
+2026-11-06 10:28:04 status installed libpam-modules-bin:amd64 1.7.0-5ubuntu3
+2026-11-06 10:28:04 startup packages configure
+2026-11-06 10:28:04 startup archives unpack
+2026-11-06 10:28:04 upgrade libpam-runtime:all 1.7.0-5ubuntu3 1.7.0-5ubuntu3
+2026-11-06 10:28:04 status half-configured libpam-runtime:all 1.7.0-5ubuntu3
+2026-11-06 10:28:04 status unpacked libpam-runtime:all 1.7.0-5ubuntu3
+2026-11-06 10:28:04 status half-installed libpam-runtime:all 1.7.0-5ubuntu3
+2026-11-06 10:28:04 status unpacked libpam-runtime:all 1.7.0-5ubuntu3
+2026-11-06 10:28:04 startup packages configure
+2026-11-06 10:28:04 configure libpam-runtime:all 1.7.0-5ubuntu3 <none>
+2026-11-06 10:28:04 status unpacked libpam-runtime:all 1.7.0-5ubuntu3
+2026-11-06 10:28:04 status half-configured libpam-runtime:all 1.7.0-5ubuntu3
+2026-11-06 10:28:05 status installed libpam-runtime:all 1.7.0-5ubuntu3
+2026-11-06 10:28:05 startup packages configure
+2026-11-06 10:28:05 startup archives unpack
+2026-11-06 10:28:05 upgrade libpam0g:amd64 1.7.0-5ubuntu3 1.7.0-5ubuntu3
+2026-11-06 10:28:05 status triggers-pending libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:28:05 status half-configured libpam0g:amd64 1.7.0-5ubuntu3
+2026-11-06 10:28:05 status unpacked libpam0g:amd64 1.7.0-5ubuntu3
+2026-11-06 10:28:05 status half-installed libpam0g:amd64 1.7.0-5ubuntu3
+2026-11-06 10:28:05 status unpacked libpam0g:amd64 1.7.0-5ubuntu3
+2026-11-06 10:28:05 startup packages configure
+2026-11-06 10:28:05 configure libpam0g:amd64 1.7.0-5ubuntu3 <none>
+2026-11-06 10:28:05 status unpacked libpam0g:amd64 1.7.0-5ubuntu3
+2026-11-06 10:28:05 status half-configured libpam0g:amd64 1.7.0-5ubuntu3
+2026-11-06 10:28:05 status installed libpam0g:amd64 1.7.0-5ubuntu3
+2026-11-06 10:28:05 startup packages configure
+2026-11-06 10:28:05 trigproc libc-bin:amd64 2.43-2ubuntu2 <none>
+2026-11-06 10:28:05 status half-configured libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:28:05 status installed libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:28:05 startup archives unpack
+2026-11-06 10:28:05 upgrade libpcre2-8-0:amd64 10.46-1build1 10.46-1build1
+2026-11-06 10:28:05 status triggers-pending libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:28:05 status half-configured libpcre2-8-0:amd64 10.46-1build1
+2026-11-06 10:28:05 status unpacked libpcre2-8-0:amd64 10.46-1build1
+2026-11-06 10:28:05 status half-installed libpcre2-8-0:amd64 10.46-1build1
+2026-11-06 10:28:05 status triggers-pending libselinux1:amd64 3.9-4build1
+2026-11-06 10:28:05 status unpacked libpcre2-8-0:amd64 10.46-1build1
+2026-11-06 10:28:05 startup packages configure
+2026-11-06 10:28:05 configure libpcre2-8-0:amd64 10.46-1build1 <none>
+2026-11-06 10:28:05 status unpacked libpcre2-8-0:amd64 10.46-1build1
+2026-11-06 10:28:05 status half-configured libpcre2-8-0:amd64 10.46-1build1
+2026-11-06 10:28:05 status installed libpcre2-8-0:amd64 10.46-1build1
+2026-11-06 10:28:05 startup packages configure
+2026-11-06 10:28:05 trigproc libselinux1:amd64 3.9-4build1 <none>
+2026-11-06 10:28:05 status half-configured libselinux1:amd64 3.9-4build1
+2026-11-06 10:28:05 status installed libselinux1:amd64 3.9-4build1
+2026-11-06 10:28:05 trigproc libc-bin:amd64 2.43-2ubuntu2 <none>
+2026-11-06 10:28:05 status half-configured libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:28:05 status installed libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:28:06 startup archives unpack
+2026-11-06 10:28:06 upgrade libproc2-0:amd64 2:4.0.4-9ubuntu1 2:4.0.4-9ubuntu1
+2026-11-06 10:28:06 status triggers-pending libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:28:06 status half-configured libproc2-0:amd64 2:4.0.4-9ubuntu1
+2026-11-06 10:28:06 status unpacked libproc2-0:amd64 2:4.0.4-9ubuntu1
+2026-11-06 10:28:06 status half-installed libproc2-0:amd64 2:4.0.4-9ubuntu1
+2026-11-06 10:28:06 status unpacked libproc2-0:amd64 2:4.0.4-9ubuntu1
+2026-11-06 10:28:06 startup packages configure
+2026-11-06 10:28:06 configure libproc2-0:amd64 2:4.0.4-9ubuntu1 <none>
+2026-11-06 10:28:06 status unpacked libproc2-0:amd64 2:4.0.4-9ubuntu1
+2026-11-06 10:28:06 status half-configured libproc2-0:amd64 2:4.0.4-9ubuntu1
+2026-11-06 10:28:06 status installed libproc2-0:amd64 2:4.0.4-9ubuntu1
+2026-11-06 10:28:06 trigproc libc-bin:amd64 2.43-2ubuntu2 <none>
+2026-11-06 10:28:06 status half-configured libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:28:06 status installed libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:28:06 startup archives unpack
+2026-11-06 10:28:06 upgrade libseccomp2:amd64 2.6.0-2ubuntu5 2.6.0-2ubuntu5
+2026-11-06 10:28:06 status triggers-pending libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:28:06 status half-configured libseccomp2:amd64 2.6.0-2ubuntu5
+2026-11-06 10:28:06 status unpacked libseccomp2:amd64 2.6.0-2ubuntu5
+2026-11-06 10:28:06 status half-installed libseccomp2:amd64 2.6.0-2ubuntu5
+2026-11-06 10:28:06 status unpacked libseccomp2:amd64 2.6.0-2ubuntu5
+2026-11-06 10:28:06 startup packages configure
+2026-11-06 10:28:06 configure libseccomp2:amd64 2.6.0-2ubuntu5 <none>
+2026-11-06 10:28:06 status unpacked libseccomp2:amd64 2.6.0-2ubuntu5
+2026-11-06 10:28:06 status half-configured libseccomp2:amd64 2.6.0-2ubuntu5
+2026-11-06 10:28:06 status installed libseccomp2:amd64 2.6.0-2ubuntu5
+2026-11-06 10:28:06 startup packages configure
+2026-11-06 10:28:06 trigproc libc-bin:amd64 2.43-2ubuntu2 <none>
+2026-11-06 10:28:06 status half-configured libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:28:06 status installed libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:28:06 startup archives unpack
+2026-11-06 10:28:06 upgrade libselinux1:amd64 3.9-4build1 3.9-4build1
+2026-11-06 10:28:06 status triggers-pending libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:28:06 status half-configured libselinux1:amd64 3.9-4build1
+2026-11-06 10:28:06 status unpacked libselinux1:amd64 3.9-4build1
+2026-11-06 10:28:06 status half-installed libselinux1:amd64 3.9-4build1
+2026-11-06 10:28:06 status unpacked libselinux1:amd64 3.9-4build1
+2026-11-06 10:28:06 startup packages configure
+2026-11-06 10:28:06 configure libselinux1:amd64 3.9-4build1 <none>
+2026-11-06 10:28:06 status unpacked libselinux1:amd64 3.9-4build1
+2026-11-06 10:28:06 status half-configured libselinux1:amd64 3.9-4build1
+2026-11-06 10:28:06 status installed libselinux1:amd64 3.9-4build1
+2026-11-06 10:28:06 startup packages configure
+2026-11-06 10:28:06 trigproc libc-bin:amd64 2.43-2ubuntu2 <none>
+2026-11-06 10:28:06 status half-configured libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:28:06 status installed libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:28:07 startup archives unpack
+2026-11-06 10:28:07 upgrade libsemanage-common:all 3.9-1build1 3.9-1build1
+2026-11-06 10:28:07 status half-configured libsemanage-common:all 3.9-1build1
+2026-11-06 10:28:07 status unpacked libsemanage-common:all 3.9-1build1
+2026-11-06 10:28:07 status half-installed libsemanage-common:all 3.9-1build1
+2026-11-06 10:28:07 status unpacked libsemanage-common:all 3.9-1build1
+2026-11-06 10:28:07 startup packages configure
+2026-11-06 10:28:07 configure libsemanage-common:all 3.9-1build1 <none>
+2026-11-06 10:28:07 status unpacked libsemanage-common:all 3.9-1build1
+2026-11-06 10:28:07 status half-configured libsemanage-common:all 3.9-1build1
+2026-11-06 10:28:07 status installed libsemanage-common:all 3.9-1build1
+2026-11-06 10:28:07 startup archives unpack
+2026-11-06 10:28:07 upgrade libsemanage2:amd64 3.9-1build1 3.9-1build1
+2026-11-06 10:28:07 status triggers-pending libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:28:07 status half-configured libsemanage2:amd64 3.9-1build1
+2026-11-06 10:28:07 status unpacked libsemanage2:amd64 3.9-1build1
+2026-11-06 10:28:07 status half-installed libsemanage2:amd64 3.9-1build1
+2026-11-06 10:28:07 status unpacked libsemanage2:amd64 3.9-1build1
+2026-11-06 10:28:07 startup packages configure
+2026-11-06 10:28:07 configure libsemanage2:amd64 3.9-1build1 <none>
+2026-11-06 10:28:07 status unpacked libsemanage2:amd64 3.9-1build1
+2026-11-06 10:28:07 status half-configured libsemanage2:amd64 3.9-1build1
+2026-11-06 10:28:07 status installed libsemanage2:amd64 3.9-1build1
+2026-11-06 10:28:07 trigproc libc-bin:amd64 2.43-2ubuntu2 <none>
+2026-11-06 10:28:07 status half-configured libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:28:07 status installed libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:28:07 startup archives unpack
+2026-11-06 10:28:07 upgrade libsepol2:amd64 3.9-2 3.9-2
+2026-11-06 10:28:07 status triggers-pending libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:28:07 status half-configured libsepol2:amd64 3.9-2
+2026-11-06 10:28:07 status unpacked libsepol2:amd64 3.9-2
+2026-11-06 10:28:07 status half-installed libsepol2:amd64 3.9-2
+2026-11-06 10:28:07 status unpacked libsepol2:amd64 3.9-2
+2026-11-06 10:28:07 startup packages configure
+2026-11-06 10:28:07 configure libsepol2:amd64 3.9-2 <none>
+2026-11-06 10:28:07 status unpacked libsepol2:amd64 3.9-2
+2026-11-06 10:28:07 status half-configured libsepol2:amd64 3.9-2
+2026-11-06 10:28:07 status installed libsepol2:amd64 3.9-2
+2026-11-06 10:28:07 trigproc libc-bin:amd64 2.43-2ubuntu2 <none>
+2026-11-06 10:28:07 status half-configured libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:28:07 status installed libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:28:08 startup archives unpack
+2026-11-06 10:28:08 upgrade libsmartcols1:amd64 2.41.3-3ubuntu2 2.41.3-3ubuntu2
+2026-11-06 10:28:08 status triggers-pending libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:28:08 status half-configured libsmartcols1:amd64 2.41.3-3ubuntu2
+2026-11-06 10:28:08 status unpacked libsmartcols1:amd64 2.41.3-3ubuntu2
+2026-11-06 10:28:08 status half-installed libsmartcols1:amd64 2.41.3-3ubuntu2
+2026-11-06 10:28:08 status unpacked libsmartcols1:amd64 2.41.3-3ubuntu2
+2026-11-06 10:28:08 startup packages configure
+2026-11-06 10:28:08 configure libsmartcols1:amd64 2.41.3-3ubuntu2 <none>
+2026-11-06 10:28:08 status unpacked libsmartcols1:amd64 2.41.3-3ubuntu2
+2026-11-06 10:28:08 status half-configured libsmartcols1:amd64 2.41.3-3ubuntu2
+2026-11-06 10:28:08 status installed libsmartcols1:amd64 2.41.3-3ubuntu2
+2026-11-06 10:28:08 startup packages configure
+2026-11-06 10:28:08 trigproc libc-bin:amd64 2.43-2ubuntu2 <none>
+2026-11-06 10:28:08 status half-configured libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:28:08 status installed libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:28:08 startup archives unpack
+2026-11-06 10:28:08 upgrade libss2:amd64 1.47.2-3ubuntu4 1.47.2-3ubuntu4
+2026-11-06 10:28:08 status triggers-pending libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:28:08 status half-configured libss2:amd64 1.47.2-3ubuntu4
+2026-11-06 10:28:08 status unpacked libss2:amd64 1.47.2-3ubuntu4
+2026-11-06 10:28:08 status half-installed libss2:amd64 1.47.2-3ubuntu4
+2026-11-06 10:28:08 status unpacked libss2:amd64 1.47.2-3ubuntu4
+2026-11-06 10:28:08 startup packages configure
+2026-11-06 10:28:08 configure libss2:amd64 1.47.2-3ubuntu4 <none>
+2026-11-06 10:28:08 status unpacked libss2:amd64 1.47.2-3ubuntu4
+2026-11-06 10:28:08 status half-configured libss2:amd64 1.47.2-3ubuntu4
+2026-11-06 10:28:08 status installed libss2:amd64 1.47.2-3ubuntu4
+2026-11-06 10:28:08 trigproc libc-bin:amd64 2.43-2ubuntu2 <none>
+2026-11-06 10:28:08 status half-configured libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:28:08 status installed libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:28:08 startup archives unpack
+2026-11-06 10:28:08 upgrade libssl3t64:amd64 3.5.5-1ubuntu3 3.5.5-1ubuntu3
+2026-11-06 10:28:08 status triggers-pending libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:28:08 status half-configured libssl3t64:amd64 3.5.5-1ubuntu3
+2026-11-06 10:28:08 status unpacked libssl3t64:amd64 3.5.5-1ubuntu3
+2026-11-06 10:28:08 status half-installed libssl3t64:amd64 3.5.5-1ubuntu3
+2026-11-06 10:28:08 status unpacked libssl3t64:amd64 3.5.5-1ubuntu3
+2026-11-06 10:28:08 startup packages configure
+2026-11-06 10:28:08 configure libssl3t64:amd64 3.5.5-1ubuntu3 <none>
+2026-11-06 10:28:08 status unpacked libssl3t64:amd64 3.5.5-1ubuntu3
+2026-11-06 10:28:08 status half-configured libssl3t64:amd64 3.5.5-1ubuntu3
+2026-11-06 10:28:08 status installed libssl3t64:amd64 3.5.5-1ubuntu3
+2026-11-06 10:28:08 startup packages configure
+2026-11-06 10:28:08 trigproc libc-bin:amd64 2.43-2ubuntu2 <none>
+2026-11-06 10:28:08 status half-configured libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:28:08 status installed libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:28:09 startup archives unpack
+2026-11-06 10:28:09 upgrade libstdc++6:amd64 16-20260322-1ubuntu1 16-20260322-1ubuntu1
+2026-11-06 10:28:09 status triggers-pending libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:28:09 status half-configured libstdc++6:amd64 16-20260322-1ubuntu1
+2026-11-06 10:28:09 status unpacked libstdc++6:amd64 16-20260322-1ubuntu1
+2026-11-06 10:28:09 status half-installed libstdc++6:amd64 16-20260322-1ubuntu1
+2026-11-06 10:28:09 status unpacked libstdc++6:amd64 16-20260322-1ubuntu1
+2026-11-06 10:28:09 startup packages configure
+2026-11-06 10:28:09 configure libstdc++6:amd64 16-20260322-1ubuntu1 <none>
+2026-11-06 10:28:09 status unpacked libstdc++6:amd64 16-20260322-1ubuntu1
+2026-11-06 10:28:09 status half-configured libstdc++6:amd64 16-20260322-1ubuntu1
+2026-11-06 10:28:09 status installed libstdc++6:amd64 16-20260322-1ubuntu1
+2026-11-06 10:28:09 startup packages configure
+2026-11-06 10:28:09 trigproc libc-bin:amd64 2.43-2ubuntu2 <none>
+2026-11-06 10:28:09 status half-configured libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:28:09 status installed libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:28:09 startup archives unpack
+2026-11-06 10:28:09 upgrade libsystemd0:amd64 259.5-0ubuntu3 259.5-0ubuntu3
+2026-11-06 10:28:09 status triggers-pending libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:28:09 status half-configured libsystemd0:amd64 259.5-0ubuntu3
+2026-11-06 10:28:09 status unpacked libsystemd0:amd64 259.5-0ubuntu3
+2026-11-06 10:28:09 status half-installed libsystemd0:amd64 259.5-0ubuntu3
+2026-11-06 10:28:09 status unpacked libsystemd0:amd64 259.5-0ubuntu3
+2026-11-06 10:28:09 startup packages configure
+2026-11-06 10:28:09 configure libsystemd0:amd64 259.5-0ubuntu3 <none>
+2026-11-06 10:28:09 status unpacked libsystemd0:amd64 259.5-0ubuntu3
+2026-11-06 10:28:09 status half-configured libsystemd0:amd64 259.5-0ubuntu3
+2026-11-06 10:28:09 status installed libsystemd0:amd64 259.5-0ubuntu3
+2026-11-06 10:28:09 startup packages configure
+2026-11-06 10:28:09 trigproc libc-bin:amd64 2.43-2ubuntu2 <none>
+2026-11-06 10:28:09 status half-configured libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:28:09 status installed libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:28:10 startup archives unpack
+2026-11-06 10:28:10 upgrade libtinfo6:amd64 6.6+20251231-1 6.6+20251231-1
+2026-11-06 10:28:10 status triggers-pending libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:28:10 status half-configured libtinfo6:amd64 6.6+20251231-1
+2026-11-06 10:28:10 status unpacked libtinfo6:amd64 6.6+20251231-1
+2026-11-06 10:28:10 status half-installed libtinfo6:amd64 6.6+20251231-1
+2026-11-06 10:28:10 status unpacked libtinfo6:amd64 6.6+20251231-1
+2026-11-06 10:28:10 startup packages configure
+2026-11-06 10:28:10 configure libtinfo6:amd64 6.6+20251231-1 <none>
+2026-11-06 10:28:10 status unpacked libtinfo6:amd64 6.6+20251231-1
+2026-11-06 10:28:10 status half-configured libtinfo6:amd64 6.6+20251231-1
+2026-11-06 10:28:10 status installed libtinfo6:amd64 6.6+20251231-1
+2026-11-06 10:28:10 startup packages configure
+2026-11-06 10:28:10 trigproc libc-bin:amd64 2.43-2ubuntu2 <none>
+2026-11-06 10:28:10 status half-configured libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:28:10 status installed libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:28:10 startup archives unpack
+2026-11-06 10:28:10 upgrade libudev1:amd64 259.5-0ubuntu3 259.5-0ubuntu3
+2026-11-06 10:28:10 status triggers-pending libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:28:10 status half-configured libudev1:amd64 259.5-0ubuntu3
+2026-11-06 10:28:10 status unpacked libudev1:amd64 259.5-0ubuntu3
+2026-11-06 10:28:10 status half-installed libudev1:amd64 259.5-0ubuntu3
+2026-11-06 10:28:10 status unpacked libudev1:amd64 259.5-0ubuntu3
+2026-11-06 10:28:10 startup packages configure
+2026-11-06 10:28:10 configure libudev1:amd64 259.5-0ubuntu3 <none>
+2026-11-06 10:28:10 status unpacked libudev1:amd64 259.5-0ubuntu3
+2026-11-06 10:28:10 status half-configured libudev1:amd64 259.5-0ubuntu3
+2026-11-06 10:28:10 status installed libudev1:amd64 259.5-0ubuntu3
+2026-11-06 10:28:10 startup packages configure
+2026-11-06 10:28:10 trigproc libc-bin:amd64 2.43-2ubuntu2 <none>
+2026-11-06 10:28:10 status half-configured libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:28:10 status installed libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:28:10 startup archives unpack
+2026-11-06 10:28:11 upgrade libuuid1:amd64 2.41.3-3ubuntu2 2.41.3-3ubuntu2
+2026-11-06 10:28:11 status triggers-pending libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:28:11 status half-configured libuuid1:amd64 2.41.3-3ubuntu2
+2026-11-06 10:28:11 status unpacked libuuid1:amd64 2.41.3-3ubuntu2
+2026-11-06 10:28:11 status half-installed libuuid1:amd64 2.41.3-3ubuntu2
+2026-11-06 10:28:11 status unpacked libuuid1:amd64 2.41.3-3ubuntu2
+2026-11-06 10:28:11 startup packages configure
+2026-11-06 10:28:11 configure libuuid1:amd64 2.41.3-3ubuntu2 <none>
+2026-11-06 10:28:11 status unpacked libuuid1:amd64 2.41.3-3ubuntu2
+2026-11-06 10:28:11 status half-configured libuuid1:amd64 2.41.3-3ubuntu2
+2026-11-06 10:28:11 status installed libuuid1:amd64 2.41.3-3ubuntu2
+2026-11-06 10:28:11 startup packages configure
+2026-11-06 10:28:11 trigproc libc-bin:amd64 2.43-2ubuntu2 <none>
+2026-11-06 10:28:11 status half-configured libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:28:11 status installed libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:28:11 startup archives unpack
+2026-11-06 10:28:11 upgrade libxxhash0:amd64 0.8.3-2build1 0.8.3-2build1
+2026-11-06 10:28:11 status triggers-pending libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:28:11 status half-configured libxxhash0:amd64 0.8.3-2build1
+2026-11-06 10:28:11 status unpacked libxxhash0:amd64 0.8.3-2build1
+2026-11-06 10:28:11 status half-installed libxxhash0:amd64 0.8.3-2build1
+2026-11-06 10:28:11 status unpacked libxxhash0:amd64 0.8.3-2build1
+2026-11-06 10:28:11 startup packages configure
+2026-11-06 10:28:11 configure libxxhash0:amd64 0.8.3-2build1 <none>
+2026-11-06 10:28:11 status unpacked libxxhash0:amd64 0.8.3-2build1
+2026-11-06 10:28:11 status half-configured libxxhash0:amd64 0.8.3-2build1
+2026-11-06 10:28:11 status installed libxxhash0:amd64 0.8.3-2build1
+2026-11-06 10:28:11 startup packages configure
+2026-11-06 10:28:11 trigproc libc-bin:amd64 2.43-2ubuntu2 <none>
+2026-11-06 10:28:11 status half-configured libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:28:11 status installed libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:28:12 startup archives unpack
+2026-11-06 10:28:12 upgrade libzstd1:amd64 1.5.7+dfsg-3 1.5.7+dfsg-3
+2026-11-06 10:28:12 status triggers-pending libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:28:12 status half-configured libzstd1:amd64 1.5.7+dfsg-3
+2026-11-06 10:28:12 status unpacked libzstd1:amd64 1.5.7+dfsg-3
+2026-11-06 10:28:12 status half-installed libzstd1:amd64 1.5.7+dfsg-3
+2026-11-06 10:28:12 status unpacked libzstd1:amd64 1.5.7+dfsg-3
+2026-11-06 10:28:12 startup packages configure
+2026-11-06 10:28:12 configure libzstd1:amd64 1.5.7+dfsg-3 <none>
+2026-11-06 10:28:12 status unpacked libzstd1:amd64 1.5.7+dfsg-3
+2026-11-06 10:28:12 status half-configured libzstd1:amd64 1.5.7+dfsg-3
+2026-11-06 10:28:12 status installed libzstd1:amd64 1.5.7+dfsg-3
+2026-11-06 10:28:12 startup packages configure
+2026-11-06 10:28:12 trigproc libc-bin:amd64 2.43-2ubuntu2 <none>
+2026-11-06 10:28:12 status half-configured libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:28:12 status installed libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:28:12 startup archives unpack
+2026-11-06 10:28:12 upgrade login:amd64 1:4.16.0-2+really2.41.3-3ubuntu2 1:4.16.0-2+really2.41.3-3ubuntu2
+2026-11-06 10:28:12 status half-configured login:amd64 1:4.16.0-2+really2.41.3-3ubuntu2
+2026-11-06 10:28:12 status unpacked login:amd64 1:4.16.0-2+really2.41.3-3ubuntu2
+2026-11-06 10:28:12 status half-installed login:amd64 1:4.16.0-2+really2.41.3-3ubuntu2
+2026-11-06 10:28:12 status unpacked login:amd64 1:4.16.0-2+really2.41.3-3ubuntu2
+2026-11-06 10:28:12 startup packages configure
+2026-11-06 10:28:12 configure login:amd64 1:4.16.0-2+really2.41.3-3ubuntu2 <none>
+2026-11-06 10:28:12 status unpacked login:amd64 1:4.16.0-2+really2.41.3-3ubuntu2
+2026-11-06 10:28:13 status half-configured login:amd64 1:4.16.0-2+really2.41.3-3ubuntu2
+2026-11-06 10:28:13 status installed login:amd64 1:4.16.0-2+really2.41.3-3ubuntu2
+2026-11-06 10:28:13 startup archives unpack
+2026-11-06 10:28:13 upgrade login.defs:all 1:4.17.4-2ubuntu3 1:4.17.4-2ubuntu3
+2026-11-06 10:28:13 status half-configured login.defs:all 1:4.17.4-2ubuntu3
+2026-11-06 10:28:13 status unpacked login.defs:all 1:4.17.4-2ubuntu3
+2026-11-06 10:28:13 status half-installed login.defs:all 1:4.17.4-2ubuntu3
+2026-11-06 10:28:13 status unpacked login.defs:all 1:4.17.4-2ubuntu3
+2026-11-06 10:28:13 startup packages configure
+2026-11-06 10:28:13 configure login.defs:all 1:4.17.4-2ubuntu3 <none>
+2026-11-06 10:28:13 status unpacked login.defs:all 1:4.17.4-2ubuntu3
+2026-11-06 10:28:13 status half-configured login.defs:all 1:4.17.4-2ubuntu3
+2026-11-06 10:28:13 status installed login.defs:all 1:4.17.4-2ubuntu3
+2026-11-06 10:28:13 startup archives unpack
+2026-11-06 10:28:13 upgrade logsave:amd64 1.47.2-3ubuntu4 1.47.2-3ubuntu4
+2026-11-06 10:28:13 status half-configured logsave:amd64 1.47.2-3ubuntu4
+2026-11-06 10:28:13 status unpacked logsave:amd64 1.47.2-3ubuntu4
+2026-11-06 10:28:13 status half-installed logsave:amd64 1.47.2-3ubuntu4
+2026-11-06 10:28:13 status unpacked logsave:amd64 1.47.2-3ubuntu4
+2026-11-06 10:28:13 startup packages configure
+2026-11-06 10:28:13 configure logsave:amd64 1.47.2-3ubuntu4 <none>
+2026-11-06 10:28:13 status unpacked logsave:amd64 1.47.2-3ubuntu4
+2026-11-06 10:28:13 status half-configured logsave:amd64 1.47.2-3ubuntu4
+2026-11-06 10:28:14 status installed logsave:amd64 1.47.2-3ubuntu4
+2026-11-06 10:28:14 startup archives unpack
+2026-11-06 10:28:14 upgrade mawk:amd64 1.3.4.20260129-1 1.3.4.20260129-1
+2026-11-06 10:28:14 status half-configured mawk:amd64 1.3.4.20260129-1
+2026-11-06 10:28:14 status unpacked mawk:amd64 1.3.4.20260129-1
+2026-11-06 10:28:14 status half-installed mawk:amd64 1.3.4.20260129-1
+2026-11-06 10:28:14 status unpacked mawk:amd64 1.3.4.20260129-1
+2026-11-06 10:28:14 startup packages configure
+2026-11-06 10:28:14 configure mawk:amd64 1.3.4.20260129-1 <none>
+2026-11-06 10:28:14 status unpacked mawk:amd64 1.3.4.20260129-1
+2026-11-06 10:28:14 status half-configured mawk:amd64 1.3.4.20260129-1
+2026-11-06 10:28:14 status installed mawk:amd64 1.3.4.20260129-1
+2026-11-06 10:28:14 startup archives unpack
+2026-11-06 10:28:14 upgrade mount:amd64 2.41.3-3ubuntu2 2.41.3-3ubuntu2
+2026-11-06 10:28:14 status half-configured mount:amd64 2.41.3-3ubuntu2
+2026-11-06 10:28:14 status unpacked mount:amd64 2.41.3-3ubuntu2
+2026-11-06 10:28:14 status half-installed mount:amd64 2.41.3-3ubuntu2
+2026-11-06 10:28:14 status unpacked mount:amd64 2.41.3-3ubuntu2
+2026-11-06 10:28:14 startup packages configure
+2026-11-06 10:28:14 configure mount:amd64 2.41.3-3ubuntu2 <none>
+2026-11-06 10:28:14 status unpacked mount:amd64 2.41.3-3ubuntu2
+2026-11-06 10:28:14 status half-configured mount:amd64 2.41.3-3ubuntu2
+2026-11-06 10:28:14 status installed mount:amd64 2.41.3-3ubuntu2
+2026-11-06 10:28:14 startup archives unpack
+2026-11-06 10:28:15 upgrade ncurses-base:all 6.6+20251231-1 6.6+20251231-1
+2026-11-06 10:28:15 status half-configured ncurses-base:all 6.6+20251231-1
+2026-11-06 10:28:15 status unpacked ncurses-base:all 6.6+20251231-1
+2026-11-06 10:28:15 status half-installed ncurses-base:all 6.6+20251231-1
+2026-11-06 10:28:15 status unpacked ncurses-base:all 6.6+20251231-1
+2026-11-06 10:28:15 startup packages configure
+2026-11-06 10:28:15 configure ncurses-base:all 6.6+20251231-1 <none>
+2026-11-06 10:28:15 status unpacked ncurses-base:all 6.6+20251231-1
+2026-11-06 10:28:15 status half-configured ncurses-base:all 6.6+20251231-1
+2026-11-06 10:28:15 status installed ncurses-base:all 6.6+20251231-1
+2026-11-06 10:28:15 startup packages configure
+2026-11-06 10:28:15 startup archives unpack
+2026-11-06 10:28:15 upgrade ncurses-bin:amd64 6.6+20251231-1 6.6+20251231-1
+2026-11-06 10:28:15 status half-configured ncurses-bin:amd64 6.6+20251231-1
+2026-11-06 10:28:15 status unpacked ncurses-bin:amd64 6.6+20251231-1
+2026-11-06 10:28:15 status half-installed ncurses-bin:amd64 6.6+20251231-1
+2026-11-06 10:28:15 status unpacked ncurses-bin:amd64 6.6+20251231-1
+2026-11-06 10:28:16 startup packages configure
+2026-11-06 10:28:16 configure ncurses-bin:amd64 6.6+20251231-1 <none>
+2026-11-06 10:28:16 status unpacked ncurses-bin:amd64 6.6+20251231-1
+2026-11-06 10:28:16 status half-configured ncurses-bin:amd64 6.6+20251231-1
+2026-11-06 10:28:16 status installed ncurses-bin:amd64 6.6+20251231-1
+2026-11-06 10:28:16 startup packages configure
+2026-11-06 10:28:16 startup archives unpack
+2026-11-06 10:28:16 upgrade openssl-provider-legacy:amd64 3.5.5-1ubuntu3 3.5.5-1ubuntu3
+2026-11-06 10:28:16 status half-configured openssl-provider-legacy:amd64 3.5.5-1ubuntu3
+2026-11-06 10:28:16 status unpacked openssl-provider-legacy:amd64 3.5.5-1ubuntu3
+2026-11-06 10:28:16 status half-installed openssl-provider-legacy:amd64 3.5.5-1ubuntu3
+2026-11-06 10:28:16 status unpacked openssl-provider-legacy:amd64 3.5.5-1ubuntu3
+2026-11-06 10:28:16 startup packages configure
+2026-11-06 10:28:16 configure openssl-provider-legacy:amd64 3.5.5-1ubuntu3 <none>
+2026-11-06 10:28:16 status unpacked openssl-provider-legacy:amd64 3.5.5-1ubuntu3
+2026-11-06 10:28:16 status half-configured openssl-provider-legacy:amd64 3.5.5-1ubuntu3
+2026-11-06 10:28:16 status installed openssl-provider-legacy:amd64 3.5.5-1ubuntu3
+2026-11-06 10:28:16 startup packages configure
+2026-11-06 10:28:16 startup archives unpack
+2026-11-06 10:28:16 upgrade passwd:amd64 1:4.17.4-2ubuntu3 1:4.17.4-2ubuntu3
+2026-11-06 10:28:16 status half-configured passwd:amd64 1:4.17.4-2ubuntu3
+2026-11-06 10:28:16 status unpacked passwd:amd64 1:4.17.4-2ubuntu3
+2026-11-06 10:28:16 status half-installed passwd:amd64 1:4.17.4-2ubuntu3
+2026-11-06 10:28:17 status unpacked passwd:amd64 1:4.17.4-2ubuntu3
+2026-11-06 10:28:17 startup packages configure
+2026-11-06 10:28:17 configure passwd:amd64 1:4.17.4-2ubuntu3 <none>
+2026-11-06 10:28:17 status unpacked passwd:amd64 1:4.17.4-2ubuntu3
+2026-11-06 10:28:17 status half-configured passwd:amd64 1:4.17.4-2ubuntu3
+2026-11-06 10:28:17 status installed passwd:amd64 1:4.17.4-2ubuntu3
+2026-11-06 10:28:17 startup archives unpack
+2026-11-06 10:28:17 upgrade perl-base:amd64 5.40.1-7build1 5.40.1-7build1
+2026-11-06 10:28:17 status half-configured perl-base:amd64 5.40.1-7build1
+2026-11-06 10:28:17 status unpacked perl-base:amd64 5.40.1-7build1
+2026-11-06 10:28:17 status half-installed perl-base:amd64 5.40.1-7build1
+2026-11-06 10:28:17 status unpacked perl-base:amd64 5.40.1-7build1
+2026-11-06 10:28:17 startup packages configure
+2026-11-06 10:28:17 configure perl-base:amd64 5.40.1-7build1 <none>
+2026-11-06 10:28:17 status unpacked perl-base:amd64 5.40.1-7build1
+2026-11-06 10:28:17 status half-configured perl-base:amd64 5.40.1-7build1
+2026-11-06 10:28:17 status installed perl-base:amd64 5.40.1-7build1
+2026-11-06 10:28:17 startup packages configure
+2026-11-06 10:28:17 startup archives unpack
+2026-11-06 10:28:17 upgrade procps:amd64 2:4.0.4-9ubuntu1 2:4.0.4-9ubuntu1
+2026-11-06 10:28:17 status half-configured procps:amd64 2:4.0.4-9ubuntu1
+2026-11-06 10:28:18 status unpacked procps:amd64 2:4.0.4-9ubuntu1
+2026-11-06 10:28:18 status half-installed procps:amd64 2:4.0.4-9ubuntu1
+2026-11-06 10:28:18 status unpacked procps:amd64 2:4.0.4-9ubuntu1
+2026-11-06 10:28:18 startup packages configure
+2026-11-06 10:28:18 configure procps:amd64 2:4.0.4-9ubuntu1 <none>
+2026-11-06 10:28:18 status unpacked procps:amd64 2:4.0.4-9ubuntu1
+2026-11-06 10:28:18 status half-configured procps:amd64 2:4.0.4-9ubuntu1
+2026-11-06 10:28:18 status installed procps:amd64 2:4.0.4-9ubuntu1
+2026-11-06 10:28:18 startup archives unpack
+2026-11-06 10:28:18 upgrade rust-coreutils:amd64 0.8.0-0ubuntu3 0.8.0-0ubuntu3
+2026-11-06 10:28:18 status half-configured rust-coreutils:amd64 0.8.0-0ubuntu3
+2026-11-06 10:28:18 status unpacked rust-coreutils:amd64 0.8.0-0ubuntu3
+2026-11-06 10:28:18 status half-installed rust-coreutils:amd64 0.8.0-0ubuntu3
+2026-11-06 10:28:19 status unpacked rust-coreutils:amd64 0.8.0-0ubuntu3
+2026-11-06 10:28:19 startup packages configure
+2026-11-06 10:28:19 configure rust-coreutils:amd64 0.8.0-0ubuntu3 <none>
+2026-11-06 10:28:19 status unpacked rust-coreutils:amd64 0.8.0-0ubuntu3
+2026-11-06 10:28:19 status half-configured rust-coreutils:amd64 0.8.0-0ubuntu3
+2026-11-06 10:28:19 status installed rust-coreutils:amd64 0.8.0-0ubuntu3
+2026-11-06 10:28:19 startup packages configure
+2026-11-06 10:28:20 startup archives unpack
+2026-11-06 10:28:20 upgrade sed:amd64 4.9-2build3 4.9-2build3
+2026-11-06 10:28:20 status half-configured sed:amd64 4.9-2build3
+2026-11-06 10:28:20 status unpacked sed:amd64 4.9-2build3
+2026-11-06 10:28:20 status half-installed sed:amd64 4.9-2build3
+2026-11-06 10:28:20 status unpacked sed:amd64 4.9-2build3
+2026-11-06 10:28:20 startup packages configure
+2026-11-06 10:28:20 configure sed:amd64 4.9-2build3 <none>
+2026-11-06 10:28:20 status unpacked sed:amd64 4.9-2build3
+2026-11-06 10:28:20 status half-configured sed:amd64 4.9-2build3
+2026-11-06 10:28:20 status installed sed:amd64 4.9-2build3
+2026-11-06 10:28:20 startup packages configure
+2026-11-06 10:28:20 startup archives unpack
+2026-11-06 10:28:20 upgrade sensible-utils:all 0.0.26build1 0.0.26build1
+2026-11-06 10:28:20 status half-configured sensible-utils:all 0.0.26build1
+2026-11-06 10:28:20 status unpacked sensible-utils:all 0.0.26build1
+2026-11-06 10:28:20 status half-installed sensible-utils:all 0.0.26build1
+2026-11-06 10:28:20 status unpacked sensible-utils:all 0.0.26build1
+2026-11-06 10:28:20 startup packages configure
+2026-11-06 10:28:20 configure sensible-utils:all 0.0.26build1 <none>
+2026-11-06 10:28:20 status unpacked sensible-utils:all 0.0.26build1
+2026-11-06 10:28:20 status half-configured sensible-utils:all 0.0.26build1
+2026-11-06 10:28:20 status installed sensible-utils:all 0.0.26build1
+2026-11-06 10:28:20 startup archives unpack
+2026-11-06 10:28:20 upgrade sysvinit-utils:amd64 3.15-5ubuntu1 3.15-5ubuntu1
+2026-11-06 10:28:20 status half-configured sysvinit-utils:amd64 3.15-5ubuntu1
+2026-11-06 10:28:20 status unpacked sysvinit-utils:amd64 3.15-5ubuntu1
+2026-11-06 10:28:20 status half-installed sysvinit-utils:amd64 3.15-5ubuntu1
+2026-11-06 10:28:20 status unpacked sysvinit-utils:amd64 3.15-5ubuntu1
+2026-11-06 10:28:20 startup packages configure
+2026-11-06 10:28:20 configure sysvinit-utils:amd64 3.15-5ubuntu1 <none>
+2026-11-06 10:28:20 status unpacked sysvinit-utils:amd64 3.15-5ubuntu1
+2026-11-06 10:28:20 status half-configured sysvinit-utils:amd64 3.15-5ubuntu1
+2026-11-06 10:28:20 status installed sysvinit-utils:amd64 3.15-5ubuntu1
+2026-11-06 10:28:20 startup packages configure
+2026-11-06 10:28:21 startup archives unpack
+2026-11-06 10:28:21 upgrade tar:amd64 1.35+dfsg-4 1.35+dfsg-4
+2026-11-06 10:28:21 status half-configured tar:amd64 1.35+dfsg-4
+2026-11-06 10:28:21 status unpacked tar:amd64 1.35+dfsg-4
+2026-11-06 10:28:21 status half-installed tar:amd64 1.35+dfsg-4
+2026-11-06 10:28:21 status unpacked tar:amd64 1.35+dfsg-4
+2026-11-06 10:28:21 startup packages configure
+2026-11-06 10:28:21 configure tar:amd64 1.35+dfsg-4 <none>
+2026-11-06 10:28:21 status unpacked tar:amd64 1.35+dfsg-4
+2026-11-06 10:28:21 status half-configured tar:amd64 1.35+dfsg-4
+2026-11-06 10:28:21 status installed tar:amd64 1.35+dfsg-4
+2026-11-06 10:28:21 startup packages configure
+2026-11-06 10:28:21 startup archives unpack
+2026-11-06 10:28:21 upgrade ubuntu-keyring:all 2023.11.28.1build1 2023.11.28.1build1
+2026-11-06 10:28:21 status half-configured ubuntu-keyring:all 2023.11.28.1build1
+2026-11-06 10:28:21 status unpacked ubuntu-keyring:all 2023.11.28.1build1
+2026-11-06 10:28:21 status half-installed ubuntu-keyring:all 2023.11.28.1build1
+2026-11-06 10:28:21 status unpacked ubuntu-keyring:all 2023.11.28.1build1
+2026-11-06 10:28:21 startup packages configure
+2026-11-06 10:28:21 configure ubuntu-keyring:all 2023.11.28.1build1 <none>
+2026-11-06 10:28:21 status unpacked ubuntu-keyring:all 2023.11.28.1build1
+2026-11-06 10:28:21 status half-configured ubuntu-keyring:all 2023.11.28.1build1
+2026-11-06 10:28:21 status installed ubuntu-keyring:all 2023.11.28.1build1
+2026-11-06 10:28:21 startup packages configure
+2026-11-06 10:28:21 startup archives unpack
+2026-11-06 10:28:21 upgrade util-linux:amd64 2.41.3-3ubuntu2 2.41.3-3ubuntu2
+2026-11-06 10:28:21 status half-configured util-linux:amd64 2.41.3-3ubuntu2
+2026-11-06 10:28:21 status unpacked util-linux:amd64 2.41.3-3ubuntu2
+2026-11-06 10:28:21 status half-installed util-linux:amd64 2.41.3-3ubuntu2
+2026-11-06 10:28:21 status unpacked util-linux:amd64 2.41.3-3ubuntu2
+2026-11-06 10:28:21 startup packages configure
+2026-11-06 10:28:21 configure util-linux:amd64 2.41.3-3ubuntu2 <none>
+2026-11-06 10:28:21 status unpacked util-linux:amd64 2.41.3-3ubuntu2
+2026-11-06 10:28:21 status half-configured util-linux:amd64 2.41.3-3ubuntu2
+2026-11-06 10:28:22 status installed util-linux:amd64 2.41.3-3ubuntu2
+2026-11-06 10:28:22 startup packages configure
+2026-11-06 10:28:22 startup archives unpack
+2026-11-06 10:28:22 upgrade zlib1g:amd64 1:1.3.dfsg+really1.3.1-1ubuntu3 1:1.3.dfsg+really1.3.1-1ubuntu3
+2026-11-06 10:28:22 status triggers-pending libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:28:22 status half-configured zlib1g:amd64 1:1.3.dfsg+really1.3.1-1ubuntu3
+2026-11-06 10:28:22 status unpacked zlib1g:amd64 1:1.3.dfsg+really1.3.1-1ubuntu3
+2026-11-06 10:28:22 status half-installed zlib1g:amd64 1:1.3.dfsg+really1.3.1-1ubuntu3
+2026-11-06 10:28:22 status unpacked zlib1g:amd64 1:1.3.dfsg+really1.3.1-1ubuntu3
+2026-11-06 10:28:22 startup packages configure
+2026-11-06 10:28:22 configure zlib1g:amd64 1:1.3.dfsg+really1.3.1-1ubuntu3 <none>
+2026-11-06 10:28:22 status unpacked zlib1g:amd64 1:1.3.dfsg+really1.3.1-1ubuntu3
+2026-11-06 10:28:22 status half-configured zlib1g:amd64 1:1.3.dfsg+really1.3.1-1ubuntu3
+2026-11-06 10:28:22 status installed zlib1g:amd64 1:1.3.dfsg+really1.3.1-1ubuntu3
+2026-11-06 10:28:22 startup packages configure
+2026-11-06 10:28:22 trigproc libc-bin:amd64 2.43-2ubuntu2 <none>
+2026-11-06 10:28:22 status half-configured libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:28:22 status installed libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:28:29 startup archives unpack
+2026-11-06 10:28:29 upgrade libc-gconv-modules-extra:amd64 2.43-2ubuntu2 2.43-2ubuntu2.4
+2026-11-06 10:28:29 status half-configured libc-gconv-modules-extra:amd64 2.43-2ubuntu2
+2026-11-06 10:28:29 status unpacked libc-gconv-modules-extra:amd64 2.43-2ubuntu2
+2026-11-06 10:28:29 status half-installed libc-gconv-modules-extra:amd64 2.43-2ubuntu2
+2026-11-06 10:28:29 status unpacked libc-gconv-modules-extra:amd64 2.43-2ubuntu2.4
+2026-11-06 10:28:29 startup packages configure
+2026-11-06 10:28:29 configure libc-gconv-modules-extra:amd64 2.43-2ubuntu2.4 <none>
+2026-11-06 10:28:29 status unpacked libc-gconv-modules-extra:amd64 2.43-2ubuntu2.4
+2026-11-06 10:28:29 status half-configured libc-gconv-modules-extra:amd64 2.43-2ubuntu2.4
+2026-11-06 10:28:29 status installed libc-gconv-modules-extra:amd64 2.43-2ubuntu2.4
+2026-11-06 10:28:29 startup archives unpack
+2026-11-06 10:28:29 upgrade libc6:amd64 2.43-2ubuntu2 2.43-2ubuntu2.4
+2026-11-06 10:28:29 status triggers-pending libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:28:29 status half-configured libc6:amd64 2.43-2ubuntu2
+2026-11-06 10:28:29 status unpacked libc6:amd64 2.43-2ubuntu2
+2026-11-06 10:28:29 status half-installed libc6:amd64 2.43-2ubuntu2
+2026-11-06 10:28:29 status unpacked libc6:amd64 2.43-2ubuntu2.4
+2026-11-06 10:28:29 startup packages configure
+2026-11-06 10:28:29 configure libc6:amd64 2.43-2ubuntu2.4 <none>
+2026-11-06 10:28:29 status unpacked libc6:amd64 2.43-2ubuntu2.4
+2026-11-06 10:28:29 status half-configured libc6:amd64 2.43-2ubuntu2.4
+2026-11-06 10:28:29 status installed libc6:amd64 2.43-2ubuntu2.4
+2026-11-06 10:28:29 startup archives unpack
+2026-11-06 10:28:29 upgrade base-files:amd64 14ubuntu6 14ubuntu6.3
+2026-11-06 10:28:29 status half-configured base-files:amd64 14ubuntu6
+2026-11-06 10:28:29 status unpacked base-files:amd64 14ubuntu6
+2026-11-06 10:28:29 status half-installed base-files:amd64 14ubuntu6
+2026-11-06 10:28:30 status unpacked base-files:amd64 14ubuntu6.3
+2026-11-06 10:28:30 startup packages configure
+2026-11-06 10:28:30 configure base-files:amd64 14ubuntu6.3 <none>
+2026-11-06 10:28:30 status unpacked base-files:amd64 14ubuntu6.3
+2026-11-06 10:28:30 status half-configured base-files:amd64 14ubuntu6.3
+2026-11-06 10:28:30 status installed base-files:amd64 14ubuntu6.3
+2026-11-06 10:28:30 startup archives unpack
+2026-11-06 10:28:30 upgrade diffutils:amd64 1:3.12-1 1:3.12-1ubuntu0.1
+2026-11-06 10:28:30 status half-configured diffutils:amd64 1:3.12-1
+2026-11-06 10:28:30 status unpacked diffutils:amd64 1:3.12-1
+2026-11-06 10:28:30 status half-installed diffutils:amd64 1:3.12-1
+2026-11-06 10:28:30 status unpacked diffutils:amd64 1:3.12-1ubuntu0.1
+2026-11-06 10:28:30 startup packages configure
+2026-11-06 10:28:30 configure diffutils:amd64 1:3.12-1ubuntu0.1 <none>
+2026-11-06 10:28:30 status unpacked diffutils:amd64 1:3.12-1ubuntu0.1
+2026-11-06 10:28:30 status half-configured diffutils:amd64 1:3.12-1ubuntu0.1
+2026-11-06 10:28:30 status installed diffutils:amd64 1:3.12-1ubuntu0.1
+2026-11-06 10:28:30 startup archives unpack
+2026-11-06 10:28:30 upgrade gzip:amd64 1.14-1~exp2ubuntu1 1.14-1~exp2ubuntu1.1
+2026-11-06 10:28:30 status half-configured gzip:amd64 1.14-1~exp2ubuntu1
+2026-11-06 10:28:30 status unpacked gzip:amd64 1.14-1~exp2ubuntu1
+2026-11-06 10:28:30 status half-installed gzip:amd64 1.14-1~exp2ubuntu1
+2026-11-06 10:28:30 status unpacked gzip:amd64 1.14-1~exp2ubuntu1.1
+2026-11-06 10:28:30 startup packages configure
+2026-11-06 10:28:30 configure gzip:amd64 1.14-1~exp2ubuntu1.1 <none>
+2026-11-06 10:28:30 status unpacked gzip:amd64 1.14-1~exp2ubuntu1.1
+2026-11-06 10:28:30 status half-configured gzip:amd64 1.14-1~exp2ubuntu1.1
+2026-11-06 10:28:30 status installed gzip:amd64 1.14-1~exp2ubuntu1.1
+2026-11-06 10:28:30 startup archives unpack
+2026-11-06 10:28:30 upgrade perl-base:amd64 5.40.1-7build1 5.40.1-7ubuntu0.3
+2026-11-06 10:28:30 status half-configured perl-base:amd64 5.40.1-7build1
+2026-11-06 10:28:30 status unpacked perl-base:amd64 5.40.1-7build1
+2026-11-06 10:28:30 status half-installed perl-base:amd64 5.40.1-7build1
+2026-11-06 10:28:30 status unpacked perl-base:amd64 5.40.1-7ubuntu0.3
+2026-11-06 10:28:30 startup packages configure
+2026-11-06 10:28:30 configure perl-base:amd64 5.40.1-7ubuntu0.3 <none>
+2026-11-06 10:28:30 status unpacked perl-base:amd64 5.40.1-7ubuntu0.3
+2026-11-06 10:28:30 status half-configured perl-base:amd64 5.40.1-7ubuntu0.3
+2026-11-06 10:28:30 status installed perl-base:amd64 5.40.1-7ubuntu0.3
+2026-11-06 10:28:30 startup archives unpack
+2026-11-06 10:28:30 upgrade sed:amd64 4.9-2build3 4.9-2ubuntu1
+2026-11-06 10:28:30 status half-configured sed:amd64 4.9-2build3
+2026-11-06 10:28:30 status unpacked sed:amd64 4.9-2build3
+2026-11-06 10:28:30 status half-installed sed:amd64 4.9-2build3
+2026-11-06 10:28:30 status unpacked sed:amd64 4.9-2ubuntu1
+2026-11-06 10:28:31 startup packages configure
+2026-11-06 10:28:31 configure sed:amd64 4.9-2ubuntu1 <none>
+2026-11-06 10:28:31 status unpacked sed:amd64 4.9-2ubuntu1
+2026-11-06 10:28:31 status half-configured sed:amd64 4.9-2ubuntu1
+2026-11-06 10:28:31 status installed sed:amd64 4.9-2ubuntu1
+2026-11-06 10:28:31 startup archives unpack
+2026-11-06 10:28:31 upgrade tar:amd64 1.35+dfsg-4 1.35+dfsg-4ubuntu0.4
+2026-11-06 10:28:31 status half-configured tar:amd64 1.35+dfsg-4
+2026-11-06 10:28:31 status unpacked tar:amd64 1.35+dfsg-4
+2026-11-06 10:28:31 status half-installed tar:amd64 1.35+dfsg-4
+2026-11-06 10:28:31 status unpacked tar:amd64 1.35+dfsg-4ubuntu0.4
+2026-11-06 10:28:31 startup packages configure
+2026-11-06 10:28:31 configure tar:amd64 1.35+dfsg-4ubuntu0.4 <none>
+2026-11-06 10:28:31 status unpacked tar:amd64 1.35+dfsg-4ubuntu0.4
+2026-11-06 10:28:31 status half-configured tar:amd64 1.35+dfsg-4ubuntu0.4
+2026-11-06 10:28:31 status installed tar:amd64 1.35+dfsg-4ubuntu0.4
+2026-11-06 10:28:31 startup archives unpack
+2026-11-06 10:28:31 upgrade libblkid1:amd64 2.41.3-3ubuntu2 2.41.3-3ubuntu2.2
+2026-11-06 10:28:31 status half-configured libblkid1:amd64 2.41.3-3ubuntu2
+2026-11-06 10:28:31 status unpacked libblkid1:amd64 2.41.3-3ubuntu2
+2026-11-06 10:28:31 status half-installed libblkid1:amd64 2.41.3-3ubuntu2
+2026-11-06 10:28:31 status unpacked libblkid1:amd64 2.41.3-3ubuntu2.2
+2026-11-06 10:28:31 startup packages configure
+2026-11-06 10:28:31 configure libblkid1:amd64 2.41.3-3ubuntu2.2 <none>
+2026-11-06 10:28:31 status unpacked libblkid1:amd64 2.41.3-3ubuntu2.2
+2026-11-06 10:28:31 status half-configured libblkid1:amd64 2.41.3-3ubuntu2.2
+2026-11-06 10:28:31 status installed libblkid1:amd64 2.41.3-3ubuntu2.2
+2026-11-06 10:28:31 startup archives unpack
+2026-11-06 10:28:31 upgrade libmount1:amd64 2.41.3-3ubuntu2 2.41.3-3ubuntu2.2
+2026-11-06 10:28:31 status half-configured libmount1:amd64 2.41.3-3ubuntu2
+2026-11-06 10:28:31 status unpacked libmount1:amd64 2.41.3-3ubuntu2
+2026-11-06 10:28:31 status half-installed libmount1:amd64 2.41.3-3ubuntu2
+2026-11-06 10:28:31 status unpacked libmount1:amd64 2.41.3-3ubuntu2.2
+2026-11-06 10:28:31 startup packages configure
+2026-11-06 10:28:31 configure libmount1:amd64 2.41.3-3ubuntu2.2 <none>
+2026-11-06 10:28:31 status unpacked libmount1:amd64 2.41.3-3ubuntu2.2
+2026-11-06 10:28:31 status half-configured libmount1:amd64 2.41.3-3ubuntu2.2
+2026-11-06 10:28:31 status installed libmount1:amd64 2.41.3-3ubuntu2.2
+2026-11-06 10:28:31 startup archives unpack
+2026-11-06 10:28:31 upgrade libsmartcols1:amd64 2.41.3-3ubuntu2 2.41.3-3ubuntu2.2
+2026-11-06 10:28:31 status half-configured libsmartcols1:amd64 2.41.3-3ubuntu2
+2026-11-06 10:28:31 status unpacked libsmartcols1:amd64 2.41.3-3ubuntu2
+2026-11-06 10:28:31 status half-installed libsmartcols1:amd64 2.41.3-3ubuntu2
+2026-11-06 10:28:31 status unpacked libsmartcols1:amd64 2.41.3-3ubuntu2.2
+2026-11-06 10:28:31 startup packages configure
+2026-11-06 10:28:31 configure libsmartcols1:amd64 2.41.3-3ubuntu2.2 <none>
+2026-11-06 10:28:31 status unpacked libsmartcols1:amd64 2.41.3-3ubuntu2.2
+2026-11-06 10:28:31 status half-configured libsmartcols1:amd64 2.41.3-3ubuntu2.2
+2026-11-06 10:28:31 status installed libsmartcols1:amd64 2.41.3-3ubuntu2.2
+2026-11-06 10:28:31 startup archives unpack
+2026-11-06 10:28:31 upgrade mount:amd64 2.41.3-3ubuntu2 2.41.3-3ubuntu2.2
+2026-11-06 10:28:31 status half-configured mount:amd64 2.41.3-3ubuntu2
+2026-11-06 10:28:31 status unpacked mount:amd64 2.41.3-3ubuntu2
+2026-11-06 10:28:31 status half-installed mount:amd64 2.41.3-3ubuntu2
+2026-11-06 10:28:31 status unpacked mount:amd64 2.41.3-3ubuntu2.2
+2026-11-06 10:28:31 upgrade libuuid1:amd64 2.41.3-3ubuntu2 2.41.3-3ubuntu2.2
+2026-11-06 10:28:31 status half-configured libuuid1:amd64 2.41.3-3ubuntu2
+2026-11-06 10:28:31 status unpacked libuuid1:amd64 2.41.3-3ubuntu2
+2026-11-06 10:28:31 status half-installed libuuid1:amd64 2.41.3-3ubuntu2
+2026-11-06 10:28:31 status unpacked libuuid1:amd64 2.41.3-3ubuntu2.2
+2026-11-06 10:28:31 startup packages configure
+2026-11-06 10:28:31 configure libuuid1:amd64 2.41.3-3ubuntu2.2 <none>
+2026-11-06 10:28:31 status unpacked libuuid1:amd64 2.41.3-3ubuntu2.2
+2026-11-06 10:28:31 status half-configured libuuid1:amd64 2.41.3-3ubuntu2.2
+2026-11-06 10:28:31 status installed libuuid1:amd64 2.41.3-3ubuntu2.2
+2026-11-06 10:28:31 startup archives unpack
+2026-11-06 10:28:31 upgrade util-linux:amd64 2.41.3-3ubuntu2 2.41.3-3ubuntu2.2
+2026-11-06 10:28:31 status half-configured util-linux:amd64 2.41.3-3ubuntu2
+2026-11-06 10:28:31 status unpacked util-linux:amd64 2.41.3-3ubuntu2
+2026-11-06 10:28:31 status half-installed util-linux:amd64 2.41.3-3ubuntu2
+2026-11-06 10:28:31 status unpacked util-linux:amd64 2.41.3-3ubuntu2.2
+2026-11-06 10:28:31 startup packages configure
+2026-11-06 10:28:31 configure util-linux:amd64 2.41.3-3ubuntu2.2 <none>
+2026-11-06 10:28:31 status unpacked util-linux:amd64 2.41.3-3ubuntu2.2
+2026-11-06 10:28:31 status half-configured util-linux:amd64 2.41.3-3ubuntu2.2
+2026-11-06 10:28:31 status installed util-linux:amd64 2.41.3-3ubuntu2.2
+2026-11-06 10:28:31 startup archives unpack
+2026-11-06 10:28:31 upgrade libc-bin:amd64 2.43-2ubuntu2 2.43-2ubuntu2.4
+2026-11-06 10:28:31 status half-configured libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:28:31 status unpacked libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:28:31 status half-installed libc-bin:amd64 2.43-2ubuntu2
+2026-11-06 10:28:31 status unpacked libc-bin:amd64 2.43-2ubuntu2.4
+2026-11-06 10:28:31 startup packages configure
+2026-11-06 10:28:31 configure libc-bin:amd64 2.43-2ubuntu2.4 <none>
+2026-11-06 10:28:31 status unpacked libc-bin:amd64 2.43-2ubuntu2.4
+2026-11-06 10:28:31 status half-configured libc-bin:amd64 2.43-2ubuntu2.4
+2026-11-06 10:28:32 status installed libc-bin:amd64 2.43-2ubuntu2.4
+2026-11-06 10:28:32 startup archives unpack
+2026-11-06 10:28:32 upgrade libbz2-1.0:amd64 1.0.8-6build2 1.0.8-6ubuntu0.1
+2026-11-06 10:28:32 status triggers-pending libc-bin:amd64 2.43-2ubuntu2.4
+2026-11-06 10:28:32 status half-configured libbz2-1.0:amd64 1.0.8-6build2
+2026-11-06 10:28:32 status unpacked libbz2-1.0:amd64 1.0.8-6build2
+2026-11-06 10:28:32 status half-installed libbz2-1.0:amd64 1.0.8-6build2
+2026-11-06 10:28:32 status unpacked libbz2-1.0:amd64 1.0.8-6ubuntu0.1
+2026-11-06 10:28:32 startup packages configure
+2026-11-06 10:28:32 configure libbz2-1.0:amd64 1.0.8-6ubuntu0.1 <none>
+2026-11-06 10:28:32 status unpacked libbz2-1.0:amd64 1.0.8-6ubuntu0.1
+2026-11-06 10:28:32 status half-configured libbz2-1.0:amd64 1.0.8-6ubuntu0.1
+2026-11-06 10:28:32 status installed libbz2-1.0:amd64 1.0.8-6ubuntu0.1
+2026-11-06 10:28:32 startup archives unpack
+2026-11-06 10:28:32 upgrade liblzma5:amd64 5.8.3-1 5.8.3-1ubuntu0.1
+2026-11-06 10:28:32 status half-configured liblzma5:amd64 5.8.3-1
+2026-11-06 10:28:32 status unpacked liblzma5:amd64 5.8.3-1
+2026-11-06 10:28:32 status half-installed liblzma5:amd64 5.8.3-1
+2026-11-06 10:28:32 status unpacked liblzma5:amd64 5.8.3-1ubuntu0.1
+2026-11-06 10:28:32 startup packages configure
+2026-11-06 10:28:32 configure liblzma5:amd64 5.8.3-1ubuntu0.1 <none>
+2026-11-06 10:28:32 status unpacked liblzma5:amd64 5.8.3-1ubuntu0.1
+2026-11-06 10:28:32 status half-configured liblzma5:amd64 5.8.3-1ubuntu0.1
+2026-11-06 10:28:32 status installed liblzma5:amd64 5.8.3-1ubuntu0.1
+2026-11-06 10:28:32 startup archives unpack
+2026-11-06 10:28:32 upgrade openssl-provider-legacy:amd64 3.5.5-1ubuntu3 3.5.5-1ubuntu3.7
+2026-11-06 10:28:32 status half-configured openssl-provider-legacy:amd64 3.5.5-1ubuntu3
+2026-11-06 10:28:32 status unpacked openssl-provider-legacy:amd64 3.5.5-1ubuntu3
+2026-11-06 10:28:32 status half-installed openssl-provider-legacy:amd64 3.5.5-1ubuntu3
+2026-11-06 10:28:32 status unpacked openssl-provider-legacy:amd64 3.5.5-1ubuntu3.7
+2026-11-06 10:28:32 startup packages configure
+2026-11-06 10:28:32 configure openssl-provider-legacy:amd64 3.5.5-1ubuntu3.7 <none>
+2026-11-06 10:28:32 status unpacked openssl-provider-legacy:amd64 3.5.5-1ubuntu3.7
+2026-11-06 10:28:32 status half-configured openssl-provider-legacy:amd64 3.5.5-1ubuntu3.7
+2026-11-06 10:28:32 status installed openssl-provider-legacy:amd64 3.5.5-1ubuntu3.7
+2026-11-06 10:28:32 startup archives unpack
+2026-11-06 10:28:32 upgrade zlib1g:amd64 1:1.3.dfsg+really1.3.1-1ubuntu3 1:1.3.dfsg+really1.3.1-1ubuntu3.2
+2026-11-06 10:28:32 status half-configured zlib1g:amd64 1:1.3.dfsg+really1.3.1-1ubuntu3
+2026-11-06 10:28:32 status unpacked zlib1g:amd64 1:1.3.dfsg+really1.3.1-1ubuntu3
+2026-11-06 10:28:32 status half-installed zlib1g:amd64 1:1.3.dfsg+really1.3.1-1ubuntu3
+2026-11-06 10:28:32 status unpacked zlib1g:amd64 1:1.3.dfsg+really1.3.1-1ubuntu3.2
+2026-11-06 10:28:32 startup packages configure
+2026-11-06 10:28:32 configure zlib1g:amd64 1:1.3.dfsg+really1.3.1-1ubuntu3.2 <none>
+2026-11-06 10:28:32 status unpacked zlib1g:amd64 1:1.3.dfsg+really1.3.1-1ubuntu3.2
+2026-11-06 10:28:32 status half-configured zlib1g:amd64 1:1.3.dfsg+really1.3.1-1ubuntu3.2
+2026-11-06 10:28:32 status installed zlib1g:amd64 1:1.3.dfsg+really1.3.1-1ubuntu3.2
+2026-11-06 10:28:32 startup archives unpack
+2026-11-06 10:28:32 upgrade libssl3t64:amd64 3.5.5-1ubuntu3 3.5.5-1ubuntu3.7
+2026-11-06 10:28:32 status half-configured libssl3t64:amd64 3.5.5-1ubuntu3
+2026-11-06 10:28:32 status unpacked libssl3t64:amd64 3.5.5-1ubuntu3
+2026-11-06 10:28:32 status half-installed libssl3t64:amd64 3.5.5-1ubuntu3
+2026-11-06 10:28:32 status unpacked libssl3t64:amd64 3.5.5-1ubuntu3.7
+2026-11-06 10:28:32 startup packages configure
+2026-11-06 10:28:32 configure libssl3t64:amd64 3.5.5-1ubuntu3.7 <none>
+2026-11-06 10:28:32 status unpacked libssl3t64:amd64 3.5.5-1ubuntu3.7
+2026-11-06 10:28:32 status half-configured libssl3t64:amd64 3.5.5-1ubuntu3.7
+2026-11-06 10:28:32 status installed libssl3t64:amd64 3.5.5-1ubuntu3.7
+2026-11-06 10:28:32 startup archives unpack
+2026-11-06 10:28:32 upgrade libsystemd0:amd64 259.5-0ubuntu3 259.9-0ubuntu0.1
+2026-11-06 10:28:32 status half-configured libsystemd0:amd64 259.5-0ubuntu3
+2026-11-06 10:28:32 status unpacked libsystemd0:amd64 259.5-0ubuntu3
+2026-11-06 10:28:32 status half-installed libsystemd0:amd64 259.5-0ubuntu3
+2026-11-06 10:28:32 status unpacked libsystemd0:amd64 259.9-0ubuntu0.1
+2026-11-06 10:28:32 startup packages configure
+2026-11-06 10:28:32 configure libsystemd0:amd64 259.9-0ubuntu0.1 <none>
+2026-11-06 10:28:32 status unpacked libsystemd0:amd64 259.9-0ubuntu0.1
+2026-11-06 10:28:32 status half-configured libsystemd0:amd64 259.9-0ubuntu0.1
+2026-11-06 10:28:32 status installed libsystemd0:amd64 259.9-0ubuntu0.1
+2026-11-06 10:28:32 startup archives unpack
+2026-11-06 10:28:32 upgrade libudev1:amd64 259.5-0ubuntu3 259.9-0ubuntu0.1
+2026-11-06 10:28:32 status half-configured libudev1:amd64 259.5-0ubuntu3
+2026-11-06 10:28:32 status unpacked libudev1:amd64 259.5-0ubuntu3
+2026-11-06 10:28:32 status half-installed libudev1:amd64 259.5-0ubuntu3
+2026-11-06 10:28:32 status unpacked libudev1:amd64 259.9-0ubuntu0.1
+2026-11-06 10:28:32 startup packages configure
+2026-11-06 10:28:32 configure libudev1:amd64 259.9-0ubuntu0.1 <none>
+2026-11-06 10:28:32 status unpacked libudev1:amd64 259.9-0ubuntu0.1
+2026-11-06 10:28:32 status half-configured libudev1:amd64 259.9-0ubuntu0.1
+2026-11-06 10:28:32 status installed libudev1:amd64 259.9-0ubuntu0.1
+2026-11-06 10:28:32 startup archives unpack
+2026-11-06 10:28:32 upgrade libapt-pkg7.0:amd64 3.2.0 3.2.1ubuntu0.1
+2026-11-06 10:28:32 status half-configured libapt-pkg7.0:amd64 3.2.0
+2026-11-06 10:28:32 status unpacked libapt-pkg7.0:amd64 3.2.0
+2026-11-06 10:28:32 status half-installed libapt-pkg7.0:amd64 3.2.0
+2026-11-06 10:28:32 status unpacked libapt-pkg7.0:amd64 3.2.1ubuntu0.1
+2026-11-06 10:28:32 startup packages configure
+2026-11-06 10:28:32 configure libapt-pkg7.0:amd64 3.2.1ubuntu0.1 <none>
+2026-11-06 10:28:32 status unpacked libapt-pkg7.0:amd64 3.2.1ubuntu0.1
+2026-11-06 10:28:32 status half-configured libapt-pkg7.0:amd64 3.2.1ubuntu0.1
+2026-11-06 10:28:32 status installed libapt-pkg7.0:amd64 3.2.1ubuntu0.1
+2026-11-06 10:28:33 startup archives unpack
+2026-11-06 10:28:33 upgrade libgcrypt20:amd64 1.12.0-2 1.12.0-2ubuntu1.1
+2026-11-06 10:28:33 status half-configured libgcrypt20:amd64 1.12.0-2
+2026-11-06 10:28:33 status unpacked libgcrypt20:amd64 1.12.0-2
+2026-11-06 10:28:33 status half-installed libgcrypt20:amd64 1.12.0-2
+2026-11-06 10:28:33 status unpacked libgcrypt20:amd64 1.12.0-2ubuntu1.1
+2026-11-06 10:28:33 startup packages configure
+2026-11-06 10:28:33 configure libgcrypt20:amd64 1.12.0-2ubuntu1.1 <none>
+2026-11-06 10:28:33 status unpacked libgcrypt20:amd64 1.12.0-2ubuntu1.1
+2026-11-06 10:28:33 status half-configured libgcrypt20:amd64 1.12.0-2ubuntu1.1
+2026-11-06 10:28:33 status installed libgcrypt20:amd64 1.12.0-2ubuntu1.1
+2026-11-06 10:28:33 startup archives unpack
+2026-11-06 10:28:33 upgrade gpgv:amd64 2.4.8-4ubuntu3 2.4.8-4ubuntu3.1
+2026-11-06 10:28:33 status half-configured gpgv:amd64 2.4.8-4ubuntu3
+2026-11-06 10:28:33 status unpacked gpgv:amd64 2.4.8-4ubuntu3
+2026-11-06 10:28:33 status half-installed gpgv:amd64 2.4.8-4ubuntu3
+2026-11-06 10:28:33 status unpacked gpgv:amd64 2.4.8-4ubuntu3.1
+2026-11-06 10:28:33 startup packages configure
+2026-11-06 10:28:33 configure gpgv:amd64 2.4.8-4ubuntu3.1 <none>
+2026-11-06 10:28:33 status unpacked gpgv:amd64 2.4.8-4ubuntu3.1
+2026-11-06 10:28:33 status half-configured gpgv:amd64 2.4.8-4ubuntu3.1
+2026-11-06 10:28:33 status installed gpgv:amd64 2.4.8-4ubuntu3.1
+2026-11-06 10:28:33 startup archives unpack
+2026-11-06 10:28:33 upgrade apt:amd64 3.2.0 3.2.1ubuntu0.1
+2026-11-06 10:28:33 status half-configured apt:amd64 3.2.0
+2026-11-06 10:28:33 status unpacked apt:amd64 3.2.0
+2026-11-06 10:28:33 status half-installed apt:amd64 3.2.0
+2026-11-06 10:28:33 status unpacked apt:amd64 3.2.1ubuntu0.1
+2026-11-06 10:28:33 startup packages configure
+2026-11-06 10:28:33 configure apt:amd64 3.2.1ubuntu0.1 <none>
+2026-11-06 10:28:33 status unpacked apt:amd64 3.2.1ubuntu0.1
+2026-11-06 10:28:33 status half-configured apt:amd64 3.2.1ubuntu0.1
+2026-11-06 10:28:33 status installed apt:amd64 3.2.1ubuntu0.1
+2026-11-06 10:28:33 startup archives unpack
+2026-11-06 10:28:33 upgrade gnu-coreutils:amd64 9.7-3ubuntu2 9.7-3ubuntu2.1
+2026-11-06 10:28:33 status half-configured gnu-coreutils:amd64 9.7-3ubuntu2
+2026-11-06 10:28:33 status unpacked gnu-coreutils:amd64 9.7-3ubuntu2
+2026-11-06 10:28:33 status half-installed gnu-coreutils:amd64 9.7-3ubuntu2
+2026-11-06 10:28:33 status unpacked gnu-coreutils:amd64 9.7-3ubuntu2.1
+2026-11-06 10:28:34 startup packages configure
+2026-11-06 10:28:34 configure gnu-coreutils:amd64 9.7-3ubuntu2.1 <none>
+2026-11-06 10:28:34 status unpacked gnu-coreutils:amd64 9.7-3ubuntu2.1
+2026-11-06 10:28:34 status half-configured gnu-coreutils:amd64 9.7-3ubuntu2.1
+2026-11-06 10:28:34 status installed gnu-coreutils:amd64 9.7-3ubuntu2.1
+2026-11-06 10:28:34 startup archives unpack
+2026-11-06 10:28:34 upgrade libpam-runtime:all 1.7.0-5ubuntu3 1.7.0-5ubuntu3.2
+2026-11-06 10:28:34 status half-configured libpam-runtime:all 1.7.0-5ubuntu3
+2026-11-06 10:28:34 status unpacked libpam-runtime:all 1.7.0-5ubuntu3
+2026-11-06 10:28:34 status half-installed libpam-runtime:all 1.7.0-5ubuntu3
+2026-11-06 10:28:34 status unpacked libpam-runtime:all 1.7.0-5ubuntu3.2
+2026-11-06 10:28:34 startup packages configure
+2026-11-06 10:28:34 configure libpam-runtime:all 1.7.0-5ubuntu3.2 <none>
+2026-11-06 10:28:34 status unpacked libpam-runtime:all 1.7.0-5ubuntu3.2
+2026-11-06 10:28:34 status half-configured libpam-runtime:all 1.7.0-5ubuntu3.2
+2026-11-06 10:28:34 status installed libpam-runtime:all 1.7.0-5ubuntu3.2
+2026-11-06 10:28:34 startup archives unpack
+2026-11-06 10:28:34 upgrade libaudit-common:all 1:4.1.2-1build1 1:4.1.2-1ubuntu0.1
+2026-11-06 10:28:34 status half-configured libaudit-common:all 1:4.1.2-1build1
+2026-11-06 10:28:34 status unpacked libaudit-common:all 1:4.1.2-1build1
+2026-11-06 10:28:34 status half-installed libaudit-common:all 1:4.1.2-1build1
+2026-11-06 10:28:34 status unpacked libaudit-common:all 1:4.1.2-1ubuntu0.1
+2026-11-06 10:28:34 startup packages configure
+2026-11-06 10:28:34 configure libaudit-common:all 1:4.1.2-1ubuntu0.1 <none>
+2026-11-06 10:28:34 status unpacked libaudit-common:all 1:4.1.2-1ubuntu0.1
+2026-11-06 10:28:34 status half-configured libaudit-common:all 1:4.1.2-1ubuntu0.1
+2026-11-06 10:28:34 status installed libaudit-common:all 1:4.1.2-1ubuntu0.1
+2026-11-06 10:28:34 startup archives unpack
+2026-11-06 10:28:34 upgrade libaudit1:amd64 1:4.1.2-1build1 1:4.1.2-1ubuntu0.1
+2026-11-06 10:28:34 status half-configured libaudit1:amd64 1:4.1.2-1build1
+2026-11-06 10:28:34 status unpacked libaudit1:amd64 1:4.1.2-1build1
+2026-11-06 10:28:34 status half-installed libaudit1:amd64 1:4.1.2-1build1
+2026-11-06 10:28:34 status unpacked libaudit1:amd64 1:4.1.2-1ubuntu0.1
+2026-11-06 10:28:34 startup packages configure
+2026-11-06 10:28:34 configure libaudit1:amd64 1:4.1.2-1ubuntu0.1 <none>
+2026-11-06 10:28:34 status unpacked libaudit1:amd64 1:4.1.2-1ubuntu0.1
+2026-11-06 10:28:34 status half-configured libaudit1:amd64 1:4.1.2-1ubuntu0.1
+2026-11-06 10:28:34 status installed libaudit1:amd64 1:4.1.2-1ubuntu0.1
+2026-11-06 10:28:34 startup archives unpack
+2026-11-06 10:28:34 upgrade libpam0g:amd64 1.7.0-5ubuntu3 1.7.0-5ubuntu3.2
+2026-11-06 10:28:34 status half-configured libpam0g:amd64 1.7.0-5ubuntu3
+2026-11-06 10:28:34 status unpacked libpam0g:amd64 1.7.0-5ubuntu3
+2026-11-06 10:28:34 status half-installed libpam0g:amd64 1.7.0-5ubuntu3
+2026-11-06 10:28:34 status unpacked libpam0g:amd64 1.7.0-5ubuntu3.2
+2026-11-06 10:28:34 startup packages configure
+2026-11-06 10:28:34 configure libpam0g:amd64 1.7.0-5ubuntu3.2 <none>
+2026-11-06 10:28:34 status unpacked libpam0g:amd64 1.7.0-5ubuntu3.2
+2026-11-06 10:28:34 status half-configured libpam0g:amd64 1.7.0-5ubuntu3.2
+2026-11-06 10:28:34 status installed libpam0g:amd64 1.7.0-5ubuntu3.2
+2026-11-06 10:28:34 startup archives unpack
+2026-11-06 10:28:34 upgrade libpam-modules-bin:amd64 1.7.0-5ubuntu3 1.7.0-5ubuntu3.2
+2026-11-06 10:28:34 status half-configured libpam-modules-bin:amd64 1.7.0-5ubuntu3
+2026-11-06 10:28:34 status unpacked libpam-modules-bin:amd64 1.7.0-5ubuntu3
+2026-11-06 10:28:34 status half-installed libpam-modules-bin:amd64 1.7.0-5ubuntu3
+2026-11-06 10:28:34 status unpacked libpam-modules-bin:amd64 1.7.0-5ubuntu3.2
+2026-11-06 10:28:34 startup packages configure
+2026-11-06 10:28:34 configure libpam-modules-bin:amd64 1.7.0-5ubuntu3.2 <none>
+2026-11-06 10:28:34 status unpacked libpam-modules-bin:amd64 1.7.0-5ubuntu3.2
+2026-11-06 10:28:34 status half-configured libpam-modules-bin:amd64 1.7.0-5ubuntu3.2
+2026-11-06 10:28:34 status installed libpam-modules-bin:amd64 1.7.0-5ubuntu3.2
+2026-11-06 10:28:34 startup archives unpack
+2026-11-06 10:28:34 upgrade libpam-modules:amd64 1.7.0-5ubuntu3 1.7.0-5ubuntu3.2
+2026-11-06 10:28:34 status half-configured libpam-modules:amd64 1.7.0-5ubuntu3
+2026-11-06 10:28:34 status unpacked libpam-modules:amd64 1.7.0-5ubuntu3
+2026-11-06 10:28:34 status half-installed libpam-modules:amd64 1.7.0-5ubuntu3
+2026-11-06 10:28:34 status unpacked libpam-modules:amd64 1.7.0-5ubuntu3.2
+2026-11-06 10:28:35 startup packages configure
+2026-11-06 10:28:35 configure libpam-modules:amd64 1.7.0-5ubuntu3.2 <none>
+2026-11-06 10:28:35 status unpacked libpam-modules:amd64 1.7.0-5ubuntu3.2
+2026-11-06 10:28:35 status half-configured libpam-modules:amd64 1.7.0-5ubuntu3.2
+2026-11-06 10:28:35 status installed libpam-modules:amd64 1.7.0-5ubuntu3.2
+2026-11-06 10:28:35 startup archives unpack
+2026-11-06 10:28:35 upgrade login:amd64 1:4.16.0-2+really2.41.3-3ubuntu2 1:4.16.0-2+really2.41.3-3ubuntu2.2
+2026-11-06 10:28:35 status half-configured login:amd64 1:4.16.0-2+really2.41.3-3ubuntu2
+2026-11-06 10:28:35 status unpacked login:amd64 1:4.16.0-2+really2.41.3-3ubuntu2
+2026-11-06 10:28:35 status half-installed login:amd64 1:4.16.0-2+really2.41.3-3ubuntu2
+2026-11-06 10:28:35 status unpacked login:amd64 1:4.16.0-2+really2.41.3-3ubuntu2.2
+2026-11-06 10:28:35 upgrade libattr1:amd64 1:2.5.2-4 1:2.5.2-4ubuntu0.1
+2026-11-06 10:28:35 status half-configured libattr1:amd64 1:2.5.2-4
+2026-11-06 10:28:35 status unpacked libattr1:amd64 1:2.5.2-4
+2026-11-06 10:28:35 status half-installed libattr1:amd64 1:2.5.2-4
+2026-11-06 10:28:35 status unpacked libattr1:amd64 1:2.5.2-4ubuntu0.1
+2026-11-06 10:28:35 startup packages configure
+2026-11-06 10:28:35 configure libattr1:amd64 1:2.5.2-4ubuntu0.1 <none>
+2026-11-06 10:28:35 status unpacked libattr1:amd64 1:2.5.2-4ubuntu0.1
+2026-11-06 10:28:35 status half-configured libattr1:amd64 1:2.5.2-4ubuntu0.1
+2026-11-06 10:28:35 status installed libattr1:amd64 1:2.5.2-4ubuntu0.1
+2026-11-06 10:28:35 startup archives unpack
+2026-11-06 10:28:35 upgrade libpcre2-8-0:amd64 10.46-1build1 10.46-1ubuntu0.1
+2026-11-06 10:28:35 status half-configured libpcre2-8-0:amd64 10.46-1build1
+2026-11-06 10:28:35 status unpacked libpcre2-8-0:amd64 10.46-1build1
+2026-11-06 10:28:35 status half-installed libpcre2-8-0:amd64 10.46-1build1
+2026-11-06 10:28:35 status triggers-pending libselinux1:amd64 3.9-4build1
+2026-11-06 10:28:35 status unpacked libpcre2-8-0:amd64 10.46-1ubuntu0.1
+2026-11-06 10:28:35 startup packages configure
+2026-11-06 10:28:35 configure libpcre2-8-0:amd64 10.46-1ubuntu0.1 <none>
+2026-11-06 10:28:35 status unpacked libpcre2-8-0:amd64 10.46-1ubuntu0.1
+2026-11-06 10:28:35 status half-configured libpcre2-8-0:amd64 10.46-1ubuntu0.1
+2026-11-06 10:28:35 status installed libpcre2-8-0:amd64 10.46-1ubuntu0.1
+2026-11-06 10:28:35 startup archives unpack
+2026-11-06 10:28:35 upgrade rust-coreutils:amd64 0.8.0-0ubuntu3 0.10.0-1ubuntu2~26.04.1
+2026-11-06 10:28:35 status half-configured rust-coreutils:amd64 0.8.0-0ubuntu3
+2026-11-06 10:28:35 status unpacked rust-coreutils:amd64 0.8.0-0ubuntu3
+2026-11-06 10:28:35 status half-installed rust-coreutils:amd64 0.8.0-0ubuntu3
+2026-11-06 10:28:36 status unpacked rust-coreutils:amd64 0.10.0-1ubuntu2~26.04.1
+2026-11-06 10:28:36 startup packages configure
+2026-11-06 10:28:36 configure rust-coreutils:amd64 0.10.0-1ubuntu2~26.04.1 <none>
+2026-11-06 10:28:36 status unpacked rust-coreutils:amd64 0.10.0-1ubuntu2~26.04.1
+2026-11-06 10:28:36 status half-configured rust-coreutils:amd64 0.10.0-1ubuntu2~26.04.1
+2026-11-06 10:28:36 status installed rust-coreutils:amd64 0.10.0-1ubuntu2~26.04.1
+2026-11-06 10:28:36 startup archives unpack
+2026-11-06 10:28:36 upgrade bsdutils:amd64 1:2.41.3-3ubuntu2 1:2.41.3-3ubuntu2.2
+2026-11-06 10:28:36 status half-configured bsdutils:amd64 1:2.41.3-3ubuntu2
+2026-11-06 10:28:36 status unpacked bsdutils:amd64 1:2.41.3-3ubuntu2
+2026-11-06 10:28:36 status half-installed bsdutils:amd64 1:2.41.3-3ubuntu2
+2026-11-06 10:28:36 status unpacked bsdutils:amd64 1:2.41.3-3ubuntu2.2
+2026-11-06 10:28:36 startup packages configure
+2026-11-06 10:28:36 configure bsdutils:amd64 1:2.41.3-3ubuntu2.2 <none>
+2026-11-06 10:28:36 status unpacked bsdutils:amd64 1:2.41.3-3ubuntu2.2
+2026-11-06 10:28:36 status half-configured bsdutils:amd64 1:2.41.3-3ubuntu2.2
+2026-11-06 10:28:36 status installed bsdutils:amd64 1:2.41.3-3ubuntu2.2
+2026-11-06 10:28:36 configure mount:amd64 2.41.3-3ubuntu2.2 <none>
+2026-11-06 10:28:36 status unpacked mount:amd64 2.41.3-3ubuntu2.2
+2026-11-06 10:28:36 status half-configured mount:amd64 2.41.3-3ubuntu2.2
+2026-11-06 10:28:36 status installed mount:amd64 2.41.3-3ubuntu2.2
+2026-11-06 10:28:36 configure login:amd64 1:4.16.0-2+really2.41.3-3ubuntu2.2 <none>
+2026-11-06 10:28:36 status unpacked login:amd64 1:4.16.0-2+really2.41.3-3ubuntu2.2
+2026-11-06 10:28:36 status half-configured login:amd64 1:4.16.0-2+really2.41.3-3ubuntu2.2
+2026-11-06 10:28:36 status installed login:amd64 1:4.16.0-2+really2.41.3-3ubuntu2.2
+2026-11-06 10:28:36 trigproc libselinux1:amd64 3.9-4build1 <none>
+2026-11-06 10:28:36 status half-configured libselinux1:amd64 3.9-4build1
+2026-11-06 10:28:36 status installed libselinux1:amd64 3.9-4build1
+2026-11-06 10:28:36 trigproc libc-bin:amd64 2.43-2ubuntu2.4 <none>
+2026-11-06 10:28:36 status half-configured libc-bin:amd64 2.43-2ubuntu2.4
+2026-11-06 10:28:36 status installed libc-bin:amd64 2.43-2ubuntu2.4
