@@ -4,8 +4,8 @@ import (
 	"encoding/json"
 	"log"
 	"os"
-	"os/exec"
 	"runtime"
+	"syscall"
 
 	"github.com/k1LoW/errors"
 	"golang.org/x/sys/unix"
@@ -70,9 +70,10 @@ func runCommand(c Config) error {
 	}
 
 	// 作成した簡易コンテナ内でエントリーポイントを実行
-	cmd := exec.Command(c.EntryPoint[0], c.EntryPoint[1:]...)
-	cmd.Stdin, cmd.Stdout, cmd.Stderr = os.Stdin, os.Stdout, os.Stderr
-	if err := cmd.Run(); err != nil {
+	cmdName := c.EntryPoint[0]
+	argv := append([]string{c.EntryPoint[0]}, c.EntryPoint[1:]...)
+	envv := os.Environ()
+	if err := syscall.Exec(cmdName, argv, envv); err != nil {
 		return errors.WithStack(err)
 	}
 

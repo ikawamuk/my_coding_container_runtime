@@ -6,6 +6,7 @@ init:
 	\n  \"cgroup\": {\n    \"max_cpu_percent\": 100,\n    \"max_memory\": 200000000\n  },\
 	\n  \"rootfs\": {\n    \"rootfs_path\": \"./rootfs\"\n  }\n}" > ./config.json
 
+
 main: *.go
 	go build -o main *.go
 
