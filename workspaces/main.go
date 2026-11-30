@@ -4,6 +4,7 @@ import (
 	"encoding/json"
 	"log"
 	"os"
+	"os/exec"
 	"runtime"
 	"syscall"
 
@@ -70,12 +71,12 @@ func runCommand(c Config) error {
 	}
 
 	// 作成した簡易コンテナ内でエントリーポイントを実行
-	cmdName := c.EntryPoint[0]
-	argv := append([]string{c.EntryPoint[0]}, c.EntryPoint[1:]...)
-	envv := os.Environ()
-	if err := syscall.Exec(cmdName, argv, envv); err != nil {
+	path, err := exec.LookPath(c.EntryPoint[0])
+	if err != nil {
 		return errors.WithStack(err)
 	}
-
+	if err := syscall.Exec(path, c.EntryPoint, os.Environ()); err != nil {
+		return errors.WithStack(err)
+	}
 	return nil
 }
