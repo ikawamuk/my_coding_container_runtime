@@ -63,9 +63,17 @@ func runCommand(c Config) error {
 	if err := SetupCgroup(c.Name, os.Getpid(), c.Cgroup); err != nil {
 		return errors.WithStack(err)
 	}
+	// PID Namespace を分離する
+	if err := unix.Unshare(unix.CLONE_NEWPID); err != nil {
+		return errors.WithStack(err)
+	}
+
+	// 残りのNamespace を分離する
+	if err := unix.Unshare(unix.CLONE_NEWUTS | unix.CLONE_NEWNS); err != nil {
+		return errors.WithStack(err)
+	}
 
 	// rootfsの設定
-	_ = unix.Unshare(unix.CLONE_NEWNS) // rootfsで使うので、Namespace系の処理だが仮置き
 	if err := SetupRootfs(c.Rootfs); err != nil {
 		return errors.WithStack(err)
 	}
