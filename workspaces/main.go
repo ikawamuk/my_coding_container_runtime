@@ -51,7 +51,10 @@ func main() {
 		if err := runCommand(c); err != nil {
 			log.Fatalln(errors.StackTraces(err))
 		}
-
+	case "child":
+		if err := childCommand(c); err != nil {
+			log.Fatalln(errors.StackTraces(err))
+		}
 	default:
 		log.Fatalf("unknown command: %s", os.Args[1])
 	}
@@ -63,14 +66,18 @@ func runCommand(c Config) error {
 	if err := SetupCgroup(c.Name, os.Getpid(), c.Cgroup); err != nil {
 		return errors.WithStack(err)
 	}
-	// PID Namespace を分離する
-	if err := unix.Unshare(unix.CLONE_NEWPID); err != nil {
-		return errors.WithStack(err)
-	}
 
-	// pid := fork()
-	//if (pid == 0) {
-	// 残りのNamespace を分離する
+	cmd := exec.Command("/proc/self/exe", "child")
+	cmd.Stdin, cmd.Stdout, cmd.Stderr = os.Stdin, os.Stdout, os.Stderr
+	cmd.SysProcAttr = &unix.SysProcAttr{
+		Cloneflags: unix.CLONE_NEWPID,
+	}
+	cmd.Run()
+	return nil
+}
+
+// child サブコマンド
+func childCommand(c Config) error {
 	if err := unix.Unshare(unix.CLONE_NEWUTS | unix.CLONE_NEWNS); err != nil {
 		return errors.WithStack(err)
 	}
@@ -88,7 +95,5 @@ func runCommand(c Config) error {
 	if err := syscall.Exec(path, c.EntryPoint, os.Environ()); err != nil {
 		return errors.WithStack(err)
 	}
-	// }
-	// Wait()
 	return nil
 }
