@@ -68,6 +68,8 @@ func runCommand(c Config) error {
 		return errors.WithStack(err)
 	}
 
+	// pid := fork()
+	//if (pid == 0) {
 	// 残りのNamespace を分離する
 	if err := unix.Unshare(unix.CLONE_NEWUTS | unix.CLONE_NEWNS); err != nil {
 		return errors.WithStack(err)
@@ -86,5 +88,7 @@ func runCommand(c Config) error {
 	if err := syscall.Exec(path, c.EntryPoint, os.Environ()); err != nil {
 		return errors.WithStack(err)
 	}
+	// }
+	// Wait()
 	return nil
 }
