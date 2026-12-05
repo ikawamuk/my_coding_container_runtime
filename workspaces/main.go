@@ -78,6 +78,7 @@ func runCommand(c Config) error {
 
 // child サブコマンド
 func childCommand(c Config) error {
+	// namespcaceの設定
 	if err := unix.Unshare(unix.CLONE_NEWUTS | unix.CLONE_NEWNS); err != nil {
 		return errors.WithStack(err)
 	}
