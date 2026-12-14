@@ -1,7 +1,6 @@
 package main
 
 import (
-	"fmt"
 	"os"
 	"path/filepath"
 	"strconv"
@@ -26,8 +25,6 @@ func SetupCgroup(name string, pid int, c CgroupConfig) error {
 	if err := os.MkdirAll(filepath.Join(CgroupRoot, name), 0o755); err != nil {
 		return errors.WithStack(err)
 	}
-	fmt.Printf("target pid: %d\n", pid)
-	fmt.Printf("caller pid: %d\n", os.Getpid())
 	if err := os.WriteFile(filepath.Join(CgroupRoot, name, "cgroup.procs"), []byte(strconv.Itoa(pid)), 0o755); err != nil {
 		return errors.WithStack(err)
 	}
